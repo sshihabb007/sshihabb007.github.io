@@ -1,6 +1,6 @@
 /* ==========================================================================
-   js/portfolio-uupm.js (v3.1)
-   Zero-CLS Pausable Hero Terminal + Accessible 28-Project Gallery & Modal
+   js/portfolio-uupm.js (v3.3)
+   Zero-CLS Pausable Hero Terminal + Accessible 29-Project Gallery & Modal
    ========================================================================== */
 
 (function () {
@@ -69,7 +69,7 @@
             icon: 'fas fa-photo-film',
             palette: ['#EC4899', '#3B82F6', '#10B981', '#F97316'],
             gradient: 'linear-gradient(135deg, #111827 0%, #4C1D95 55%, #1E1B4B 100%)',
-            mockChips: ['4K Image Studio', '0.07×–16× VSC', 'CRX3 Auto-Update']
+            mockChips: ['4K Image Studio', '0.07×–16× Speed', 'CRX3 Auto-Update']
         },
         {
             id: 4,
@@ -499,9 +499,9 @@
 
         const commands = [
             'shihab init --role "Sr. Software Engineer @ BERI"',
-            'dotnet build MHS-Download-Manager --arch win-x64',
+            'cargo build --release -p mdm --target x86_64-pc-windows-msvc',
             'gemini deploy --app aielts.com.au --vertex-ai',
-            'npm run suite --launch 11-web-utilities',
+            'mhs-suite --catalog 17-tools --flagship 5',
             'wp security --audit --harden production'
         ];
 
@@ -603,7 +603,7 @@
     }
 
     /* ----------------------------------------------------------------------
-       2. Accessible 28-Project Gallery & Hardened Native <dialog> Modal
+       2. Accessible 29-Project Gallery & Hardened Native <dialog> Modal
        ---------------------------------------------------------------------- */
     function initProjectGallery() {
         const grid = document.getElementById('shihab_gallery_grid');

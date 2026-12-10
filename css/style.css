@@ -2185,7 +2185,8 @@ body.light-mode .shihab_featured_banner {
   max-width: 280px;
 }
 
-.shihab_footer_col h2 {
+.shihab_footer_col h2,
+.shihab_footer_col_title {
   font-size: 0.92rem;
   font-weight: 700;
   color: var(--text-main);
@@ -2407,6 +2408,7 @@ body:not(.shihab_aurora_page) .page-header {
   position: relative;
 }
 
+.col-title h2,
 .col-title h3 {
   font-size: 1.06rem;
   font-weight: 700;
@@ -2473,6 +2475,7 @@ body:not(.shihab_aurora_page) .page-header {
   color: var(--text-muted);
 }
 
+.project-details-content h3,
 .project-details-content h4 {
   color: var(--text-main);
   font-size: 0.98rem;
@@ -2855,4 +2858,153 @@ body.light-mode .color-btn.active {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ==========================================================================
+   SEO Breadcrumbs, Reference Guides, Related Tools & Footer CLS Reservation
+   ========================================================================== */
+#site-footer {
+  min-height: 280px;
+}
+
+.shihab_seo_breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin: 0 auto 14px;
+}
+
+.shihab_seo_breadcrumb a {
+  color: var(--primary-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.shihab_seo_breadcrumb a:hover,
+.shihab_seo_breadcrumb a:focus-visible {
+  text-decoration: underline;
+}
+
+.shihab_seo_breadcrumb span[aria-current="page"] {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.shihab_seo_guide {
+  max-width: 960px;
+  width: 100%;
+  margin: 36px auto 16px;
+  padding: 28px 26px;
+  border-radius: 20px;
+  background: var(--uupm-glass-bg);
+  border: 1px solid var(--uupm-glass-border);
+  box-shadow: var(--uupm-card-shadow);
+  color: var(--text-muted);
+  text-align: left;
+}
+
+.shihab_seo_guide h2 {
+  font-family: 'Space Grotesk', 'DM Sans', sans-serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 0 0 10px;
+  letter-spacing: -0.02em;
+}
+
+.shihab_seo_guide h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 20px 0 8px;
+}
+
+.shihab_seo_guide p {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  margin: 0 0 12px;
+}
+
+.shihab_seo_guide ul {
+  padding-left: 20px;
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.shihab_seo_guide li {
+  margin-bottom: 6px;
+}
+
+.shihab_seo_table_wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 12px 0 18px;
+  border-radius: 12px;
+  border: 1px solid var(--uupm-glass-border);
+}
+
+.shihab_seo_table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.shihab_seo_table th,
+.shihab_seo_table td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--uupm-glass-border);
+}
+
+.shihab_seo_table th {
+  color: var(--text-main);
+  font-weight: 700;
+  background: var(--uupm-bg-alt);
+}
+
+.shihab_seo_table td {
+  color: var(--text-muted);
+}
+
+.shihab_seo_table tr:last-child td {
+  border-bottom: none;
+}
+
+.shihab_related_tools {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--uupm-glass-border);
+}
+
+.shihab_related_links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.shihab_related_links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--primary-text);
+  background: var(--tag-blue-bg);
+  border: 1px solid var(--uupm-glass-border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_related_links a:hover,
+.shihab_related_links a:focus-visible {
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
 }

@@ -2,18 +2,49 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0B0B10">
+
+    <!-- Resource Hints -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preload" href="../components/header.html?v=3.2" as="fetch" crossorigin>
+
+    <!-- Pre-paint theme & accent sync -->
+    <script>
+        try {
+            var isLight = localStorage.getItem('mehedi_theme') === 'light';
+            if (isLight) {
+                document.documentElement.classList.add('light-mode');
+                document.documentElement.classList.remove('dark');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
 
     <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function (w, d, s, l, i) {
             w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
+                'gtm.start': new Date().getTime(), event: 'gtm.js'
             }); var f = d.getElementsByTagName(s)[0],
                 j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
                     'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
+        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');
+    </script>
     <!-- End Google Tag Manager -->
-
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3JN6PYW17Z"></script>
@@ -24,33 +55,133 @@
         gtag('config', 'G-3JN6PYW17Z');
     </script>
 
-    <title>Free Image & Audio Converter Online | Compress Video to Audio</title>
-    <meta name="description"
-        content="Fast, private, and free online media converter. Compress and convert PNG, JPG, WEBP, MP4, MOV, and extract high-quality MP3, WAV, and AAC audio instantly.">
-    <meta name="keywords"
-        content="image converter, audio converter, video to audio converter, compress image online, convert mp4 to mp3, free media converter">
+    <title>Image &amp; Audio Converter | Local FFmpeg.wasm Compressor</title>
+    <meta name="description" content="Private client-side media converter: compress PNG, JPG &amp; WebP images, or extract and trim MP3, AAC, WAV &amp; OGG audio from MP4/MOV via FFmpeg.wasm—zero uploads.">
     <link rel="canonical" href="https://sshihabb007.github.io/compressor/">
-    <meta property="og:title" content="Free Image & Audio Converter Online | Compress Video to Audio">
-    <meta property="og:description"
-        content="Fast, private, and free online media converter. Compress and convert PNG, JPG, WEBP, MP4, MOV, and extract high-quality MP3, WAV, and AAC audio instantly.">
-    <meta property="og:url" content="https://sshihabb007.github.io/compressor/">
-    <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+
+    <meta property="og:site_name" content="Mehedi Hasan Shihab">
+    <meta property="og:locale" content="en_US">
     <meta property="og:type" content="website">
+    <meta property="og:title" content="Image &amp; Audio Converter | Local FFmpeg.wasm Compressor">
+    <meta property="og:description" content="Private client-side media converter: compress PNG, JPG &amp; WebP images, or extract and trim MP3, AAC, WAV &amp; OGG audio from MP4/MOV via FFmpeg.wasm—zero uploads.">
+    <meta property="og:url" content="https://sshihabb007.github.io/compressor/">
+    <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Image &amp; Audio Converter — Zero-upload HTML5 Canvas &amp; FFmpeg.wasm media studio">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Free Image & Audio Converter Online | Compress Video to Audio">
-    <meta name="twitter:description"
-        content="Fast, private, and free online media converter. Compress and convert PNG, JPG, WEBP, MP4, MOV, and extract high-quality MP3, WAV, and AAC audio instantly.">
-    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+    <meta name="twitter:title" content="Image &amp; Audio Converter | Local FFmpeg.wasm Compressor">
+    <meta name="twitter:description" content="Private client-side media converter: compress PNG, JPG &amp; WebP images, or extract and trim MP3, AAC, WAV &amp; OGG audio from MP4/MOV via FFmpeg.wasm—zero uploads.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta name="twitter:image:alt" content="Image &amp; Audio Converter — Zero-upload HTML5 Canvas &amp; FFmpeg.wasm media studio">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="../asset/icons/compressor.svg">
     <link rel="icon" type="image/png" href="../asset/fav.png">
-    <link rel="manifest" href="manifest.json?v=2">
-    <meta name="theme-color" content="#6366f1">
-    <link rel="apple-touch-icon" href="../asset/icons/compressor.svg">
-    <link rel="stylesheet" href="../css/style.css?v=3.1">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="apple-touch-icon" href="../asset/fav.png">
+
+    <link rel="stylesheet" href="../css/style.css?v=3.2">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@graph": [
+            {
+                  "@type": "WebSite",
+                  "@id": "https://sshihabb007.github.io/#website",
+                  "url": "https://sshihabb007.github.io/",
+                  "name": "Mehedi Hasan Shihab"
+            },
+            {
+                  "@type": "Person",
+                  "@id": "https://sshihabb007.github.io/#person",
+                  "name": "Mehedi Hasan Shihab",
+                  "url": "https://sshihabb007.github.io/",
+                  "sameAs": [
+                        "https://www.linkedin.com/in/mehedi-hasan-shihab",
+                        "https://github.com/sshihabb007",
+                        "https://www.facebook.com/sshihabb007/",
+                        "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+                  ]
+            },
+            {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://sshihabb007.github.io/compressor/#breadcrumb",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Home",
+                              "item": "https://sshihabb007.github.io/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 2,
+                              "name": "Tools",
+                              "item": "https://sshihabb007.github.io/tools/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 3,
+                              "name": "Image & Audio Converter",
+                              "item": "https://sshihabb007.github.io/compressor/"
+                        }
+                  ]
+            },
+            {
+                  "@type": "WebPage",
+                  "@id": "https://sshihabb007.github.io/compressor/#webpage",
+                  "url": "https://sshihabb007.github.io/compressor/",
+                  "name": "Image & Audio Converter | Local FFmpeg.wasm Compressor",
+                  "description": "Private client-side media converter: compress PNG, JPG & WebP images, or extract and trim MP3, AAC, WAV & OGG audio from MP4/MOV via FFmpeg.wasm—zero uploads.",
+                  "dateModified": "2026-12-10",
+                  "inLanguage": "en",
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  },
+                  "breadcrumb": {
+                        "@id": "https://sshihabb007.github.io/compressor/#breadcrumb"
+                  },
+                  "mainEntity": {
+                        "@id": "https://sshihabb007.github.io/compressor/#webapp"
+                  }
+            },
+            {
+                  "@type": "WebApplication",
+                  "@id": "https://sshihabb007.github.io/compressor/#webapp",
+                  "name": "Image & Audio Converter",
+                  "url": "https://sshihabb007.github.io/compressor/",
+                  "description": "Private client-side media converter: compress PNG, JPG & WebP images, or extract and trim MP3, AAC, WAV & OGG audio from MP4/MOV via FFmpeg.wasm—zero uploads.",
+                  "inLanguage": "en",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Any",
+                  "browserRequirements": "Requires JavaScript, HTML5 Canvas, WebAssembly, and SharedArrayBuffer",
+                  "isAccessibleForFree": true,
+                  "offers": {
+                        "@type": "Offer",
+                        "price": "0",
+                        "priceCurrency": "USD"
+                  },
+                  "featureList": [
+                        "100% client-side batch image compression and conversion (PNG, JPG, WebP) via HTML5 Canvas",
+                        "Quality slider (0-100%), optional 2000px dimension cap, and side-by-side size preview",
+                        "FFmpeg.wasm video-to-audio extraction (MP4, MOV, WebM, TS to MP3, AAC, WAV, OGG up to 200 MB)",
+                        "Interactive WaveSurfer.js v7 waveform trimmer with bitrate, Qscale, sample rate, and channel controls"
+                  ],
+                  "author": {
+                        "@id": "https://sshihabb007.github.io/#person"
+                  },
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  }
+            }
+      ]
+}
+    </script>
     <script src="coi-serviceworker.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -88,6 +219,8 @@
             }
         }
     </script>
+    <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
+    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
     <style>
         input[type="text"],
         select {
@@ -104,9 +237,6 @@
             color: #ffffff !important;
         }
     </style>
-    <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
-    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
-
 </head>
 
 <body class="flex flex-col min-h-screen">
@@ -116,9 +246,23 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <nav aria-label="Primary navigation" class="sr-only">
+            <a href="../">Home</a>
+            <a href="../tools/">Tools (17)</a>
+            <a href="../front/projects">Projects (29)</a>
+            <a href="../front/contact">Contact</a>
+        </nav>
+    </div>
 
     <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col items-center justify-center px-4 py-10">
+        <nav class="shihab_seo_breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../tools/">Tools</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Image & Audio Converter</span>
+        </nav>
         <div
             class="max-w-4xl w-full p-4 sm:p-6 md:p-8 space-y-4 sm:space-y-8 bg-gray-800 rounded-2xl shadow-2xl border border-gray-700 relative mx-auto">
             <!-- Header -->
@@ -128,7 +272,7 @@
                     Image & Audio Converter
                 </h1>
                 <p class="font-medium" style="color: var(--text-muted)">Local, private, and lightning-fast format
-                    conversion by <span style="color: var(--primary-color); font-weight: 600;">MEHEDI HASAN
+                    conversion by <span style="color: var(--primary-text); font-weight: 600;">MEHEDI HASAN
                         SHIHAB</span></p>
             </div>
 
@@ -145,7 +289,7 @@
                             d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
                     </svg>
                     <p class="text-xl text-gray-300 font-medium"><span
-                            class="text-blue-400 font-semibold peer-focus:underline">Click to upload</span> or drag and
+                            class="text-blue-300 font-semibold peer-focus:underline">Click to upload</span> or drag and
                         drop</p>
                     <p class="text-sm text-gray-500">Supports PNG, JPG, WEBP, MP3, WAV, AAC, MP4, WEBM, MOV, TS (up to
                         200MB)</p>
@@ -200,8 +344,8 @@
                         </svg>
                     </div>
                     <div>
-                        <h4 id="Shihab_audioFileNameId"
-                            class="text-lg font-medium text-white max-w-[200px] sm:max-w-xs truncate">audio.mp3</h4>
+                        <h2 id="Shihab_audioFileNameId"
+                            class="text-lg font-medium text-white max-w-[200px] sm:max-w-xs truncate">audio.mp3</h2>
                         <p id="sshihabb007_audioFileSizeId" class="text-sm text-gray-400">0 MB</p>
                     </div>
                 </div>
@@ -233,12 +377,11 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     <!-- Original Image -->
                     <div class="space-y-4">
-                        <h3 class="text-xl font-semibold text-gray-200 flex items-center"><span
-                                class="w-2 h-2 rounded-full bg-gray-400 mr-2"></span> Original File</h3>
+                        <h2 class="text-xl font-semibold text-gray-200 flex items-center"><span
+                                class="w-2 h-2 rounded-full bg-gray-400 mr-2"></span> Original File</h2>
                         <div
                             class="aspect-video bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center border border-gray-700 relative group shadow-inner">
-                            <img id="Shihab_originalImgId" class="max-w-full max-h-full object-contain p-2" src=""
-                                alt="Original Preview">
+                            <img id="Shihab_originalImgId" class="max-w-full max-h-full object-contain p-2" width="640" height="360" decoding="async" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="Original image preview">
                             <div
                                 class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 to-transparent pt-8 pb-3 px-4 text-sm text-center flex justify-between items-end opacity-90 text-white">
                                 <span id="Mehedi_originalSizeId"
@@ -250,12 +393,11 @@
 
                     <!-- Converted Image -->
                     <div class="space-y-4">
-                        <h3 class="text-xl font-semibold text-gray-200 flex items-center"><span
-                                class="w-2 h-2 rounded-full bg-blue-500 mr-2"></span> Converted Result</h3>
+                        <h2 class="text-xl font-semibold text-gray-200 flex items-center"><span
+                                class="w-2 h-2 rounded-full bg-blue-500 mr-2"></span> Converted Result</h2>
                         <div
                             class="aspect-video bg-gray-900 rounded-xl overflow-hidden flex items-center justify-center border border-blue-500/50 relative group shadow-[0_0_15px_rgba(59,130,246,0.15)]">
-                            <img id="Mehedi_convertedImgId" class="max-w-full max-h-full object-contain p-2" src=""
-                                alt="Converted Preview">
+                            <img id="Mehedi_convertedImgId" class="max-w-full max-h-full object-contain p-2" width="640" height="360" decoding="async" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="Converted image preview">
                             <div
                                 class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 to-transparent pt-8 pb-3 px-4 text-sm text-center flex justify-between items-end opacity-90 text-white">
                                 <span id="Shihab_convertedSizeId"
@@ -540,28 +682,51 @@
             }
         </style>
         <script src="script.js"></script>
+    
+        <section class="shihab_seo_guide" aria-labelledby="comp-guide-heading">
+            <h2 id="comp-guide-heading">Supported Formats &amp; Zero-Upload Privacy</h2>
+            <p>Engineered by <a href="../" style="color:var(--primary-text);font-weight:600;">Mehedi Hasan Shihab</a>, this converter runs <strong>HTML5 Canvas</strong> image compression and <strong>FFmpeg.wasm</strong> audio extraction completely inside your device memory—your files never touch a remote server.</p>
+            <div class="shihab_seo_table_wrap">
+                <table class="shihab_seo_table">
+                    <thead><tr><th>Media Type</th><th>Accepted Inputs</th><th>Output Formats</th><th>Controls</th></tr></thead>
+                    <tbody>
+                        <tr><td>Images</td><td>PNG, JPG/JPEG, WebP</td><td>JPEG, PNG, WebP</td><td>0–100% quality slider, optional 2000px resize cap</td></tr>
+                        <tr><td>Audio &amp; Video</td><td>MP3, WAV, AAC, M4A, MP4, MOV, WebM, TS (up to 200 MB)</td><td>MP3, AAC, WAV, OGG</td><td>Waveform trimming, 64–320 kbps bitrate, sample rate &amp; channels</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="shihab_related_tools">
+                <h3>Related Free Media Tools</h3>
+                <div class="shihab_related_links">
+                    <a href="../tools/">All 17 Tools Hub</a>
+                    <a href="../audio-to-text/">ScribeAI Audio to Text</a>
+                    <a href="../universal-downloader/">Universal Downloader</a>
+                    <a href="../qr-generator/">QR Generator Pro</a>
+                    <a href="../">Portfolio Home</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <footer class="sr-only">
+            <a href="../">Mehedi Hasan Shihab Portfolio</a>
+            <a href="../tools/">All 17 Tools &amp; Software Suites</a>
+            <a href="../front/projects">Notable Projects</a>
+            <a href="../front/contact">Contact</a>
+        </footer>
+    </div>
 
     <!-- Custom Cursor -->
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
 
     <!-- Scripts -->
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=3.1"></script>
+    <script src="../js/load-components.js?v=3.2"></script>
+    <script src="../js/theme.js?v=3.2"></script>
     <script src="../js/shihab-security.js"></script>
-    <script>
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('../sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
-            });
-        }
-    </script>
+    <!-- Root sw.js registration omitted here because coi-serviceworker.js manages COOP/COEP isolation for FFmpeg.wasm -->
     <script>
         function sshihabb007_toggleAccordion(panelId, iconId, btnEl) {
             const panel = document.getElementById(panelId);

@@ -1,3 +1,120 @@
+# Robots policy for https://sshihabb007.github.io/
+# AI Content Preferences (IETF draft-romm-aipref-contentsignals)
+# Note: /css/, /js/, and /components/ remain intentionally crawlable for full JS/layout rendering.
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+# --- Search & AI Real-Time Citation Crawlers ---
+User-agent: Googlebot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Bingbot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Applebot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Claude-User
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+# --- AI Model Training Crawlers (Allowed for open-source/portfolio recall; change Allow to Disallow: / to opt out of training) ---
+User-agent: GPTBot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+Disallow: /compressor/ffmpeg-core.wasm
+
 Sitemap: https://sshihabb007.github.io/sitemap.xml

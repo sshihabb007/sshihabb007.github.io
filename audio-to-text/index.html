@@ -2,57 +2,187 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0B0B10">
 
-  <!-- Google Tag Manager -->
-  <script>(function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
-  <!-- End Google Tag Manager -->
+    <!-- Resource Hints -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="../components/header.html?v=3.2" as="fetch" crossorigin>
 
+    <!-- Pre-paint theme & accent sync -->
+    <script>
+        try {
+            var isLight = localStorage.getItem('mehedi_theme') === 'light';
+            if (isLight) {
+                document.documentElement.classList.add('light-mode');
+                document.documentElement.classList.remove('dark');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3JN6PYW17Z"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-3JN6PYW17Z');
-  </script>
+    <!-- Google Tag Manager -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start': new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');
+    </script>
+    <!-- End Google Tag Manager -->
 
-  <title>Free Audio to Text Converter Online | AI Transcription Tool</title>
-  <meta name="description"
-    content="Instantly convert audio to text with our highly accurate AI transcription tool. Free, private, and fast transcription for MP3, WAV, and M4A files.">
-  <meta name="keywords"
-    content="audio to text, transcribe audio to text free, ai transcription, speech to text online, convert voice to text">
-  <link rel="canonical" href="https://sshihabb007.github.io/audio-to-text/">
-  <meta property="og:title" content="Free Audio to Text Converter Online | AI Transcription Tool">
-  <meta property="og:description"
-    content="Instantly convert audio to text with our highly accurate AI transcription tool. Free, private, and fast transcription for MP3, WAV, and M4A files.">
-  <meta property="og:url" content="https://sshihabb007.github.io/audio-to-text/">
-  <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Audio to Text Converter Online | AI Transcription Tool">
-  <meta name="twitter:description"
-    content="Instantly convert audio to text with our highly accurate AI transcription tool. Free, private, and fast transcription for MP3, WAV, and M4A files.">
-  <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3JN6PYW17Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-3JN6PYW17Z');
+    </script>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScribeAI: Free Audio to Text | Local Whisper &amp; Gemini AI</title>
+    <meta name="description" content="Transcribe MP3, WAV, and M4A audio to text in your browser with ScribeAI. Run 100% private local WebGPU Whisper or optional Gemini 2.5 &amp; Groq Whisper V3.">
+    <link rel="canonical" href="https://sshihabb007.github.io/audio-to-text/">
 
-  <link rel="icon" type="image/png" href="../asset/fav.png">
-  <link rel="manifest" href="manifest.json?v=2">
-  <meta name="theme-color" content="#6366f1">
-  <link rel="apple-touch-icon" href="../asset/icons/audio.svg">
-  <link rel="stylesheet" href="../css/style.css?v=3.1">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
+    <meta property="og:site_name" content="Mehedi Hasan Shihab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ScribeAI: Free Audio to Text | Local Whisper &amp; Gemini AI">
+    <meta property="og:description" content="Transcribe MP3, WAV, and M4A audio to text in your browser with ScribeAI. Run 100% private local WebGPU Whisper or optional Gemini 2.5 &amp; Groq Whisper V3.">
+    <meta property="og:url" content="https://sshihabb007.github.io/audio-to-text/">
+    <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="ScribeAI Audio to Text — Local WebGPU Whisper, Gemini 2.5 &amp; Groq transcription web app">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ScribeAI: Free Audio to Text | Local Whisper &amp; Gemini AI">
+    <meta name="twitter:description" content="Transcribe MP3, WAV, and M4A audio to text in your browser with ScribeAI. Run 100% private local WebGPU Whisper or optional Gemini 2.5 &amp; Groq Whisper V3.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta name="twitter:image:alt" content="ScribeAI Audio to Text — Local WebGPU Whisper, Gemini 2.5 &amp; Groq transcription web app">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="../asset/icons/audio.svg">
+    <link rel="icon" type="image/png" href="../asset/fav.png">
+    <link rel="apple-touch-icon" href="../asset/fav.png">
+
+    <link rel="stylesheet" href="../css/style.css?v=3.2">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@graph": [
+            {
+                  "@type": "WebSite",
+                  "@id": "https://sshihabb007.github.io/#website",
+                  "url": "https://sshihabb007.github.io/",
+                  "name": "Mehedi Hasan Shihab"
+            },
+            {
+                  "@type": "Person",
+                  "@id": "https://sshihabb007.github.io/#person",
+                  "name": "Mehedi Hasan Shihab",
+                  "url": "https://sshihabb007.github.io/",
+                  "sameAs": [
+                        "https://www.linkedin.com/in/mehedi-hasan-shihab",
+                        "https://github.com/sshihabb007",
+                        "https://www.facebook.com/sshihabb007/",
+                        "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+                  ]
+            },
+            {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://sshihabb007.github.io/audio-to-text/#breadcrumb",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Home",
+                              "item": "https://sshihabb007.github.io/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 2,
+                              "name": "Tools",
+                              "item": "https://sshihabb007.github.io/tools/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 3,
+                              "name": "ScribeAI — Audio to Text",
+                              "item": "https://sshihabb007.github.io/audio-to-text/"
+                        }
+                  ]
+            },
+            {
+                  "@type": "WebPage",
+                  "@id": "https://sshihabb007.github.io/audio-to-text/#webpage",
+                  "url": "https://sshihabb007.github.io/audio-to-text/",
+                  "name": "ScribeAI: Free Audio to Text | Local Whisper & Gemini AI",
+                  "description": "Transcribe MP3, WAV, and M4A audio to text in your browser with ScribeAI. Run 100% private local WebGPU Whisper or optional Gemini 2.5 & Groq Whisper V3.",
+                  "dateModified": "2026-12-10",
+                  "inLanguage": "en",
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  },
+                  "breadcrumb": {
+                        "@id": "https://sshihabb007.github.io/audio-to-text/#breadcrumb"
+                  },
+                  "mainEntity": {
+                        "@id": "https://sshihabb007.github.io/audio-to-text/#webapp"
+                  }
+            },
+            {
+                  "@type": "WebApplication",
+                  "@id": "https://sshihabb007.github.io/audio-to-text/#webapp",
+                  "name": "ScribeAI — Audio to Text",
+                  "url": "https://sshihabb007.github.io/audio-to-text/",
+                  "description": "Transcribe MP3, WAV, and M4A audio to text in your browser with ScribeAI. Run 100% private local WebGPU Whisper or optional Gemini 2.5 & Groq Whisper V3.",
+                  "inLanguage": "en",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Any",
+                  "browserRequirements": "Requires JavaScript, HTML5 Web Audio API, and WebGPU or WebAssembly",
+                  "isAccessibleForFree": true,
+                  "offers": {
+                        "@type": "Offer",
+                        "price": "0",
+                        "priceCurrency": "USD"
+                  },
+                  "featureList": [
+                        "100% on-device local Whisper transcription (whisper-base.en) via WebGPU/WASM Web Worker",
+                        "Optional BYO-key Google Gemini 2.5 Flash-Lite resumable upload for long audio up to 2 GB",
+                        "Optional BYO-key Groq Whisper Large V3 Turbo mode for audio clips up to 25 MB",
+                        "Supports MP3, WAV, and M4A files with live progress tracking and 1-click copy"
+                  ],
+                  "author": {
+                        "@id": "https://sshihabb007.github.io/#person"
+                  },
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  }
+            }
+      ]
+}
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
     tailwind.config = {
       corePlugins: { preflight: false },
       theme: {
@@ -80,7 +210,7 @@
       }
     }
   </script>
-  <style>
+    <style>
     input[type="password"],
     select {
       color: var(--text-main) !important;
@@ -102,9 +232,23 @@
   <!-- End Google Tag Manager (noscript) -->
 
   <!-- Header -->
-  <div id="site-header" data-basepath="../"></div>
+  <div id="site-header" data-basepath="../">
+        <nav aria-label="Primary navigation" class="sr-only">
+            <a href="../">Home</a>
+            <a href="../tools/">Tools (17)</a>
+            <a href="../front/projects">Projects (29)</a>
+            <a href="../front/contact">Contact</a>
+        </nav>
+    </div>
 
   <main class="w-full max-w-7xl mx-auto flex-grow flex items-center justify-center px-4 py-10">
+        <nav class="shihab_seo_breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../tools/">Tools</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">ScribeAI — Audio to Text</span>
+        </nav>
     <div class="w-full">
       <div
         class="max-w-4xl mx-auto mb-12 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shihab_header mehedi_head sshihabb007_top border-b pb-6"
@@ -112,10 +256,10 @@
         <div>
           <h1
             class="text-3xl sm:text-4xl font-bold tracking-tight text-white shihab_title mehedi_h1 sshihabb007_heading">
-            Scribe<span class="text-indigo-500 shihab_span mehedi_text_color sshihabb007_ai">AI</span></h1>
+            Scribe<span class="text-indigo-400 shihab_span mehedi_text_color sshihabb007_ai">AI</span> <span class="sr-only">— Audio to Text Converter</span></h1>
           <p class="mt-1 sm:mt-2 text-sm sm:text-base shihab_desc mehedi_p sshihabb007_subtitle"
             style="color: var(--text-muted)">Private, browser-based transcription for long audio. By <span
-              style="color: var(--primary-color); font-weight: 600;">MEHEDI HASAN SHIHAB</span>.</p>
+              style="color: var(--primary-text); font-weight: 600;">MEHEDI HASAN SHIHAB</span>.</p>
         </div>
         <div class="mt-4 sm:mt-0 w-full sm:w-auto">
           <button id="shihab_settings_btn"
@@ -128,7 +272,7 @@
         <!-- Drop Zone -->
         <div id="shihab_drop_zone"
           class="border-2 border-dashed border-zinc-800 rounded-2xl p-6 md:p-12 text-center hover:border-indigo-500 transition-colors cursor-pointer group mehedi_drop_box sshihabb007_upload_area">
-          <input type="file" id="mehedi_audio_input" class="hidden shihab_file_input sshihabb007_hidden_input"
+          <input type="file" id="mehedi_audio_input" aria-label="Upload audio file for transcription" class="hidden shihab_file_input sshihabb007_hidden_input"
             accept="audio/*">
           <div class="text-zinc-500 group-hover:text-zinc-300 shihab_drop_text mehedi_hover_text sshihabb007_inner_div">
             <p class="text-lg shihab_p1 mehedi_drag_text sshihabb007_para1">Drag & drop your audio file here</p>
@@ -171,13 +315,13 @@
           <!-- How to Use -->
           <div
             class="bg-zinc-900/50 rounded-xl p-6 border border-zinc-800/50 shihab_card1 mehedi_step_box sshihabb007_usage">
-            <h3 class="text-xl font-bold text-indigo-400 mb-4 shihab_h3_1 mehedi_title_steps sshihabb007_head2">⚡ How to
-              Use</h3>
+            <h2 class="text-xl font-bold text-indigo-400 mb-4 shihab_h3_1 mehedi_title_steps sshihabb007_head2">⚡ How to
+              Use</h2>
             <ol
               class="list-decimal list-inside space-y-2 text-zinc-400 text-sm shihab_list mehedi_ol sshihabb007_steps">
               <li>Click <strong class="text-zinc-200">⚙️ Settings</strong> (top right) to configure your AI.</li>
-              <li>Enter your <strong class="text-zinc-200">Google AI Studio</strong> or <strong
-                  class="text-zinc-200">Groq</strong> API Key.</li>
+              <li>Optionally enter a <strong class="text-zinc-200">Google AI Studio</strong> or <strong
+                  class="text-zinc-200">Groq</strong> API Key (not required for Local Browser AI).</li>
               <li>Select your preferred <strong class="text-zinc-200">Transcription Engine</strong>.</li>
               <li>Drag & Drop any audio file (MP3, WAV, M4A).</li>
               <li>Click <strong class="text-zinc-200">Copy Text</strong> when the transcription finishes!</li>
@@ -187,10 +331,10 @@
           <!-- Features -->
           <div
             class="bg-zinc-900/50 rounded-xl p-6 border border-zinc-800/50 shihab_card2 mehedi_feat_box sshihabb007_features">
-            <h3 class="text-xl font-bold text-indigo-400 mb-4 shihab_h3_2 mehedi_title_feat sshihabb007_head3">✨ Key
-              Features</h3>
+            <h2 class="text-xl font-bold text-indigo-400 mb-4 shihab_h3_2 mehedi_title_feat sshihabb007_head3">✨ Key
+              Features</h2>
             <ul class="space-y-2 text-zinc-400 text-sm shihab_ul mehedi_ul sshihabb007_feat_list">
-              <li>👉 <strong class="text-zinc-200">Gemini 2.5 Flash:</strong> Deep multimodal analysis for massive
+              <li>👉 <strong class="text-zinc-200">Gemini 2.5 Flash-Lite:</strong> Deep multimodal analysis for massive
                 files (including songs).</li>
               <li>👉 <strong class="text-zinc-200">Groq Whisper V3:</strong> Lightning-fast hardware processing for
                 files under 25MB.</li>
@@ -208,18 +352,18 @@
         class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-50 shihab_modal mehedi_modal_overlay sshihabb007_modal_bg">
         <div
           class="bg-zinc-900 rounded-xl p-5 sm:p-8 w-full max-w-md border border-zinc-700 shihab_modal_content mehedi_modal_box sshihabb007_modal_inner m-4">
-          <h2 class="text-2xl font-bold text-white mb-6 shihab_modal_title mehedi_h2 sshihabb007_settings_head">Settings
-          </h2>
+          <h3 class="text-2xl font-bold text-white mb-6 shihab_modal_title mehedi_h2 sshihabb007_settings_head">Settings
+          </h3>
 
           <div class="space-y-4 shihab_settings_space mehedi_form_space sshihabb007_form_group">
             <!-- Engine Selector -->
             <div>
-              <label
+              <label for="shihab_engine_select"
                 class="block text-sm font-medium text-zinc-400 mb-1 shihab_label1 mehedi_engine_lbl sshihabb007_lbl_engine">Transcription
                 Engine</label>
               <select id="shihab_engine_select"
                 class="w-full bg-zinc-800 border border-zinc-700 text-white rounded-lg p-2 focus:border-indigo-500 outline-none shihab_select mehedi_engine_select sshihabb007_select">
-                <option value="gemini" class="shihab_opt2 mehedi_opt_gemini sshihabb007_gemini">Google Gemini 2.5 Flash (Best for Songs/Huge Files)</option>
+                <option value="gemini" class="shihab_opt2 mehedi_opt_gemini sshihabb007_gemini">Google Gemini 2.5 Flash-Lite (Best for Songs/Huge Files)</option>
                 <option value="groq" class="shihab_opt3 mehedi_opt_groq sshihabb007_groq">Groq Whisper V3 (Fastest for &lt;25MB)</option>
                 <option value="local" class="shihab_opt1 mehedi_opt_local sshihabb007_local">Local Browser AI (Whisper Base)</option>
               </select>
@@ -227,7 +371,7 @@
 
             <!-- Gemini Key -->
             <div>
-              <label
+              <label for="shihab_gemini_key"
                 class="block text-sm font-medium text-zinc-400 mb-1 shihab_label2 mehedi_gemini_lbl sshihabb007_lbl_gemini">Google
                 AI Studio (Gemini) Key</label>
               <input type="password" id="shihab_gemini_key"
@@ -237,7 +381,7 @@
 
             <!-- Groq Key -->
             <div>
-              <label
+              <label for="shihab_groq_key"
                 class="block text-sm font-medium text-zinc-400 mb-1 shihab_label3 mehedi_groq_lbl sshihabb007_lbl_groq">Groq
                 API Key</label>
               <input type="password" id="shihab_groq_key"
@@ -258,18 +402,50 @@
 
       <script type="module" src="shihab_main.js"></script>
     </div> <!-- Close w-full div -->
-  </main>
+  
+        <section class="shihab_seo_guide" aria-labelledby="scribe-guide-heading">
+            <h2 id="scribe-guide-heading">Compare ScribeAI Transcription Engines</h2>
+            <p><strong>ScribeAI</strong> by <a href="../" style="color:var(--primary-text);font-weight:600;">Mehedi Hasan Shihab</a> lets you choose between zero-upload on-device browser transcription or high-speed cloud APIs using your own key.</p>
+            <div class="shihab_seo_table_wrap">
+                <table class="shihab_seo_table">
+                    <thead><tr><th>Engine</th><th>Privacy &amp; Key</th><th>Max File Size</th><th>Best For</th></tr></thead>
+                    <tbody>
+                        <tr><td>Local Browser AI (Whisper Base)</td><td>100% on-device (no API key needed)</td><td>Browser memory</td><td>Private meetings, offline voice notes</td></tr>
+                        <tr><td>Google Gemini 2.5 Flash-Lite</td><td>BYO Google AI Studio key</td><td>Up to 2 GB</td><td>Long lectures, podcasts, songs</td></tr>
+                        <tr><td>Groq Whisper Large V3 Turbo</td><td>BYO Groq API key</td><td>Up to 25 MB</td><td>Ultra-fast multilingual clips</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="shihab_related_tools">
+                <h3>Related Free Media &amp; AI Tools</h3>
+                <div class="shihab_related_links">
+                    <a href="../tools/">All 17 Tools Hub</a>
+                    <a href="../compressor/">Image &amp; Audio Converter</a>
+                    <a href="../universal-downloader/">Universal Downloader</a>
+                    <a href="https://aielts.com.au/" target="_blank" rel="noopener noreferrer">AIELTS AI Platform</a>
+                    <a href="../qr-generator/">QR Generator Pro</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
   <!-- Footer -->
-  <div id="site-footer"></div>
+  <div id="site-footer" data-basepath="../">
+        <footer class="sr-only">
+            <a href="../">Mehedi Hasan Shihab Portfolio</a>
+            <a href="../tools/">All 17 Tools &amp; Software Suites</a>
+            <a href="../front/projects">Notable Projects</a>
+            <a href="../front/contact">Contact</a>
+        </footer>
+    </div>
 
   <!-- Custom Cursor -->
   <div class="cursor-dot"></div>
   <div class="cursor-outline"></div>
 
   <!-- Scripts -->
-  <script src="../js/load-components.js?v=3.1"></script>
-  <script src="../js/theme.js?v=3.1"></script>
+  <script src="../js/load-components.js?v=3.2"></script>
+  <script src="../js/theme.js?v=3.2"></script>
   <script src="../js/shihab-security.js"></script>
   <script>
     if ('serviceWorker' in navigator) {

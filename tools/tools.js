@@ -1205,16 +1205,49 @@
     shihab_lastFocusedTrigger = null;
   }
 
+  let shihab_urlSyncTimer = null;
+
+  function mehedi_scheduleUrlSync() {
+    if (shihab_urlSyncTimer) {
+      clearTimeout(shihab_urlSyncTimer);
+    }
+    shihab_urlSyncTimer = setTimeout(() => {
+      shihab_urlSyncTimer = null;
+      mehedi_syncUrlParams();
+    }, 750);
+  }
+
   // Event Wiring: Search & Filters
   if (shihab_searchInput) {
     shihab_searchInput.addEventListener('input', (e) => {
       shihab_searchQuery = e.target.value;
-      mehedi_applyFilters(true);
+      mehedi_applyFilters(false);
+      mehedi_scheduleUrlSync();
+    });
+    shihab_searchInput.addEventListener('blur', () => {
+      if (shihab_urlSyncTimer) {
+        clearTimeout(shihab_urlSyncTimer);
+        shihab_urlSyncTimer = null;
+      }
+      mehedi_syncUrlParams();
+    });
+    shihab_searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        if (shihab_urlSyncTimer) {
+          clearTimeout(shihab_urlSyncTimer);
+          shihab_urlSyncTimer = null;
+        }
+        mehedi_syncUrlParams();
+      }
     });
   }
 
   if (shihab_searchClear) {
     shihab_searchClear.addEventListener('click', () => {
+      if (shihab_urlSyncTimer) {
+        clearTimeout(shihab_urlSyncTimer);
+        shihab_urlSyncTimer = null;
+      }
       shihab_searchQuery = '';
       if (shihab_searchInput) {
         shihab_searchInput.value = '';

@@ -1,17 +1,19 @@
-const CACHE_NAME = 'sshihabb007-pwa-v27';
+const CACHE_NAME = 'sshihabb007-pwa-v28';
 const CORE_SHELL_ASSETS = [
     './',
     './manifest.json',
-    './css/style.css?v=3.1',
-    './js/theme.js?v=3.1',
-    './js/load-components.js?v=3.1',
-    './js/portfolio-uupm.js?v=3.2',
+    './css/style.css?v=3.2',
+    './js/theme.js?v=3.2',
+    './js/load-components.js?v=3.2',
+    './js/portfolio-uupm.js?v=3.3',
     './js/shihab-security.js',
     './asset/fav.png',
-    './components/header.html?v=3.1',
-    './components/footer.html?v=3.1',
-    './front/projects.html',
-    './front/contact.html'
+    './asset/og-card.jpg',
+    './components/header.html?v=3.2',
+    './components/footer.html?v=3.2',
+    './tools/',
+    './front/projects',
+    './front/contact'
 ];
 
 self.addEventListener('install', (event) => {

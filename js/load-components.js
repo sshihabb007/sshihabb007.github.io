@@ -158,7 +158,7 @@
 
         // Fetch header and footer in parallel for lowest latency
         try {
-            const cacheBuster = '?v=3.1';
+            const cacheBuster = '?v=3.2';
             const [headerRes, footerRes] = await Promise.all([
                 headerPlaceholder ? fetch(basePath + 'components/header.html' + cacheBuster) : Promise.resolve(null),
                 footerPlaceholder ? fetch(basePath + 'components/footer.html' + cacheBuster) : Promise.resolve(null)
@@ -331,6 +331,32 @@
         const isStandalone = ('standalone' in window.navigator) && Boolean(window.navigator.standalone);
         if (isIos && !isStandalone) {
             setTimeout(shihab_showInstallPopup, 1200);
+        }
+
+        // Lightweight GA4 / GTM conversion tracking for events Enhanced Measurement doesn't auto-capture
+        if (!window.__shihabAnalyticsBound) {
+            window.__shihabAnalyticsBound = true;
+            const trackEvent = (name, params) => {
+                try {
+                    if (typeof window.gtag === 'function') {
+                        window.gtag('event', name, params);
+                    } else if (Array.isArray(window.dataLayer)) {
+                        window.dataLayer.push(Object.assign({ event: name }, params));
+                    }
+                } catch (e) { /* ignore telemetry errors */ }
+            };
+            document.addEventListener('click', (ev) => {
+                const a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+                if (!a) return;
+                const href = a.getAttribute('href') || '';
+                if (href.startsWith('mailto:')) {
+                    trackEvent('contact_email_click', { link_url: href, page_path: window.location.pathname });
+                } else if (/shihabCV\.pdf/i.test(href)) {
+                    trackEvent('resume_download', { file_name: 'shihabCV.pdf', page_path: window.location.pathname });
+                } else if (/^https?:\/\/github\.com\/sshihabb007\//i.test(href)) {
+                    trackEvent('github_repo_click', { link_url: href, link_text: (a.textContent || '').trim().slice(0, 60) });
+                }
+            }, { passive: true });
         }
     }
 

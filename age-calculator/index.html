@@ -2,15 +2,47 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0B0B10">
+
+    <!-- Resource Hints -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="../components/header.html?v=3.2" as="fetch" crossorigin>
+
+    <!-- Pre-paint theme & accent sync -->
+    <script>
+        try {
+            var isLight = localStorage.getItem('mehedi_theme') === 'light';
+            if (isLight) {
+                document.documentElement.classList.add('light-mode');
+                document.documentElement.classList.remove('dark');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
+
     <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function (w, d, s, l, i) {
             w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
+                'gtm.start': new Date().getTime(), event: 'gtm.js'
             }); var f = d.getElementsByTagName(s)[0],
                 j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
                     'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
+        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');
+    </script>
     <!-- End Google Tag Manager -->
 
     <!-- Google tag (gtag.js) -->
@@ -22,40 +54,139 @@
         gtag('config', 'G-3JN6PYW17Z');
     </script>
 
-    <title>Accurate Age Calculator Online | Calculate Exact Age from Date of Birth</title>
-    <meta name="description"
-        content="Use our free online Age Calculator to instantly find your exact age in years, months, days, and seconds. Calculate age difference and next birthday countdown.">
-    <meta name="keywords"
-        content="age calculator, online age calculator, date of birth calculator, calculate age difference, chronological age calculator">
+    <title>Age Calculator Pro | Exact Age, Zodiac &amp; Life Stats</title>
+    <meta name="description" content="Calculate your exact age in years, months, and days with Age Calculator Pro. View birthday countdown, generation, Western &amp; Chinese zodiac, and life stats.">
     <link rel="canonical" href="https://sshihabb007.github.io/age-calculator/">
-    <meta property="og:title" content="Accurate Age Calculator Online | Calculate Exact Age from Date of Birth">
-    <meta property="og:description"
-        content="Use our free online Age Calculator to instantly find your exact age in years, months, days, and seconds. Calculate age difference and next birthday countdown.">
-    <meta property="og:url" content="https://sshihabb007.github.io/age-calculator/">
-    <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+
+    <meta property="og:site_name" content="Mehedi Hasan Shihab">
+    <meta property="og:locale" content="en_US">
     <meta property="og:type" content="website">
+    <meta property="og:title" content="Age Calculator Pro | Exact Age, Zodiac &amp; Life Stats">
+    <meta property="og:description" content="Calculate your exact age in years, months, and days with Age Calculator Pro. View birthday countdown, generation, Western &amp; Chinese zodiac, and life stats.">
+    <meta property="og:url" content="https://sshihabb007.github.io/age-calculator/">
+    <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Age Calculator Pro — Exact Age, Birthday Countdown, Zodiac &amp; Life Statistics web tool">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Accurate Age Calculator Online | Calculate Exact Age from Date of Birth">
-    <meta name="twitter:description"
-        content="Use our free online Age Calculator to instantly find your exact age in years, months, days, and seconds. Calculate age difference and next birthday countdown.">
-    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+    <meta name="twitter:title" content="Age Calculator Pro | Exact Age, Zodiac &amp; Life Stats">
+    <meta name="twitter:description" content="Calculate your exact age in years, months, and days with Age Calculator Pro. View birthday countdown, generation, Western &amp; Chinese zodiac, and life stats.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta name="twitter:image:alt" content="Age Calculator Pro — Exact Age, Birthday Countdown, Zodiac &amp; Life Statistics web tool">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/svg+xml" href="../asset/icons/age.svg">
     <link rel="icon" type="image/png" href="../asset/fav.png">
-    <link rel="manifest" href="manifest.json?v=2">
-    <meta name="theme-color" content="#6366f1">
-    <link rel="apple-touch-icon" href="../asset/icons/age.svg">
-    <link rel="stylesheet" href="../css/style.css?v=3.1">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="apple-touch-icon" href="../asset/fav.png">
+
+    <link rel="stylesheet" href="../css/style.css?v=3.2">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@graph": [
+            {
+                  "@type": "WebSite",
+                  "@id": "https://sshihabb007.github.io/#website",
+                  "url": "https://sshihabb007.github.io/",
+                  "name": "Mehedi Hasan Shihab"
+            },
+            {
+                  "@type": "Person",
+                  "@id": "https://sshihabb007.github.io/#person",
+                  "name": "Mehedi Hasan Shihab",
+                  "url": "https://sshihabb007.github.io/",
+                  "sameAs": [
+                        "https://www.linkedin.com/in/mehedi-hasan-shihab",
+                        "https://github.com/sshihabb007",
+                        "https://www.facebook.com/sshihabb007/",
+                        "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+                  ]
+            },
+            {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://sshihabb007.github.io/age-calculator/#breadcrumb",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Home",
+                              "item": "https://sshihabb007.github.io/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 2,
+                              "name": "Tools",
+                              "item": "https://sshihabb007.github.io/tools/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 3,
+                              "name": "Age Calculator Pro",
+                              "item": "https://sshihabb007.github.io/age-calculator/"
+                        }
+                  ]
+            },
+            {
+                  "@type": "WebPage",
+                  "@id": "https://sshihabb007.github.io/age-calculator/#webpage",
+                  "url": "https://sshihabb007.github.io/age-calculator/",
+                  "name": "Age Calculator Pro | Exact Age, Zodiac & Life Stats",
+                  "description": "Calculate your exact age in years, months, and days with Age Calculator Pro. View birthday countdown, generation, Western & Chinese zodiac, and life stats.",
+                  "dateModified": "2026-12-10",
+                  "inLanguage": "en",
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  },
+                  "breadcrumb": {
+                        "@id": "https://sshihabb007.github.io/age-calculator/#breadcrumb"
+                  },
+                  "mainEntity": {
+                        "@id": "https://sshihabb007.github.io/age-calculator/#webapp"
+                  }
+            },
+            {
+                  "@type": "WebApplication",
+                  "@id": "https://sshihabb007.github.io/age-calculator/#webapp",
+                  "name": "Age Calculator Pro",
+                  "url": "https://sshihabb007.github.io/age-calculator/",
+                  "description": "Calculate your exact age in years, months, and days with Age Calculator Pro. View birthday countdown, generation, Western & Chinese zodiac, and life stats.",
+                  "inLanguage": "en",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Any",
+                  "browserRequirements": "Requires JavaScript and HTML5",
+                  "isAccessibleForFree": true,
+                  "offers": {
+                        "@type": "Offer",
+                        "price": "0",
+                        "priceCurrency": "USD"
+                  },
+                  "featureList": [
+                        "Calendar-accurate chronological age in years, months, and days",
+                        "Next birthday countdown and weekday of birth detection",
+                        "Generation cohort, Western zodiac, Chinese zodiac, and 80-year life journey bar",
+                        "Total months, weeks, days, hours, estimated heartbeats, hours slept, and 1-click copy"
+                  ],
+                  "author": {
+                        "@id": "https://sshihabb007.github.io/#person"
+                  },
+                  "isPartOf": {
+                        "@id": "https://sshihabb007.github.io/#website"
+                  }
+            }
+      ]
+}
+    </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             corePlugins: { preflight: false }
         }
     </script>
-
     <style>
         .sshihab007-glass {
             background: var(--bg-card);
@@ -63,7 +194,7 @@
         }
 
         .sshihab007-accent {
-            color: var(--primary-color);
+            color: var(--primary-text);
         }
 
         input[type="date"] {
@@ -115,9 +246,23 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Navbar -->
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <nav aria-label="Primary navigation" class="sr-only">
+            <a href="../">Home</a>
+            <a href="../tools/">Tools (17)</a>
+            <a href="../front/projects">Projects (29)</a>
+            <a href="../front/contact">Contact</a>
+        </nav>
+    </div>
 
     <main class="flex-grow w-full mx-auto px-4 py-12 max-w-5xl">
+        <nav class="shihab_seo_breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../tools/">Tools</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Age Calculator Pro</span>
+        </nav>
         <!-- Header -->
         <div
             class="mb-8 md:mb-12 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b pb-4 border-[var(--border-color)]">
@@ -262,18 +407,54 @@
                 </div>
             </div>
         </div>
+    
+        <section class="shihab_seo_guide" aria-labelledby="age-guide-heading">
+            <h2 id="age-guide-heading">How Exact Chronological Age Is Calculated</h2>
+            <p><strong>Age Calculator Pro</strong> by <a href="../" style="color:var(--primary-text);font-weight:600;">Mehedi Hasan Shihab</a> computes your calendar-accurate age in years, months, and days while accounting for leap years and varying 28-, 30-, and 31-day months—100% locally in your browser.</p>
+            <h3>Generational Cohorts Reference</h3>
+            <div class="shihab_seo_table_wrap">
+                <table class="shihab_seo_table">
+                    <thead><tr><th>Generation</th><th>Birth Year Range</th></tr></thead>
+                    <tbody>
+                        <tr><td>Silent Generation</td><td>1928 – 1945</td></tr>
+                        <tr><td>Baby Boomers</td><td>1946 – 1964</td></tr>
+                        <tr><td>Generation X</td><td>1965 – 1980</td></tr>
+                        <tr><td>Millennials (Gen Y)</td><td>1981 – 1996</td></tr>
+                        <tr><td>Generation Z</td><td>1997 – 2012</td></tr>
+                        <tr><td>Generation Alpha</td><td>2013 – Present</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="shihab_related_tools">
+                <h3>Related Free Tools</h3>
+                <div class="shihab_related_links">
+                    <a href="../tools/">All 17 Tools Hub</a>
+                    <a href="../bmi-calculator/">BMI Calculator Pro</a>
+                    <a href="../advanced-calculator/">Scientific Calculator</a>
+                    <a href="../qr-generator/">QR Generator Pro</a>
+                    <a href="../currency-converter/">Currency Converter Pro</a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <footer class="sr-only">
+            <a href="../">Mehedi Hasan Shihab Portfolio</a>
+            <a href="../tools/">All 17 Tools &amp; Software Suites</a>
+            <a href="../front/projects">Notable Projects</a>
+            <a href="../front/contact">Contact</a>
+        </footer>
+    </div>
 
     <!-- Custom Cursor -->
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
 
     <!-- Scripts -->
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=3.1"></script>
+    <script src="../js/load-components.js?v=3.2"></script>
+    <script src="../js/theme.js?v=3.2"></script>
     <script src="../js/shihab-security.js"></script>
 
     <script>

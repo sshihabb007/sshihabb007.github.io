@@ -437,3 +437,5 @@ function Shihab_commitCalculation() {
         setTimeout(() => sshihabb007_errorBox.style.opacity = '0', 2000);
     }
 }
+
+document.addEventListener("DOMContentLoaded", () => { const mqTa = document.querySelector("#mehedi_mathInput textarea"); if (mqTa) mqTa.setAttribute("aria-label", "Mathematical expression input"); });

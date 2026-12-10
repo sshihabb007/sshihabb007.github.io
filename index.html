@@ -4,7 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#0B0B10">
+
+    <!-- Resource Hints -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="components/header.html?v=3.2" as="fetch" crossorigin>
 
     <!-- Pre-paint theme & accent sync (prevents Light Mode FOUC) -->
     <script>
@@ -20,14 +31,17 @@
     </script>
 
     <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function (w, d, s, l, i) {
             w[l] = w[l] || []; w[l].push({
                 'gtm.start':
                     new Date().getTime(), event: 'gtm.js'
             }); var f = d.getElementsByTagName(s)[0],
                 j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
                     'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
+        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');
+    </script>
     <!-- End Google Tag Manager -->
 
     <!-- Google tag (gtag.js) -->
@@ -39,53 +53,328 @@
         gtag('config', 'G-3JN6PYW17Z');
     </script>
 
-    <title>Mehedi Hasan Shihab | Senior Software Engineer &amp; AI Developer</title>
+    <title>Mehedi Hasan Shihab | Senior Software &amp; AI Engineer</title>
     <meta name="description"
-        content="Portfolio of Mehedi Hasan Shihab. Senior Software Engineer at BERI &amp; Remote Developer at MAC Technology Australia with expertise in Full-Stack Web, C#/.NET, Manifest V3 Extensions, and Gemini AI.">
+        content="Mehedi Hasan Shihab, Senior Software Engineer at BERI &amp; MAC Technology AU. Explore 29+ projects &amp; 17 tools in Rust, Next.js 15, PostgreSQL, MCP &amp; Gemini AI.">
     <link rel="canonical" href="https://sshihabb007.github.io/">
-    <meta property="og:title" content="Mehedi Hasan Shihab — Senior Software Engineer &amp; AI Developer">
+
+    <meta property="og:site_name" content="Mehedi Hasan Shihab">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="profile">
+    <meta property="profile:first_name" content="Mehedi Hasan">
+    <meta property="profile:last_name" content="Shihab">
+    <meta property="profile:username" content="sshihabb007">
+    <meta property="og:title" content="Mehedi Hasan Shihab | Senior Software &amp; AI Engineer">
     <meta property="og:description"
-        content="Explore 29+ projects and 17 tools &amp; software suites by Mehedi Hasan Shihab across Next.js, PostgreSQL, Rust, React, Node.js, C#/.NET, Laravel, and Gemini AI.">
+        content="Mehedi Hasan Shihab, Senior Software Engineer at BERI &amp; MAC Technology AU. Explore 29+ projects &amp; 17 tools in Rust, Next.js 15, PostgreSQL, MCP &amp; Gemini AI.">
     <meta property="og:url" content="https://sshihabb007.github.io/">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+    <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Mehedi Hasan Shihab — Senior Software &amp; AI Engineer portfolio and open-source tools card">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mehedi Hasan Shihab — Senior Software Engineer">
+    <meta name="twitter:title" content="Mehedi Hasan Shihab | Senior Software &amp; AI Engineer">
     <meta name="twitter:description"
-        content="Senior Software Engineer at BERI. 29+ shipped projects, 17 software &amp; web tools, and 5 verified Google for Education &amp; Gemini certifications.">
-    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+        content="Mehedi Hasan Shihab, Senior Software Engineer at BERI &amp; MAC Technology AU. Explore 29+ projects &amp; 17 tools in Rust, Next.js 15, PostgreSQL, MCP &amp; Gemini AI.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta name="twitter:image:alt" content="Mehedi Hasan Shihab — Senior Software &amp; AI Engineer portfolio and open-source tools card">
 
     <link rel="icon" type="image/png" href="asset/fav.png">
     <link rel="manifest" href="manifest.json">
     <link rel="apple-touch-icon" href="asset/fav.png">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preload" href="components/header.html?v=3.1" as="fetch" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css?v=3.1">
+    <link rel="stylesheet" href="css/style.css?v=3.2">
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
-      "@type": "Person",
-      "name": "Mehedi Hasan Shihab",
-      "url": "https://sshihabb007.github.io/",
-      "image": "https://sshihabb007.github.io/asset/Shihab.jpg",
-      "sameAs": [
-        "https://www.linkedin.com/in/mehedi-hasan-shihab",
-        "https://github.com/sshihabb007",
-        "https://www.facebook.com/sshihabb007/",
-        "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-      ],
-      "jobTitle": "Senior Software Engineer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Bangladesh Education and Research Institute (BERI)"
-      }
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "Mehedi Hasan Shihab Portfolio & Tools"],
+          "description": "Portfolio, open-source software suites, and free client-side web tools by Mehedi Hasan Shihab.",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://sshihabb007.github.io/#person"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://sshihabb007.github.io/tools/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://sshihabb007.github.io/#webpage",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab | Senior Software & AI Engineer",
+          "description": "Mehedi Hasan Shihab, Senior Software Engineer at BERI & MAC Technology AU. Explore 29+ projects & 17 tools in Rust, Next.js 15, PostgreSQL, MCP & Gemini AI.",
+          "dateModified": "2026-12-10",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://sshihabb007.github.io/#website"
+          },
+          "mainEntity": {
+            "@id": "https://sshihabb007.github.io/#person"
+          },
+          "hasPart": {
+            "@id": "https://sshihabb007.github.io/#flagship-software"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [
+              ".shihab_hero_h1",
+              ".shihab_hero_lead"
+            ]
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://sshihabb007.github.io/#person",
+          "name": "Mehedi Hasan Shihab",
+          "givenName": "Mehedi Hasan",
+          "familyName": "Shihab",
+          "alternateName": ["sshihabb007", "Shihab"],
+          "identifier": "sshihabb007",
+          "url": "https://sshihabb007.github.io/",
+          "mainEntityOfPage": {
+            "@id": "https://sshihabb007.github.io/#webpage"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://sshihabb007.github.io/#portrait",
+            "url": "https://sshihabb007.github.io/asset/Shihab.jpg",
+            "caption": "Mehedi Hasan Shihab — Senior Software Engineer"
+          },
+          "email": "mailto:sshihabb007@gmail.com",
+          "jobTitle": ["Senior Software Engineer", "Remote Web Developer"],
+          "description": "Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia building full-stack Next.js/PostgreSQL platforms, native Rust and C#/.NET Windows suites, Manifest V3 browser extensions, MCP servers, and Google Gemini AI applications.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dhaka",
+            "addressCountry": "BD"
+          },
+          "worksFor": [
+            {
+              "@type": "Organization",
+              "name": "Bangladesh Education and Research Institute (BERI)",
+              "url": "https://www.beri.com.bd/"
+            },
+            {
+              "@type": "Organization",
+              "name": "MAC Technology Australia",
+              "url": "https://mactechnology.com.au/"
+            }
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "American International University-Bangladesh (AIUB)",
+            "url": "https://www.aiub.edu/"
+          },
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "degree",
+              "name": "M.Sc. in Computer Science",
+              "recognizedBy": {
+                "@type": "CollegeOrUniversity",
+                "name": "American International University-Bangladesh (AIUB)",
+                "url": "https://www.aiub.edu/"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "degree",
+              "name": "B.Sc. in Computer Science and Engineering",
+              "recognizedBy": {
+                "@type": "CollegeOrUniversity",
+                "name": "American International University-Bangladesh (AIUB)",
+                "url": "https://www.aiub.edu/"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Google Certified Educator Level 1",
+              "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
+              "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Google Certified Educator Level 2",
+              "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
+              "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Gemini Certified Educator",
+              "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
+              "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Gemini Certified Faculty",
+              "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
+              "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "certification",
+              "name": "Gemini Certified University Student",
+              "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
+              "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
+            }
+          ],
+          "knowsAbout": [
+            "Rust",
+            "Next.js 15",
+            "React 19",
+            "TypeScript",
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "Model Context Protocol (MCP)",
+            "Manifest V3 Browser Extensions",
+            "Google Gemini AI",
+            "Vertex AI",
+            "C#",
+            ".NET",
+            "Win32 API",
+            "WPF",
+            "PHP",
+            "Laravel",
+            "WordPress",
+            "Oracle PL/SQL",
+            "Python",
+            "WebAssembly",
+            "Cybersecurity and Malware Recovery"
+          ],
+          "knowsLanguage": ["English", "Bengali"],
+          "sameAs": [
+            "https://www.linkedin.com/in/mehedi-hasan-shihab",
+            "https://github.com/sshihabb007",
+            "https://www.facebook.com/sshihabb007/",
+            "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://sshihabb007.github.io/#flagship-software",
+          "name": "Flagship Open-Source Software Suites by Mehedi Hasan Shihab",
+          "numberOfItems": 5,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+                "@id": "https://sshihabb007.github.io/tools/#mhs-crm",
+                "name": "MHS CRM — Enterprise CRM Platform",
+                "url": "https://github.com/sshihabb007/MHS-CRM",
+                "codeRepository": "https://github.com/sshihabb007/MHS-CRM",
+                "description": "100% white-label enterprise CRM platform with 32 Next.js 15 App Router workspaces, 118 PostgreSQL tables, RBAC/FLS/2FA, CPQ, omnichannel BI, AI assistant, and JSON-RPC 2.0 MCP server.",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Cross-platform (Web, Linux, Windows, macOS)",
+                "programmingLanguage": ["TypeScript", "JavaScript", "SQL"],
+                "author": { "@id": "https://sshihabb007.github.io/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+                "@id": "https://sshihabb007.github.io/tools/#mhs-download-manager",
+                "name": "MHS Download Manager v2.0.0 (Rust Native Edition)",
+                "url": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-",
+                "codeRepository": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-",
+                "downloadUrl": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest",
+                "softwareVersion": "2.0.0",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Native Rust 2024 + Win32/Direct2D Windows x64 download accelerator with Tokio 1-128 NTFS segments, BitTorrent P2P, pure-Rust muxing, 14-browser MV3 extension, 31 CLI commands, and 16-tool MCP server.",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Windows 10, Windows 11 (x64)",
+                "programmingLanguage": ["Rust", "JavaScript"],
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "author": { "@id": "https://sshihabb007.github.io/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+                "@id": "https://sshihabb007.github.io/tools/#driverplus",
+                "name": "Driver+",
+                "url": "https://github.com/sshihabb007/DriverPlus",
+                "codeRepository": "https://github.com/sshihabb007/DriverPlus",
+                "downloadUrl": "https://github.com/sshihabb007/DriverPlus/releases/latest",
+                "softwareVersion": "1.0.1",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Clean-room native 64-bit PE32+ Windows WHQL driver updater, 14-runtime Game Runtime Doctor, DriverStore Rescue Center, and Windows 11 HVCI blocker auditor.",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Windows 10, Windows 11 (x64)",
+                "programmingLanguage": "C#",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "author": { "@id": "https://sshihabb007.github.io/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+                "@id": "https://sshihabb007.github.io/tools/#mediaman",
+                "name": "MediaMan",
+                "url": "https://github.com/sshihabb007/MediaMan",
+                "codeRepository": "https://github.com/sshihabb007/MediaMan",
+                "downloadUrl": "https://github.com/sshihabb007/MediaMan/releases/latest",
+                "softwareVersion": "2.4.0",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "All-in-one Manifest V3 Chrome and Brave extension combining a Side Panel/Popup 4K Image Downloader Studio with a Shadow DOM HTML5 Video Speed Controller (0.07x-16x) and signed CRX3 auto-updates.",
+                "applicationCategory": "BrowserApplication",
+                "operatingSystem": "Chrome, Brave (Manifest V3)",
+                "programmingLanguage": "JavaScript",
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "author": { "@id": "https://sshihabb007.github.io/#person" }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+                "@id": "https://sshihabb007.github.io/tools/#master-vpn-pro",
+                "name": "MASTER VPN PRO",
+                "url": "https://github.com/sshihabb007/MASTER-VPN-PRO",
+                "codeRepository": "https://github.com/sshihabb007/MASTER-VPN-PRO",
+                "downloadUrl": "https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest",
+                "softwareVersion": "1.3.1",
+                "license": "https://opensource.org/licenses/MIT",
+                "description": "Multi-platform open-source VPN and privacy shield across Windows Desktop, Chrome/Brave Manifest V3, and Android APK with 70+ country relays, MS-SSTP/IKEv2/WireGuard/OpenVPN support, and Kill-Switch.",
+                "applicationCategory": "SecurityApplication",
+                "operatingSystem": "Windows 10, Windows 11, Android 8.0+, Chrome, Brave",
+                "programmingLanguage": ["C#", "JavaScript"],
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+                "author": { "@id": "https://sshihabb007.github.io/#person" }
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -98,8 +387,15 @@
 
     <a href="#main-content" class="shihab_skip_nav">Skip to main content</a>
 
-    <!-- Floating Frosted-Glass Navbar -->
-    <div id="site-header"></div>
+    <!-- Floating Frosted-Glass Navbar (raw-HTML fallback replaced by load-components.js) -->
+    <div id="site-header">
+        <nav aria-label="Primary navigation" class="sr-only">
+            <a href="./">Home</a>
+            <a href="tools/">Tools &amp; Software Suites (17)</a>
+            <a href="front/projects">Notable Projects Archive (29)</a>
+            <a href="front/contact">Contact Me</a>
+        </nav>
+    </div>
 
     <main id="main-content" tabindex="-1">
         <!-- ================================================================
@@ -112,19 +408,19 @@
             <div class="shihab_hero_inner">
                 <!-- Ecosystem Pills List -->
                 <ul class="shihab_hero_pills" aria-label="Core engineering domains">
-                    <li class="shihab_hero_pill"><i class="fab fa-react" style="color:#38BDF8;" aria-hidden="true"></i> React &amp; Node</li>
+                    <li class="shihab_hero_pill"><i class="fab fa-react" style="color:#38BDF8;" aria-hidden="true"></i> Next.js &amp; React</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-gears" style="color:#F97316;" aria-hidden="true"></i> Rust 2024</li>
                     <li class="shihab_hero_pill"><i class="fas fa-hashtag" style="color:#22C55E;" aria-hidden="true"></i> C# / .NET</li>
-                    <li class="shihab_hero_pill"><i class="fab fa-laravel" style="color:#F43F5E;" aria-hidden="true"></i> PHP &amp; Laravel</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-database" style="color:#F59E0B;" aria-hidden="true"></i> PostgreSQL &amp; SQL</li>
                     <li class="shihab_hero_pill"><i class="fas fa-brain" style="color:#60A5FA;" aria-hidden="true"></i> Gemini AI</li>
-                    <li class="shihab_hero_pill"><i class="fas fa-robot" style="color:#F97316;" aria-hidden="true"></i> Agentic AI</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-robot" style="color:#FB923C;" aria-hidden="true"></i> MCP &amp; Agents</li>
                     <li class="shihab_hero_pill"><i class="fab fa-chrome" style="color:#A855F7;" aria-hidden="true"></i> Chrome MV3</li>
-                    <li class="shihab_hero_pill"><i class="fab fa-wordpress" style="color:#38BDF8;" aria-hidden="true"></i> WordPress</li>
-                    <li class="shihab_hero_pill"><i class="fas fa-database" style="color:#F59E0B;" aria-hidden="true"></i> Oracle PL/SQL</li>
+                    <li class="shihab_hero_pill"><i class="fab fa-laravel" style="color:#F43F5E;" aria-hidden="true"></i> PHP &amp; WordPress</li>
                 </ul>
 
                 <!-- Live Identity Chip -->
                 <div class="shihab_identity_chip">
-                    <img src="asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="28" height="28" decoding="async" class="shihab_identity_avatar">
+                    <img src="asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="28" height="28" fetchpriority="high" decoding="async" class="shihab_identity_avatar">
                     <span class="shihab_status_dot" aria-hidden="true"></span>
                     <span>Sr. Software Engineer @ BERI &middot; Remote Developer @ MAC Tech AU</span>
                 </div>
@@ -136,12 +432,12 @@
                 </h1>
 
                 <p class="shihab_hero_lead">
-                    Full-Stack Developer, Native Windows Systems Architect, and Gemini AI Practitioner building production web platforms, Manifest V3 browser suites, and zero-bloat interactive tools.
+                    Senior Software Engineer at BERI &amp; Remote Developer at MAC Technology Australia (M.Sc. CS, AIUB) shipping 29+ projects and 17 tools across Next.js 15, PostgreSQL, Rust 2024, C#/.NET, Manifest V3, MCP servers, and Google Gemini AI.
                 </p>
 
                 <!-- Fixed-Width Pausable Terminal Command Bar -->
                 <div id="shihab_terminal_bar" class="shihab_terminal_bar">
-                    <span class="sr-only">Featured engineering workflows: Senior Software Engineer at BERI, MHS Download Manager on Windows x64, Gemini AI IELTS platform, 11 web utilities, and WordPress security hardening.</span>
+                    <span class="sr-only">Featured engineering workflows: Senior Software Engineer at BERI, MHS Download Manager v2.0.0 in Rust on Windows x64, Gemini AI IELTS platform, 17 software suites &amp; web utilities, and WordPress security hardening.</span>
                     <span class="shihab_term_line" aria-hidden="true">
                         <span class="shihab_term_prompt">$</span>
                         <span id="shihab_terminal_text" class="shihab_term_cmd">shihab init --role "Sr. Software Engineer @ BERI"</span>
@@ -197,8 +493,8 @@
                     </div>
                     <div class="glass-card-hover shihab_stat_card">
                         <i class="fas fa-toolbox shihab_stat_icon" aria-hidden="true"></i>
-                        <div class="shihab_stat_value">11</div>
-                        <div class="shihab_stat_label">Free Web Tools</div>
+                        <div class="shihab_stat_value">17</div>
+                        <div class="shihab_stat_label">Tools &amp; Suites</div>
                     </div>
                     <div class="glass-card-hover shihab_stat_card">
                         <i class="fab fa-google shihab_stat_icon" aria-hidden="true"></i>
@@ -235,32 +531,32 @@
                     <article class="glass-card-hover shihab_feature_card">
                         <div class="shihab_feature_icon"><i class="fas fa-code" aria-hidden="true"></i></div>
                         <h3>Full-Stack Web Platforms</h3>
-                        <p>Architecting fast, maintainable web applications from reactive frontends to secure relational and NoSQL APIs across React, Node.js, Laravel, and ASP.NET.</p>
+                        <p>Architecting fast, maintainable web applications from reactive frontends to secure relational APIs across Next.js 15, React 19, TypeScript, Node.js, PostgreSQL, Laravel, and ASP.NET.</p>
                         <div class="shihab_chip_row">
-                            <span class="shihab_chip">MERN Stack</span>
-                            <span class="shihab_chip">Laravel</span>
-                            <span class="shihab_chip">ASP.NET</span>
+                            <span class="shihab_chip">Next.js 15 &amp; React</span>
+                            <span class="shihab_chip">PostgreSQL</span>
+                            <span class="shihab_chip">Laravel / Node</span>
                         </div>
                     </article>
 
                     <article class="glass-card-hover shihab_feature_card">
                         <div class="shihab_feature_icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
                         <h3>Windows Native &amp; Systems</h3>
-                        <p>Clean-room portable PE32+ x64 Windows suites written in pure C# / .NET with Win32 P/Invoke, DirectX WPF interfaces, NTFS segment engines, and zero bloat.</p>
+                        <p>Clean-room portable PE32+ x64 Windows suites built in native Rust 2024 (Win32/Direct2D, Tokio NTFS segments) and pure C# / Win32 P/Invoke WPF with zero bloat or telemetry.</p>
                         <div class="shihab_chip_row">
-                            <span class="shihab_chip">C# / .NET 4.8</span>
-                            <span class="shihab_chip">Win32 API</span>
-                            <span class="shihab_chip">WPF</span>
+                            <span class="shihab_chip">Rust 2024 / Direct2D</span>
+                            <span class="shihab_chip">C# / Win32 API</span>
+                            <span class="shihab_chip">PE32+ x64</span>
                         </div>
                     </article>
 
                     <article class="glass-card-hover shihab_feature_card">
                         <div class="shihab_feature_icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
                         <h3>Browser Extensions &amp; Privacy</h3>
-                        <p>Hardened Manifest V3 extensions for Chrome, Brave, and Firefox featuring Shadow DOM isolation, DPAPI vaults, kill-switches, and multi-protocol VPN tunnels.</p>
+                        <p>Hardened Manifest V3 extensions for Chrome, Brave, and Firefox featuring Shadow DOM isolation, signed CRX3 auto-updates, DPAPI vaults, kill-switches, and multi-protocol VPN tunnels.</p>
                         <div class="shihab_chip_row">
                             <span class="shihab_chip">Manifest V3</span>
-                            <span class="shihab_chip">Shadow DOM</span>
+                            <span class="shihab_chip">Signed CRX3</span>
                             <span class="shihab_chip">MS-SSTP / IKEv2</span>
                         </div>
                     </article>
@@ -268,7 +564,7 @@
                     <article class="glass-card-hover shihab_feature_card">
                         <div class="shihab_feature_icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
                         <h3>Gemini, LLM &amp; Agentic AI</h3>
-                        <p>Real-time Vertex AI and Gemini Live streaming platforms, LLM model training workflows, prompt engineering, OpenClaw, and 15-tool MCP server integrations.</p>
+                        <p>Real-time Vertex AI and Gemini Live streaming platforms, LLM model training workflows, prompt engineering, OpenClaw, and 16-tool &amp; CRM JSON-RPC 2.0 MCP server integrations.</p>
                         <div class="shihab_chip_row">
                             <span class="shihab_chip">Vertex AI</span>
                             <span class="shihab_chip">Gemini Live</span>
@@ -316,18 +612,18 @@
                 <div class="shihab_grid_4">
                     <div class="glass-card-hover shihab_stack_card">
                         <div class="shihab_stack_icon" style="color:#38BDF8;"><i class="fab fa-react" aria-hidden="true"></i></div>
-                        <h3>JavaScript &amp; React</h3>
-                        <p>ES6+, React.js, AJAX/jQuery, Shadow DOM</p>
+                        <h3>TypeScript, Next.js &amp; React</h3>
+                        <p>Next.js 15, React 19, ES6+, Shadow DOM</p>
                     </div>
                     <div class="glass-card-hover shihab_stack_card">
                         <div class="shihab_stack_icon" style="color:#22C55E;"><i class="fab fa-node-js" aria-hidden="true"></i></div>
                         <h3>Node.js &amp; Express</h3>
-                        <p>WebSockets, REST APIs, Gmail API, NPM</p>
+                        <p>WebSockets, REST &amp; MCP APIs, Gmail API</p>
                     </div>
                     <div class="glass-card-hover shihab_stack_card">
-                        <div class="shihab_stack_icon" style="color:#8B5CF6;"><i class="fas fa-hashtag" aria-hidden="true"></i></div>
-                        <h3>C# &amp; .NET / WPF</h3>
-                        <p>Win32 P/Invoke, ASP.NET, PE32+ x64</p>
+                        <div class="shihab_stack_icon" style="color:#8B5CF6;"><i class="fas fa-gears" aria-hidden="true"></i></div>
+                        <h3>Rust 2024 &amp; C# / WPF</h3>
+                        <p>Direct2D, Tokio, Win32 P/Invoke, PE32+ x64</p>
                     </div>
                     <div class="glass-card-hover shihab_stack_card">
                         <div class="shihab_stack_icon" style="color:#F43F5E;"><i class="fab fa-laravel" aria-hidden="true"></i></div>
@@ -346,8 +642,8 @@
                     </div>
                     <div class="glass-card-hover shihab_stack_card">
                         <div class="shihab_stack_icon" style="color:#F97316;"><i class="fas fa-database" aria-hidden="true"></i></div>
-                        <h3>Oracle PL/SQL &amp; SQL</h3>
-                        <p>Oracle 10G, SQL Server, MySQL, MongoDB</p>
+                        <h3>PostgreSQL &amp; Oracle SQL</h3>
+                        <p>PostgreSQL, Oracle PL/SQL, SQL Server, MySQL</p>
                     </div>
                     <div class="glass-card-hover shihab_stack_card">
                         <div class="shihab_stack_icon" style="color:#FACC15;"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
@@ -377,19 +673,20 @@
                             <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#B07219;"></span>Java 4.28%</span>
                         </div>
                         <div class="pill-tags">
-                            <span class="pill">JavaScript (AJAX/jQuery)</span>
+                            <span class="pill">Rust 2024</span>
+                            <span class="pill">Next.js 15 &amp; React 19</span>
+                            <span class="pill">TypeScript</span>
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">JavaScript (ES6+)</span>
+                            <span class="pill">C# / .NET</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">PHP / Laravel</span>
                             <span class="pill">C / C++</span>
                             <span class="pill">Java</span>
-                            <span class="pill">C#</span>
-                            <span class="pill">Python</span>
-                            <span class="pill">PHP</span>
-                            <span class="pill">ASP.NET</span>
                             <span class="pill">WordPress</span>
-                            <span class="pill">Vertex AI</span>
-                            <span class="pill">AI Model Training</span>
-                            <span class="pill">AI Automation</span>
+                            <span class="pill">Vertex AI &amp; Gemini</span>
+                            <span class="pill">MCP Servers</span>
                             <span class="pill">Oracle PL/SQL</span>
-                            <span class="pill">CRM</span>
                             <span class="pill">OpenClaw</span>
                             <span class="pill">Agentic AI</span>
                         </div>
@@ -401,7 +698,7 @@
                             <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#001E36; color:#31A8FF;">Ps</span> Photoshop</span>
                             <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#330000; color:#FF9A00;">Ai</span> Illustrator</span>
                             <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#111827; color:#FFFFFF;">Cc</span> CapCut</span>
-                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#0D9488; color:#FFFFFF;">Fm</span> Filmora</span>
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#0F766E; color:#FFFFFF;">Fm</span> Filmora</span>
                             <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:linear-gradient(135deg,#00C4CC,#7D2AE8); color:#FFFFFF;">C</span> Canva</span>
                             <span class="shihab_creative_pill"><i class="fab fa-figma" style="color:#F24E1E;" aria-hidden="true"></i> Figma</span>
                         </div>
@@ -622,8 +919,63 @@
                     <div id="shihab_type_filters" class="shihab_filter_bar" role="group" aria-label="Filter projects by release type"></div>
                 </div>
 
-                <!-- Dynamic 3-Column Card Grid -->
-                <div id="shihab_gallery_grid" class="shihab_gallery_grid"></div>
+                <!-- Dynamic 3-Column Card Grid (pre-rendered with top 6 flagship projects for non-JS search & AI crawlers; hydrated by portfolio-uupm.js) -->
+                <div id="shihab_gallery_grid" class="shihab_gallery_grid">
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>MHS CRM — Enterprise CRM Platform</h3>
+                            <p class="shihab_card_desc">100% white-label enterprise CRM built with Next.js 15.5, React 19, TypeScript 5.6, Express 4.21, and 118 PostgreSQL tables across 10 TDD phases (123 passing tests) with RBAC/FLS/2FA, CPQ, BI, AI Assistant, and JSON-RPC 2.0 MCP server.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://github.com/sshihabb007/MHS-CRM" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>MHS Download Manager v2.0.0 (Rust Native)</h3>
+                            <p class="shihab_card_desc">Ground-up Rust 2024 + Win32/Direct2D Windows x64 download accelerator with Tokio 1–128 NTFS segments, pure-Rust lossless MP4/WebM/MKV muxer, BitTorrent P2P, 14-browser MV3 extension, 31 CLI commands, and 16-tool MCP server.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>Driver+ (v1.0.1)</h3>
+                            <p class="shihab_card_desc">Clean-room 64-bit PE32+ Windows 10/11 official WHQL hardware driver updater (432 KB portable, zero telemetry) with 4-stage cryptographic WHQL verification, 14 Game Runtimes Crash DLL Doctor, Rescue Center, and HVCI auditor.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://github.com/sshihabb007/DriverPlus" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>MediaMan (v2.4.0)</h3>
+                            <p class="shihab_card_desc">All-in-one Manifest V3 Chrome &amp; Brave extension uniting a Side Panel/Popup 4K Image Downloader Studio with a Shadow DOM HTML5 video speed controller (0.07×–16×), signed CRX3 releases, and Omaha auto-updates.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://github.com/sshihabb007/MediaMan" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>MASTER VPN PRO (v1.3.1)</h3>
+                            <p class="shihab_card_desc">Multi-platform open-source VPN &amp; privacy shield across Windows Desktop, Chrome/Brave MV3, and Android APK featuring 70+ country relays, 3D Fibonacci Globe, MS-SSTP/IKEv2/WireGuard/OpenVPN support, DPAPI vault, and Kill-Switch.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://github.com/sshihabb007/MASTER-VPN-PRO" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Source Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="glass-card-hover shihab_project_card">
+                        <div class="shihab_card_body">
+                            <h3>AIELTS — AI-Powered IELTS Practice Platform</h3>
+                            <p class="shihab_card_desc">Production AI IELTS EdTech platform built with Node.js, React, PHP, WebSockets, and Google Gemini Live / Vertex AI for timed Reading, Writing, Listening, and interactive AI Speaking mock exams with real-time band scoring.</p>
+                            <div class="shihab_card_actions">
+                                <a href="https://aielts.com.au/" target="_blank" rel="noopener noreferrer" class="shihab_card_link">Live Site</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
 
                 <!-- Load More & Accessible Live Count Status -->
                 <div class="shihab_gallery_controls">
@@ -655,7 +1007,7 @@
                     <span class="shihab_eyebrow"><i class="fas fa-toolbox" aria-hidden="true"></i> Free &amp; Privacy-First</span>
                     <h2 class="shihab_section_title">Interactive <span class="gradient-text">Web Tools</span></h2>
                     <p class="shihab_section_sub">
-                        11 zero-bloat online utilities engineered to run instantly inside your browser with full offline PWA support.
+                        5 flagship open-source software suites, AIELTS, and 11 zero-bloat privacy-first browser utilities with full offline PWA support.
                     </p>
                 </div>
 
@@ -896,12 +1248,19 @@
         </div>
     </dialog>
 
-    <!-- 5-Column Footer -->
-    <div id="site-footer"></div>
+    <!-- 5-Column Footer (raw-HTML fallback replaced by load-components.js) -->
+    <div id="site-footer">
+        <footer class="sr-only">
+            <a href="./">Mehedi Hasan Shihab</a>
+            <a href="tools/">All 17 Tools &amp; Software Suites</a>
+            <a href="front/projects">Notable Projects Archive</a>
+            <a href="front/contact">Contact</a>
+        </footer>
+    </div>
 
-    <script src="js/load-components.js?v=3.1" defer></script>
-    <script src="js/theme.js?v=3.1" defer></script>
-    <script src="js/portfolio-uupm.js?v=3.2" defer></script>
+    <script src="js/load-components.js?v=3.2" defer></script>
+    <script src="js/theme.js?v=3.2" defer></script>
+    <script src="js/portfolio-uupm.js?v=3.3" defer></script>
     <script src="js/shihab-security.js" defer></script>
     <script>
         if ('serviceWorker' in navigator) {

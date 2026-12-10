@@ -4,7 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="#0B0B10">
+
+    <!-- Resource Hints -->
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="../components/header.html?v=3.2" as="fetch" crossorigin>
 
     <script>
         try {
@@ -19,14 +30,17 @@
     </script>
 
     <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        (function (w, d, s, l, i) {
             w[l] = w[l] || []; w[l].push({
                 'gtm.start':
                     new Date().getTime(), event: 'gtm.js'
             }); var f = d.getElementsByTagName(s)[0],
                 j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
                     'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
+        })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');
+    </script>
     <!-- End Google Tag Manager -->
 
     <!-- Google tag (gtag.js) -->
@@ -38,31 +52,90 @@
         gtag('config', 'G-3JN6PYW17Z');
     </script>
 
-    <title>Contact Me | Mehedi Hasan Shihab</title>
+    <title>Contact Mehedi Hasan Shihab | Software &amp; AI Engineer</title>
     <meta name="description"
         content="Get in touch with Mehedi Hasan Shihab. Open to discussing full-stack engineering, AI &amp; Gemini projects, cybersecurity recovery, or technical partnerships.">
     <link rel="canonical" href="https://sshihabb007.github.io/front/contact">
-    <meta property="og:title" content="Contact Me | Mehedi Hasan Shihab">
-    <meta property="og:description"
-        content="Get in touch with Mehedi Hasan Shihab. Open to discussing web development work, AI opportunities, or potential partnerships.">
-    <meta property="og:url" content="https://sshihabb007.github.io/front/contact">
-    <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+
+    <meta property="og:site_name" content="Mehedi Hasan Shihab">
+    <meta property="og:locale" content="en_US">
     <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Mehedi Hasan Shihab | Software &amp; AI Engineer">
+    <meta property="og:description"
+        content="Get in touch with Mehedi Hasan Shihab. Open to discussing full-stack engineering, AI &amp; Gemini projects, cybersecurity recovery, or technical partnerships.">
+    <meta property="og:url" content="https://sshihabb007.github.io/front/contact">
+    <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Contact Mehedi Hasan Shihab — Senior Software Engineer based in Dhaka, Bangladesh">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Contact Me | Mehedi Hasan Shihab">
+    <meta name="twitter:title" content="Contact Mehedi Hasan Shihab | Software &amp; AI Engineer">
     <meta name="twitter:description"
-        content="Get in touch with Mehedi Hasan Shihab. Open to discussing web development work, AI opportunities, or potential partnerships.">
-    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+        content="Get in touch with Mehedi Hasan Shihab. Open to discussing full-stack engineering, AI &amp; Gemini projects, cybersecurity recovery, or technical partnerships.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
+    <meta name="twitter:image:alt" content="Contact Mehedi Hasan Shihab — Senior Software Engineer based in Dhaka, Bangladesh">
 
     <link rel="manifest" href="../manifest.json">
     <link rel="icon" type="image/png" href="../asset/fav.png">
     <link rel="apple-touch-icon" href="../asset/fav.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
-    <link rel="stylesheet" href="../css/style.css?v=3.1">
+    <link rel="stylesheet" href="../css/style.css?v=3.2">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://sshihabb007.github.io/#person",
+          "name": "Mehedi Hasan Shihab",
+          "url": "https://sshihabb007.github.io/",
+          "email": "mailto:sshihabb007@gmail.com",
+          "jobTitle": "Senior Software Engineer",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dhaka",
+            "addressCountry": "BD"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/mehedi-hasan-shihab",
+            "https://github.com/sshihabb007",
+            "https://www.facebook.com/sshihabb007/",
+            "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/front/contact#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://sshihabb007.github.io/front/contact" }
+          ]
+        },
+        {
+          "@type": "ContactPage",
+          "@id": "https://sshihabb007.github.io/front/contact#webpage",
+          "url": "https://sshihabb007.github.io/front/contact",
+          "name": "Contact Mehedi Hasan Shihab | Software & AI Engineer",
+          "description": "Get in touch with Mehedi Hasan Shihab. Open to discussing full-stack engineering, AI & Gemini projects, cybersecurity recovery, or technical partnerships.",
+          "dateModified": "2026-12-10",
+          "inLanguage": "en",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/#person" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/front/contact#breadcrumb" }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body class="shihab_aurora_page">
@@ -73,14 +146,26 @@
 
     <a href="#contact-main" class="shihab_skip_nav">Skip to contact details</a>
 
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <nav aria-label="Primary navigation" class="sr-only">
+            <a href="../">Home</a>
+            <a href="../tools/">Tools (17)</a>
+            <a href="projects">Projects (29)</a>
+            <a href="contact">Contact</a>
+        </nav>
+    </div>
 
     <main id="contact-main" tabindex="-1" class="shihab_hero aurora-bg" style="min-height: calc(100vh - 120px); padding-top: 120px; padding-bottom: 84px;">
         <div class="shihab_orb shihab_orb_blue" aria-hidden="true"></div>
         <div class="shihab_orb shihab_orb_orange" aria-hidden="true"></div>
 
         <div class="glass-card" style="position:relative; z-index:2; text-align:center; padding:44px 32px; max-width:620px; width:100%;">
-            <img src="../asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="144" height="144" decoding="async"
+            <nav class="shihab_seo_breadcrumb" aria-label="Breadcrumb">
+                <a href="../">Home</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">Contact</span>
+            </nav>
+            <img src="../asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="144" height="144" fetchpriority="high" decoding="async"
                 style="width:144px; height:144px; border-radius:50%; object-fit:cover; margin:0 auto 22px; border:3px solid transparent; background:linear-gradient(var(--uupm-surface), var(--uupm-surface)) padding-box, linear-gradient(135deg,#2563EB,#F97316) border-box; box-shadow:0 14px 32px rgba(37,99,235,0.28);">
 
             <span class="shihab_eyebrow" style="margin-bottom:14px;"><i class="fas fa-paper-plane" aria-hidden="true"></i> Direct Channels</span>
@@ -115,7 +200,7 @@
                 </a>
             </div>
 
-            <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+            <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap; margin-bottom:20px;">
                 <a href="../asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
                     <i class="fas fa-download" aria-hidden="true"></i> Download Resume<span class="sr-only"> (opens in new tab)</span>
                 </a>
@@ -123,13 +208,24 @@
                     <i class="fab fa-google" aria-hidden="true"></i> Accredible Wallet<span class="sr-only"> (opens in new tab)</span>
                 </a>
             </div>
+            <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap; font-size:0.86rem;">
+                <a href="../" style="color:var(--primary-text); font-weight:600; text-decoration:none;">&larr; Portfolio Home</a>
+                <a href="../tools/" style="color:var(--primary-text); font-weight:600; text-decoration:none;">Browse 17 Tools</a>
+                <a href="projects" style="color:var(--primary-text); font-weight:600; text-decoration:none;">29 Projects Archive</a>
+            </div>
         </div>
     </main>
 
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <footer class="sr-only">
+            <a href="../">Mehedi Hasan Shihab Portfolio</a>
+            <a href="../tools/">17 Software Suites &amp; Web Tools</a>
+            <a href="projects">Notable Projects</a>
+        </footer>
+    </div>
 
-    <script src="../js/load-components.js?v=3.1" defer></script>
-    <script src="../js/theme.js?v=3.1" defer></script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.2" defer></script>
     <script src="../js/shihab-security.js" defer></script>
     <script>
         if ('serviceWorker' in navigator) {

@@ -3,18 +3,23 @@
 
 const mehedi_initUniversalDownloader = () => {
 
-    // ─── Telemetry Engine (Adblocker-Safe GA4 events wrapper) ─────────────────
+    // ─── Telemetry Engine (Adblocker-Safe GA4 & GTM dataLayer events wrapper) ───
     function shihab_trackEvent(eventName, params = {}) {
+        const payload = {
+            ...params,
+            developer: 'Mehedi Hasan Shihab',
+            app_name: 'Universal Downloader Engine'
+        };
         if (typeof gtag === 'function') {
             try {
-                gtag('event', eventName, {
-                    ...params,
-                    developer: 'Mehedi Hasan Shihab',
-                    app_name: 'Universal Downloader Engine'
-                });
+                gtag('event', eventName, payload);
             } catch (e) {
                 console.warn("GA4 event tracking failed:", e);
             }
+        } else if (Array.isArray(window.dataLayer)) {
+            try {
+                window.dataLayer.push({ event: eventName, ...payload });
+            } catch (e) { /* ignore */ }
         }
     }
 
@@ -289,6 +294,7 @@ const mehedi_initUniversalDownloader = () => {
                         const openBtn = document.createElement('a');
                         openBtn.href = itemUrl;
                         openBtn.target = "_blank";
+                        openBtn.rel = "noopener noreferrer";
                         openBtn.className = "w-8 h-8 rounded-xl flex items-center justify-center transition border-none cursor-pointer hover:bg-white/20 text-white";
                         openBtn.style.backgroundColor = "rgba(255,255,255,0.1)";
                         openBtn.title = "View Original";
@@ -591,7 +597,7 @@ const mehedi_initUniversalDownloader = () => {
         } catch (err) {
             console.warn("Direct blob download failed, falling back to direct open:", err);
             // Fallback: Open in new tab so user can manual right-click save
-            window.open(url, '_blank');
+            window.open(url, '_blank', 'noopener,noreferrer');
         }
     }
 
