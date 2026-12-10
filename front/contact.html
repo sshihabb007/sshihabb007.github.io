@@ -2,6 +2,21 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0B10">
+
+    <script>
+        try {
+            if (localStorage.getItem('mehedi_theme') === 'light') {
+                document.documentElement.classList.add('light-mode');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
 
     <!-- Google Tag Manager -->
     <script>(function (w, d, s, l, i) {
@@ -14,7 +29,6 @@
         })(window, document, 'script', 'dataLayer', 'GTM-537NPQRV');</script>
     <!-- End Google Tag Manager -->
 
-
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-3JN6PYW17Z"></script>
     <script>
@@ -25,105 +39,105 @@
     </script>
 
     <title>Contact Me | Mehedi Hasan Shihab</title>
-
     <meta name="description"
-        content="Get in touch with Mehedi Hasan Shihab. I am open to discussing web development work, AI opportunities, or potential partnerships.">
+        content="Get in touch with Mehedi Hasan Shihab. Open to discussing full-stack engineering, AI &amp; Gemini projects, cybersecurity recovery, or technical partnerships.">
     <link rel="canonical" href="https://sshihabb007.github.io/front/contact">
     <meta property="og:title" content="Contact Me | Mehedi Hasan Shihab">
     <meta property="og:description"
-        content="Get in touch with Mehedi Hasan Shihab. I am open to discussing web development work, AI opportunities, or potential partnerships.">
+        content="Get in touch with Mehedi Hasan Shihab. Open to discussing web development work, AI opportunities, or potential partnerships.">
     <meta property="og:url" content="https://sshihabb007.github.io/front/contact">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Contact Me | Mehedi Hasan Shihab">
     <meta name="twitter:description"
-        content="Get in touch with Mehedi Hasan Shihab. I am open to discussing web development work, AI opportunities, or potential partnerships.">
+        content="Get in touch with Mehedi Hasan Shihab. Open to discussing web development work, AI opportunities, or potential partnerships.">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
 
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <link rel="manifest" href="../manifest.json">
     <link rel="icon" type="image/png" href="../asset/fav.png">
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="apple-touch-icon" href="../asset/fav.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css?v=3.1">
 </head>
 
-<body>
-
+<body class="shihab_aurora_page">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-537NPQRV" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
+    <a href="#contact-main" class="shihab_skip_nav">Skip to contact details</a>
 
-    <!-- Navbar -->
     <div id="site-header" data-basepath="../"></div>
 
-    <!-- Page Header & Content -->
-    <main style="display: flex; align-items: flex-start; justify-content: center; padding: 20px 20px 60px;">
-        <div class="contact-card" data-aos="fade-up"
-            style="text-align: center; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 50px; max-width: 600px; width: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+    <main id="contact-main" tabindex="-1" class="shihab_hero aurora-bg" style="min-height: calc(100vh - 120px); padding-top: 120px; padding-bottom: 84px;">
+        <div class="shihab_orb shihab_orb_blue" aria-hidden="true"></div>
+        <div class="shihab_orb shihab_orb_orange" aria-hidden="true"></div>
 
-            <img src="../asset/Shihab.jpg" alt="Mehedi Hasan Shihab" class="contact-avatar"
-                style="width: 280px; height: 280px; border-radius: 50%; object-fit: cover; border: 4px solid var(--border-color); margin-bottom: 24px; box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);">
+        <div class="glass-card" style="position:relative; z-index:2; text-align:center; padding:44px 32px; max-width:620px; width:100%;">
+            <img src="../asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="144" height="144" decoding="async"
+                style="width:144px; height:144px; border-radius:50%; object-fit:cover; margin:0 auto 22px; border:3px solid transparent; background:linear-gradient(var(--uupm-surface), var(--uupm-surface)) padding-box, linear-gradient(135deg,#2563EB,#F97316) border-box; box-shadow:0 14px 32px rgba(37,99,235,0.28);">
 
-            <h1 style="font-size: 2.8rem; margin-bottom: 10px;">Get In Touch</h1>
-            <p style="color: var(--text-muted); font-size: 1.15rem; margin-bottom: 30px; line-height: 1.6;">I'm always
-                open to discussing web development work, AI opportunities, or potential partnerships!</p>
+            <span class="shihab_eyebrow" style="margin-bottom:14px;"><i class="fas fa-paper-plane" aria-hidden="true"></i> Direct Channels</span>
+            <h1 class="shihab_contact_title" style="margin-bottom:10px;">Get In <span class="gradient-text">Touch</span></h1>
+            <p class="shihab_section_sub" style="margin-bottom:28px;">
+                I am open to discussing full-stack software engineering, Gemini AI architecture, browser/desktop tools, or strategic partnerships.
+            </p>
 
-            <div
-                style="display: flex; flex-direction: column; gap: 15px; align-items: center; margin-bottom: 40px; padding: 20px; background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: 8px;">
-                <div style="display: flex; align-items: center; gap: 10px; color: var(--text-main); font-size: 1.2rem;">
-                    <i class="fas fa-envelope" style="color: #ea4335;"></i> sshihabb007@gmail.com
+            <div class="shihab_step_box" style="display:flex; flex-direction:column; gap:12px; align-items:center; margin-bottom:28px;">
+                <a href="mailto:sshihabb007@gmail.com" style="display:inline-flex; align-items:center; gap:10px; color:var(--text-main); font-size:1.05rem; font-weight:600; text-decoration:none;">
+                    <i class="fas fa-envelope" style="color:#EF4444;" aria-hidden="true"></i>
+                    sshihabb007@gmail.com
+                </a>
+                <div style="display:inline-flex; align-items:center; gap:10px; color:var(--text-muted); font-size:0.96rem;">
+                    <i class="fas fa-map-marker-alt" style="color:var(--primary-text);" aria-hidden="true"></i>
+                    Dhaka, Bangladesh (Remote Worldwide)
                 </div>
-                <div style="display: flex; align-items: center; gap: 10px; color: var(--text-main); font-size: 1.2rem;">
-                    <i class="fas fa-map-marker-alt" style="color: var(--primary-color);"></i> Dhaka, Bangladesh
-                </div>
             </div>
 
-            <div class="social-btn-group"
-                style="justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px;">
-                <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="noopener noreferrer"
-                    class="btn-social btn-linkedin" style="padding: 10px 14px; font-size: 0.8rem;">LINKEDIN</a>
-                <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" class="btn-social btn-github"
-                    style="padding: 10px 14px; font-size: 0.8rem;"><i class="fab fa-github"></i> GITHUB</a>
-                <a href="mailto:sshihabb007@gmail.com" class="btn-social btn-email"
-                    style="padding: 10px 14px; font-size: 0.8rem;"><span
-                        style="font-weight:900;font-family:Arial,sans-serif;font-size:0.9rem; margin-right:4px;">M</span>
-                    EMAIL</a>
-                <a href="https://www.facebook.com/sshihabb007/" target="_blank" rel="noopener noreferrer" class="btn-social btn-facebook"
-                    style="padding: 10px 14px; font-size: 0.8rem;"><i class="fab fa-facebook-f"></i> FACEBOOK</a>
+            <div class="social-btn-group" style="margin-bottom:28px;">
+                <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="noopener noreferrer" class="btn-social btn-linkedin">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn<span class="sr-only"> (opens in new tab)</span>
+                </a>
+                <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" class="btn-social btn-github">
+                    <i class="fab fa-github" aria-hidden="true"></i> GitHub<span class="sr-only"> (opens in new tab)</span>
+                </a>
+                <a href="mailto:sshihabb007@gmail.com" class="btn-social btn-email">
+                    <i class="fas fa-envelope" aria-hidden="true"></i> Email
+                </a>
+                <a href="https://www.facebook.com/sshihabb007/" target="_blank" rel="noopener noreferrer" class="btn-social btn-facebook">
+                    <i class="fab fa-facebook-f" aria-hidden="true"></i> Facebook<span class="sr-only"> (opens in new tab)</span>
+                </a>
             </div>
 
-            <div>
-                <a href="../asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
-                    style="border: 1px solid white;"><i class="fas fa-download"></i> Download Resume</a>
+            <div style="display:flex; justify-content:center; gap:12px; flex-wrap:wrap;">
+                <a href="../asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <i class="fas fa-download" aria-hidden="true"></i> Download Resume<span class="sr-only"> (opens in new tab)</span>
+                </a>
+                <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <i class="fab fa-google" aria-hidden="true"></i> Accredible Wallet<span class="sr-only"> (opens in new tab)</span>
+                </a>
             </div>
-
         </div>
     </main>
 
-    <!-- Footer -->
     <div id="site-footer" data-basepath="../"></div>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/load-components.js?v=3.1" defer></script>
+    <script src="../js/theme.js?v=3.1" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
     <script>
-        AOS.init({
-            duration: 800,
-            once: true
-        });
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
+            });
+        }
     </script>
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
-    <script src="../js/shihab-security.js"></script>
 </body>
 
 </html>

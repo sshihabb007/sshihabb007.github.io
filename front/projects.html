@@ -45,14 +45,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="theme-color" content="#0B0B10">
+    <link rel="manifest" href="../manifest.json">
     <link rel="icon" type="image/png" href="../asset/fav.png">
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="apple-touch-icon" href="../asset/fav.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css?v=3.1">
+    <script>
+        try {
+            if (localStorage.getItem('mehedi_theme') === 'light') {
+                document.documentElement.classList.add('light-mode');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
 </head>
 
-<body>
+<body class="shihab_aurora_page">
 
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-537NPQRV" height="0" width="0"
@@ -64,11 +80,11 @@
     <div id="site-header" data-basepath="../"></div>
 
     <!-- Page Header -->
-    <header class="page-header">
-        <div data-aos="fade-up">
-            <h1>Notable Projects</h1>
-            <p>A detailed collection of my work, experiments, and open-source contributions. Click any row to expand
-                details.</p>
+    <header class="page-header aurora-bg">
+        <div>
+            <span class="shihab_eyebrow" style="position:relative; z-index:1;"><i class="fas fa-folder-open" aria-hidden="true"></i> Technical Archive</span>
+            <h1>Notable <span class="gradient-text">Projects</span></h1>
+            <p>A detailed collection of my work, systems suites, client builds, and open-source contributions. Click any row to expand full implementation details.</p>
         </div>
     </header>
 
@@ -82,21 +98,21 @@
             <div>LINK</div>
         </div>
 
-        <!-- Project 1 -->
+        <!-- Project 0: MHS CRM -->
 <div class="project-row" data-aos="fade-up">
             <div class="project-summary" role="button" tabindex="0" aria-expanded="false" onclick="toggleAccordion(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAccordion(this);}">
                 <div class="col-title">
-                    <h3>MHS Download Manager (v1.0.7)</h3>
-                    <div class="tech-stack">C# (.NET 4.8) • Manifest V3 • Windows x64</div>
+                    <h3>MHS CRM — Enterprise CRM Platform</h3>
+                    <div class="tech-stack">Next.js 15.5 • React 19 • TypeScript 5.6 • Express 4.21 • PostgreSQL (118 Tables)</div>
                 </div>
                 <div class="col-tags">
-                    <span class="tag tag-blue">C# / .NET 4.8</span>
-                    <span class="tag tag-purple">MANIFEST V3</span>
-                    <span class="tag tag-orange">MCP SERVER</span>
+                    <span class="tag tag-blue">NEXT.JS 15</span>
+                    <span class="tag tag-purple">POSTGRESQL 118</span>
+                    <span class="tag tag-orange">MCP JSON-RPC 2.0</span>
                 </div>
-                <div class="col-type">Desktop App &amp; Extension</div>
+                <div class="col-type">Enterprise CRM Suite</div>
                 <div class="col-link">
-                    <a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER" target="_blank" rel="noopener noreferrer"
+                    <a href="https://github.com/sshihabb007/MHS-CRM" target="_blank" rel="noopener noreferrer"
                         onclick="event.stopPropagation();"><i class="fab fa-github"></i> Source code</a>
                 </div>
                 <div class="col-toggle">
@@ -106,14 +122,51 @@
             <div class="project-details">
                 <div class="project-details-content">
                     <h4>Overview</h4>
-                    <p>Clean-room, open-source Windows x64 download accelerator (<code>mdm.exe</code>) and Manifest V3 Chromium/Firefox browser extension suite built in pure C# and vanilla JavaScript. Compiles directly with the inbox Windows <code>.NET Framework 4.8</code> compiler (<code>csc.exe</code>) with zero NuGet packages, zero third-party DLLs, and a built-in lossless ISO-BMFF/Matroska muxer requiring no external <code>ffmpeg.exe</code>. <a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); text-decoration: underline;">Download Latest Release</a>.</p>
+                    <p>100% white-label, enterprise-grade Customer Relationship Management platform engineered across 10 hardened TDD phases (<strong>10 Vitest + Supertest suites / 123 passing tests</strong>, strict Next.js TypeScript &amp; ESLint build gates, 0 third-party brand violations). Unifies <strong>32 Next.js 15 App Router workspaces</strong>, <strong>22 built-in standard modules + unlimited dynamic custom &amp; M:N linking modules</strong>, and <strong>118 PostgreSQL tables</strong> preserving 6,550+ real leads with AES-256-GCM encryption at rest.</p>
                     <br>
                     <h4>Key Features &amp; Implementation</h4>
                     <ul>
-                        <li><strong>1–128 Sparse Dynamic Segment Engine:</strong> Pre-allocates unified NTFS sparse <code>.mhs.part</code> files (<code>FSCTL_SET_SPARSE</code>) with 4096-byte aligned dynamic halving, TTFB stall preemption, RFC 9110 ETag + 64-byte resume overlap verification, FTP/FTPS, and CRC32/MD5/SHA-1/SHA-256/SHA-512 checksum checks.</li>
-                        <li><strong>14-Browser Capture &amp; Pure C# Lossless Muxer:</strong> Auto-registers Native Messaging across 9 Chromium and 5 Firefox browsers over an authenticated loopback bridge (<code>127.0.0.1:45779</code>), paired with an outside-corner Download Video pill, Stream Sniffer, InnerTube HD/4K resolver, and pure C# MP4/WebM/MKV muxing.</li>
-                        <li><strong>BitTorrent, Media Suite &amp; Debrid Cloud:</strong> Full BitTorrent/Magnet client (<code>BEP-3/9/10/15/19</code>), managed <code>yt-dlp</code>/<code>ffmpeg</code>/<code>gallery-dl</code> helpers, Real-Debrid/AllDebrid/Premiumize unlocking, and Zip-Slip-safe archive extraction.</li>
-                        <li><strong>Privacy, Remote Web UI &amp; Automation:</strong> DNS-over-HTTPS, local SOCKS5/PAC relay, Network Adapter/VPN Kill-Switch, Windows DPAPI credential vault, mobile LAN QR Remote Dashboard (<code>:8463</code>), <code>--cli</code>, <code>--headless</code> daemon, 15-tool <code>--mcp</code> JSON-RPC server, and SHA-256-verified GitHub Releases auto-updater.</li>
+                        <li><strong>No-Code Studio &amp; Deterministic Automation:</strong> Dynamic modules/fields, zero-<code>eval</code> recursive-descent Formula &amp; Workflow engines, Multi-Blueprint State Machines, Sequential/Unanimous Approvals, Pre-Entry Reviews, Cadences, Cross-Module Journeys, Business-Hours Case SLA Escalation, and SSRF-hardened HMAC Webhooks.</li>
+                        <li><strong>Enterprise Security, RBAC, FLS &amp; GDPR:</strong> JWT session revocation, RFC-6238 TOTP 2FA, Profiles/Role Hierarchy/Groups/Territories/Sharing + Field-Level Security, AES-256-GCM encryption, CIDR IP allowlists, immutable Audit Logs, and tenant-isolated Customer Portal (<code>/portal</code>).</li>
+                        <li><strong>CPQ, Multi-Currency FX, Omnichannel &amp; BI:</strong> Tiered Price Books, immutable Digital E-Signature PDFs (<code>/esign/[token]</code>), atomic <code>Quote → Sales Order → Invoice</code> conversion, public Appointment Booking (<code>/book</code>), tracked Sales Inbox, CTI/Twilio, Live Chat, SSE Live Signals, Recharts Executive BI, Matrix/Scheduled Reports (CSV/XLSX/PDF), Sales Gamification, and Leaflet Field Sales Map with GPS Check-Ins.</li>
+                        <li><strong>Native AI Assistant, JSON-RPC 2.0 MCP Server, CQL &amp; CLI:</strong> FLS-safe AI enrichment/win-prediction/OCR/drafting, RBAC-gated <code>/api/v1/mcp</code> JSON-RPC 2.0 server, AST-validated CQL cross-module query engine, Sandbox diff/deploy/rollback, OAuth 2.0 Credential Vault, and <code>mhscrm-cli</code>.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 1 -->
+<div class="project-row" data-aos="fade-up">
+            <div class="project-summary" role="button" tabindex="0" aria-expanded="false" onclick="toggleAccordion(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAccordion(this);}">
+                <div class="col-title">
+                    <h3>MHS Download Manager v2.0.0 (Rust Native Edition)</h3>
+                    <div class="tech-stack">Rust 2024 • Win32 / Direct2D • Tokio Async • Manifest V3 • 16-Tool MCP</div>
+                </div>
+                <div class="col-tags">
+                    <span class="tag tag-orange">RUST 2024</span>
+                    <span class="tag tag-blue">WIN32 / D2D</span>
+                    <span class="tag tag-purple">16-TOOL MCP</span>
+                </div>
+                <div class="col-type">Desktop App &amp; Extension</div>
+                <div class="col-link">
+                    <a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-" target="_blank" rel="noopener noreferrer"
+                        onclick="event.stopPropagation();"><i class="fab fa-github"></i> Source code</a>
+                </div>
+                <div class="col-toggle">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            <div class="project-details">
+                <div class="project-details-content">
+                    <h4>Overview</h4>
+                    <p>Ground-up, clean-room Rust (Edition 2024) rewrite of MHS Download Manager (<code>mdm.exe</code>) featuring hardware-accelerated Win32/Direct2D/DirectWrite + Taffy UI, zero <code>.NET Framework</code> or VC++ Redistributable dependencies (<code>+crt-static</code>), full BitTorrent P2P, pure-Rust lossless ISO-BMFF/Matroska muxing, 14-browser MV3 v2.0.0 extension, and 100% drop-in <code>v1.2.4</code> data compatibility. <a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); text-decoration: underline;">Download Latest Release</a>.</p>
+                    <br>
+                    <h4>Key Features &amp; Implementation</h4>
+                    <ul>
+                        <li><strong>Pure-Rust Direct2D UI &amp; Dual-Bar Telemetry:</strong> Native Win32/D2D dark/light custom chrome, 10 built-in + <code>.toml</code> themes, standalone capture popups, Direct2D Overall + Dynamic Segmentation Map bars, and real-time speed sparkline.</li>
+                        <li><strong>Tokio Async 1–128 Sparse NTFS Engine &amp; CDN Healing:</strong> Live-probe size reconciliation, parallel companion audio workers, pure-Rust MP4/WebM/MKV muxer, and YouTube InnerTube + Facebook/Instagram CDN healing.</li>
+                        <li><strong>14-Browser MV3 v2.0.0 &amp; Full BitTorrent P2P:</strong> Chromium + Firefox MV3 with <code>chrome.storage.session</code> bridge token auth, Stream Sniffer, Magnet/P2P, Debrid unlockers, DoH, VPN Kill-Switch, and DPAPI vault.</li>
+                        <li><strong>Hardened PE Binaries, 31 CLI &amp; 16-Tool MCP:</strong> LTO fat statically linked PE (<code>CET/ASLR/DEP 0x8160</code>), LAN QR Dashboard (<code>:8463</code>), <code>--headless</code>, 31 <code>--cli</code> subcommands, and 16 <code>--mcp</code> JSON-RPC 2.0 tools.</li>
                     </ul>
                 </div>
             </div>
@@ -160,17 +213,17 @@
 <div class="project-row" data-aos="fade-up">
             <div class="project-summary" role="button" tabindex="0" aria-expanded="false" onclick="toggleAccordion(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleAccordion(this);}">
                 <div class="col-title">
-                    <h3>Video Speed Controller — VSC (v1.0.2)</h3>
-                    <div class="tech-stack">JavaScript • Manifest V3 • Shadow DOM • esbuild</div>
+                    <h3>MediaMan (v2.4.0)</h3>
+                    <div class="tech-stack">JavaScript • Manifest V3 • 4K Image Studio • Video Speed • Signed CRX3</div>
                 </div>
                 <div class="col-tags">
                     <span class="tag tag-pink">MANIFEST V3</span>
-                    <span class="tag tag-blue">SHADOW DOM</span>
-                    <span class="tag tag-green">PRIVACY-FIRST</span>
+                    <span class="tag tag-blue">IMAGE STUDIO 4K</span>
+                    <span class="tag tag-green">SIGNED CRX3</span>
                 </div>
                 <div class="col-type">Browser Extension</div>
                 <div class="col-link">
-                    <a href="https://github.com/sshihabb007/VSC" target="_blank" rel="noopener noreferrer"
+                    <a href="https://github.com/sshihabb007/MediaMan" target="_blank" rel="noopener noreferrer"
                         onclick="event.stopPropagation();"><i class="fab fa-github"></i> Source code</a>
                 </div>
                 <div class="col-toggle">
@@ -180,14 +233,14 @@
             <div class="project-details">
                 <div class="project-details-content">
                     <h4>Overview</h4>
-                    <p>Lightweight Manifest V3 HTML5 <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> speed controller for Google Chrome and Brave Browser. Engineered for minimal runtime overhead, Shadow DOM isolation, SPA navigation resilience, intelligent playback-rate arbitration, and visual per-site badge positioning with strictly minimal <code>storage</code>-only permission and zero network calls. <a href="https://github.com/sshihabb007/VSC/releases/latest" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); text-decoration: underline;">Download Latest Release</a>.</p>
+                    <p>All-in-one Manifest V3 Chrome and Brave extension combining a dual-mode Side Panel / Popup 4K Image Downloader &amp; Studio with a lightweight Shadow DOM HTML5 <code>&lt;video&gt;</code> &amp; <code>&lt;audio&gt;</code> speed controller—shipping with cryptographically signed <code>.crx</code> packages, Chromium Omaha <code>updates.xml</code> auto-updates, zero runtime dependencies, and 52 automated unit &amp; live browser tests. <a href="https://github.com/sshihabb007/MediaMan/releases/latest" target="_blank" rel="noopener noreferrer" style="color: var(--primary-color); text-decoration: underline;">Download Latest Release</a>.</p>
                     <br>
                     <h4>Key Features &amp; Implementation</h4>
                     <ul>
-                        <li><strong>Per-Site Controller Positioning Studio:</strong> Configure independent placements for Global Default, YouTube, Facebook, Instagram, X, or custom domains/regexes using 8 perimeter anchors, directional nudges (1/5/10/25px), exact pixel offsets, a 16:9 Live Preview Stage, and live popup tab sync without custom CSS.</li>
-                        <li><strong>Precision Playback &amp; GPU Dragging:</strong> Continuous <code>0.07×</code> to <code>16.00×</code> control with smart <code>1.00×</code> snapping, hover inline buttons, mouse-wheel stepping, double-click preferred speed toggle, and GPU-composited <code>translate3d</code> drag repositioning.</li>
-                        <li><strong>Speed Arbiter &amp; Intent Classifier:</strong> Dedicated YouTube, Facebook, Netflix, and base player handlers defeat hostile site rate-resets without interfering with legitimate user seeks.</li>
-                        <li><strong>Customizable Shortcuts &amp; Bookmarks:</strong> Full keybinding customization (<code>X/C/S/D/Z/G/V/M/J</code> + <code>Ctrl/Alt/Shift/Meta</code> chords, pause, mute, volume, and timestamp markers) verified by automated unit and live Chrome/Brave E2E tests.</li>
+                        <li><strong>On-Page Hover Quick Download &amp; 4K Recovery:</strong> Hover any image on Instagram, Facebook, X, Reddit, or photo galleries for 1-click preferred format conversion (<code>Original/PNG/JPEG/WEBP/New Tab</code>) and automatic max-resolution discovery up to 4096px+ with 6-gate security checks.</li>
+                        <li><strong>Dual-Mode Side Panel, Popup &amp; Full-Tab Studio:</strong> Live tab-synced responsive <code>2→N</code> gallery with faceted resolution, type, layout, Smart Filter, <code>/regex/</code> search, 8 sort modes, and batch downloads.</li>
+                        <li><strong>Embedded Video Speed Controller (0.07×–16.00×):</strong> Shadow DOM isolation, Per-Site Positioning Studio with 16:9 Live Preview, playback-rate Speed Arbiter, customizable key chords, and timestamp markers.</li>
+                        <li><strong>CRX3 Signing &amp; Automatic GitHub Updates:</strong> Pure-Node RSA-2048/SHA-256 CRX3 packer/verifier, Chromium Omaha <code>updates.xml</code> manifest, and hardened in-extension update notifier.</li>
                     </ul>
                 </div>
             </div>
@@ -1173,20 +1226,16 @@
             }
         }
     </script>
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/load-components.js?v=3.1" defer></script>
+    <script src="../js/theme.js?v=3.1" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
     <script>
-        AOS.init({
-            duration: 800,
-            once: true
-        });
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
+            });
+        }
     </script>
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
-    <script src="../js/shihab-security.js"></script>
 
 </body>
 

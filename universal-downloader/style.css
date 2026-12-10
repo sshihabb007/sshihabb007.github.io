@@ -46,7 +46,7 @@
 
 .mehedi_toggle_btn.active {
     background-color: var(--primary-color);
-    color: var(--bg-dark);
+    color: #FFFFFF;
 }
 
 /* Micro-animations and Glow Effects */

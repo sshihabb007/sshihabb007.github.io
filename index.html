@@ -2,6 +2,22 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0B10">
+
+    <!-- Pre-paint theme & accent sync (prevents Light Mode FOUC) -->
+    <script>
+        try {
+            if (localStorage.getItem('mehedi_theme') === 'light') {
+                document.documentElement.classList.add('light-mode');
+            }
+            var c = localStorage.getItem('mehedi_color');
+            if (c && /^#[0-9a-fA-F]{6}$/.test(c)) {
+                document.documentElement.style.setProperty('--primary-color', c);
+            }
+        } catch (e) {}
+    </script>
 
     <!-- Google Tag Manager -->
     <script>(function (w, d, s, l, i) {
@@ -22,24 +38,36 @@
         gtag('js', new Date());
         gtag('config', 'G-3JN6PYW17Z');
     </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mehedi Hasan Shihab | Web & Software Developer</title>
+
+    <title>Mehedi Hasan Shihab | Senior Software Engineer &amp; AI Developer</title>
     <meta name="description"
-        content="Portfolio of Mehedi Hasan Shihab. Senior Software Engineer at BERI with expertise in Web Development, AI, and IT Support. View my projects and skills.">
+        content="Portfolio of Mehedi Hasan Shihab. Senior Software Engineer at BERI &amp; Remote Developer at MAC Technology Australia with expertise in Full-Stack Web, C#/.NET, Manifest V3 Extensions, and Gemini AI.">
     <link rel="canonical" href="https://sshihabb007.github.io/">
-    <meta property="og:title" content="Mehedi Hasan Shihab Portfolio">
+    <meta property="og:title" content="Mehedi Hasan Shihab — Senior Software Engineer &amp; AI Developer">
     <meta property="og:description"
-        content="Explore the projects of Mehedi Hasan Shihab in React, Javascript, Node.js, php, AI based platform, C#, and AI research.">
+        content="Explore 29+ projects and 17 tools &amp; software suites by Mehedi Hasan Shihab across Next.js, PostgreSQL, Rust, React, Node.js, C#/.NET, Laravel, and Gemini AI.">
+    <meta property="og:url" content="https://sshihabb007.github.io/">
+    <meta property="og:type" content="website">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mehedi Hasan Shihab — Senior Software Engineer">
+    <meta name="twitter:description"
+        content="Senior Software Engineer at BERI. 29+ shipped projects, 17 software &amp; web tools, and 5 verified Google for Education &amp; Gemini certifications.">
+    <meta name="twitter:image" content="https://sshihabb007.github.io/asset/Shihab.jpg">
+
     <link rel="icon" type="image/png" href="asset/fav.png">
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#6366f1">
     <link rel="apple-touch-icon" href="asset/fav.png">
-    <link rel="stylesheet" href="css/style.css?v=2.8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="components/header.html?v=3.1" as="fetch" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css?v=3.1">
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org/",
@@ -50,1236 +78,835 @@
       "sameAs": [
         "https://www.linkedin.com/in/mehedi-hasan-shihab",
         "https://github.com/sshihabb007",
-        "https://www.facebook.com/sshihabb007/"
+        "https://www.facebook.com/sshihabb007/",
+        "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
       ],
       "jobTitle": "Senior Software Engineer",
       "worksFor": {
         "@type": "Organization",
-        "name": "BERI"
+        "name": "Bangladesh Education and Research Institute (BERI)"
       }
     }
     </script>
 </head>
 
-<body>
-
+<body class="shihab_aurora_page">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-537NPQRV" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
+    <a href="#main-content" class="shihab_skip_nav">Skip to main content</a>
 
-    <!-- Navbar -->
+    <!-- Floating Frosted-Glass Navbar -->
     <div id="site-header"></div>
 
-    <!-- Hero -->
-    <header class="hero">
-        <div class="hero-content">
-            <div class="hero-profile-wrapper" data-aos="fade-up">
-                <img src="asset/Shihab.jpg" alt="Mehedi Hasan Shihab - Senior Software Engineer at BERI"
-                    class="hero-profile-img">
-                <div class="hero-profile-info">
-                    <h1 class="hero-name"><a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="noopener noreferrer"
-                            style="color: inherit; text-decoration: none;">Mehedi Hasan Shihab</a></h1>
-                    <p class="hero-subtitle">Sr. Software Engineer | Full-Stack Developer | BERI</p>
-                    <div class="social-btn-group">
-                        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="noopener noreferrer"
-                            class="btn-social btn-linkedin">LINKEDIN</a>
-                        <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" class="btn-social btn-github"><i
-                                class="fab fa-github"></i> GITHUB</a>
-                        <a href="mailto:sshihabb007@gmail.com" class="btn-social btn-email"><span
-                                style="font-weight:900;font-family:Arial,sans-serif;font-size:0.9rem;">M</span>
-                            EMAIL</a>
-                        <a href="https://www.facebook.com/sshihabb007/" target="_blank" rel="noopener noreferrer"
-                            class="btn-social btn-facebook"><i class="fab fa-facebook-f"></i> FACEBOOK</a>
-                    </div>
-                </div>
-            </div>
-            <hr class="hero-divider" style="margin-bottom: 40px;">
+    <main id="main-content" tabindex="-1">
+        <!-- ================================================================
+             SECTION 1: FULL-VIEWPORT AURORA HERO
+             ================================================================ -->
+        <section id="hero" class="shihab_hero aurora-bg" aria-label="Introduction">
+            <div class="shihab_orb shihab_orb_blue" aria-hidden="true"></div>
+            <div class="shihab_orb shihab_orb_orange" aria-hidden="true"></div>
 
-            <div data-aos="fade-up" data-aos-delay="200">
-                <h2>Track What Matters in My Output</h2>
-                <p>A hard-working, fast learner and self-motivated Web & Software Developer. Exploring Web Development,
-                    Gemini/OpenAI LLM model Training, Javascript, React.js, Node.js, Php, ASP.NET, MySQL, and beyond.
+            <div class="shihab_hero_inner">
+                <!-- Ecosystem Pills List -->
+                <ul class="shihab_hero_pills" aria-label="Core engineering domains">
+                    <li class="shihab_hero_pill"><i class="fab fa-react" style="color:#38BDF8;" aria-hidden="true"></i> React &amp; Node</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-hashtag" style="color:#22C55E;" aria-hidden="true"></i> C# / .NET</li>
+                    <li class="shihab_hero_pill"><i class="fab fa-laravel" style="color:#F43F5E;" aria-hidden="true"></i> PHP &amp; Laravel</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-brain" style="color:#60A5FA;" aria-hidden="true"></i> Gemini AI</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-robot" style="color:#F97316;" aria-hidden="true"></i> Agentic AI</li>
+                    <li class="shihab_hero_pill"><i class="fab fa-chrome" style="color:#A855F7;" aria-hidden="true"></i> Chrome MV3</li>
+                    <li class="shihab_hero_pill"><i class="fab fa-wordpress" style="color:#38BDF8;" aria-hidden="true"></i> WordPress</li>
+                    <li class="shihab_hero_pill"><i class="fas fa-database" style="color:#F59E0B;" aria-hidden="true"></i> Oracle PL/SQL</li>
+                </ul>
+
+                <!-- Live Identity Chip -->
+                <div class="shihab_identity_chip">
+                    <img src="asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="28" height="28" decoding="async" class="shihab_identity_avatar">
+                    <span class="shihab_status_dot" aria-hidden="true"></span>
+                    <span>Sr. Software Engineer @ BERI &middot; Remote Developer @ MAC Tech AU</span>
+                </div>
+
+                <!-- Giant 2-Line Gradient Display Headline -->
+                <h1 class="shihab_hero_h1">
+                    <span class="gradient-text" translate="no">Mehedi Hasan Shihab</span>
+                    <span class="shihab_hero_h1_line2">Software &amp; AI Engineer</span>
+                </h1>
+
+                <p class="shihab_hero_lead">
+                    Full-Stack Developer, Native Windows Systems Architect, and Gemini AI Practitioner building production web platforms, Manifest V3 browser suites, and zero-bloat interactive tools.
                 </p>
-                <div class="btn-group">
-                    <a href="front/projects" class="btn btn-primary">Browse Projects</a>
-                    <a href="#certifications" class="btn btn-outline" style="border-color: #4285F4; color: #4285F4;"><i
-                            class="fab fa-google"></i> 5 Google Certifications</a>
-                    <a href="#experience" class="btn btn-outline">Explore Experience</a>
-                    <a href="asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
-                        style="border: 1px solid white;"><i class="fas fa-download"></i> Download Resume</a>
-                </div>
-            </div>
-        </div>
-    </header>
 
-    <!-- Stats Banner -->
-    <section class="stats-banner" data-aos="fade-up">
-        <div class="stat-box">
-            <h2>25+</h2>
-            <p>Notable<br>Projects</p>
-        </div>
-        <div class="stat-box">
-            <h2>7+</h2>
-            <p>Years<br>Experience</p>
-        </div>
-        <div class="stat-box">
-            <h2>5</h2>
-            <p>Google<br>Certifications</p>
-        </div>
-        <div class="stat-box">
-            <h2>14</h2>
-            <p>Technical<br>Proficiencies</p>
-        </div>
-    </section>
-
-    <!-- Main Content -->
-    <main class="container">
-        <!-- Left Column -->
-        <div class="content-left">
-            <div class="section-head">
-                <i class="fas fa-trophy"></i> Top Projects
-            </div>
-
-            <div class="data-list" id="projects">
-                <!-- Project 1 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">1</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">MHS Download Manager (v1.0.7) <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C# (.NET 4.8) • Manifest V3 • Windows x64</p>
-                        <p class="desc">Clean-room Windows x64 download accelerator and 14-browser extension suite featuring a 1–128 sparse NTFS segment engine, pure C# lossless MP4/WebM/MKV muxer, BitTorrent/Debrid, DoH/VPN kill-switch, LAN QR dashboard, CLI, and 15-tool MCP server.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">C# / .NET 4.8</span>
-                            <span class="tag tag-purple">MANIFEST V3</span>
-                            <span class="tag tag-green">DESKTOP APP</span>
-                            <span class="tag tag-orange">MCP SERVER</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">2</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/DriverPlus" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Driver+ (v1.0.1) <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C# • Win32 P/Invoke • DirectX WPF • Native PE32+ x64</p>
-                        <p class="desc">Clean-room 64-bit Windows 10/11 official WHQL hardware driver updater (432 KB portable, zero telemetry) with 4-stage SHA-1 &amp; WinVerifyTrust verification, 14 Game Runtimes &amp; Event ID 1000 Crash DLL Doctor, Rescue Center, and Windows 11 HVCI blocker auditor.</p>
-                        <div class="tags">
-                            <span class="tag tag-purple">PE32+ X64</span>
-                            <span class="tag tag-blue">WIN32 P/INVOKE</span>
-                            <span class="tag tag-green">WHQL SIGNED</span>
-                            <span class="tag tag-orange">SYSTEMS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">3</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/VSC" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Video Speed Controller — VSC (v1.0.2) <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">JavaScript • Manifest V3 • Shadow DOM • esbuild</p>
-                        <p class="desc">Lightweight Chrome &amp; Brave HTML5 video/audio speed controller (0.07×–16.00×) with a visual per-site Controller Positioning Studio, 16:9 Live Preview, playback-rate conflict arbiter, Shadow DOM isolation, and minimal storage-only privacy permission.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">MANIFEST V3</span>
-                            <span class="tag tag-blue">SHADOW DOM</span>
-                            <span class="tag tag-green">PRIVACY-FIRST</span>
-                            <span class="tag tag-orange">BROWSER EXT</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">4</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/MASTER-VPN-PRO" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">MASTER VPN PRO (v1.3.1) <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C# / WPF • Chrome &amp; Brave MV3 • Android APK (VpnService)</p>
-                        <p class="desc">Open-source multi-platform VPN &amp; privacy shield across Windows (~310 KB portable), Chrome/Brave MV3, and Android 8–14+ featuring 70+ country relays, interactive 3D Fibonacci Globe, MS-SSTP/IKEv2/WireGuard/OpenVPN/Proxy support, DPAPI vault, and Kill-Switch.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">MULTI-PLATFORM</span>
-                            <span class="tag tag-blue">MS-SSTP / IKEV2</span>
-                            <span class="tag tag-purple">ANDROID &amp; WIN</span>
-                            <span class="tag tag-pink">SECURITY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">5</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/ReactJs---Online-SmartPhone-Shop" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">ReactJs Online SmartPhone Shop <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">React.js • JavaScript • Frontend</p>
-                        <p class="desc">A modern, responsive e-commerce interface built using React for seamlessly
-                            browsing and interacting with a smartphone marketplace.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">REACT</span>
-                            <span class="tag tag-orange">JAVASCRIPT</span>
-                            <span class="tag tag-purple">E-COMMERCE</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">6</div>
-                    <div class="row-content">
-                        <h3><a href="https://aielts.com.au/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">AI English Teaching Platform by Gemini <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Node.js • React • PHP • WebSockets</p>
-                        <p class="desc">Real-time English test practice application featuring fully automated Speaking,
-                            Reading, and Writing test simulations evaluated by Vertex AI.</p>
-                        <div class="tags">
-                            <span class="tag tag-orange">AI</span>
-                            <span class="tag tag-blue">CHATBOT</span>
-                            <span class="tag tag-green">EDUCATION</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 7 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">7</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/SHIHAB-SmartBook" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">SHIHAB-SmartBook <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Java • GitHub Repo</p>
-                        <p class="desc">SHIHAB SmartBook Application.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">JAVA</span>
-                            <span class="tag tag-green">APPLICATION</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 8 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">8</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/AIUB-Online-Forum-ASP.NET-" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">AIUB Online Forum <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">ASP.NET • Academic Platform</p>
-                        <p class="desc">An online forum functioning like a social website. Registered users can post,
-                            like, comment, report, and seamlessly interact with each other.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">WEB DEVELOPMENT</span>
-                            <span class="tag tag-purple">SOCIAL PLATFORM</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 9 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">9</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/MERN-WEBSITE-E-COMMERCE" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">MERN E-Commerce Website <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">MongoDB • Express • React • Node.js</p>
-                        <p class="desc">A full-stack MERN e-commerce application featuring product cataloging, brand
-                            filtering, and reactive shopping cart logic.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">REACT</span>
-                            <span class="tag tag-green">NODE.JS</span>
-                            <span class="tag tag-orange">MERN STACK</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 10 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">10</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/Online-Smartphone-Shop-PhP-JAVASCRIPT-AJAX-Jquery-CSS-"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Online Smartphone Shop <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">PHP • JavaScript • AJAX • jQuery</p>
-                        <p class="desc">A dynamic e-commerce website where customers can buy various smartphones
-                            securely, and admins exercise full control over product management.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">E-COMMERCE</span>
-                            <span class="tag tag-orange">PHP STACK</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 11 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">11</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/MODERN-ONLINE-DEVICE-SHOP" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Modern Online Device Shop <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Laravel • PHP • MySQL • Tailwind</p>
-                        <p class="desc">A modern e-commerce platform rebuilt with Laravel for dynamic routing, secure
-                            authentication, and advanced product inventory management.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">LARAVEL</span>
-                            <span class="tag tag-blue">PHP</span>
-                            <span class="tag tag-orange">E-COMMERCE</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 12 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">12</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/Hospital-Management-System-by-Oracle-10G-and-PLSQL"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Hospital Management
-                                System <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Oracle PL/SQL • C#</p>
-                        <p class="desc">A robust C#-based desktop application. Custom triggers, procedures, & functions
-                            were developed for a comprehensive database ecosystem.</p>
-                        <div class="tags">
-                            <span class="tag tag-purple">DESKTOP APP</span>
-                            <span class="tag tag-green">DATABASE MANAGEMENT</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 13 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">13</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/Inventory_Management_System_C-" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Inventory Management System <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C#</p>
-                        <p class="desc">A localized desktop application streamlining daily goods transactions and
-                            facilitating advanced admin inventory tracking.</p>
-                        <div class="tags">
-                            <span class="tag tag-purple">DESKTOP APP</span>
-                            <span class="tag tag-orange">UTILITY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 14 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">14</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/ASP.NET-projects-HTML-demo" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">ASP.NET-projects-HTML-demo <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C# / HTML • GitHub Repo</p>
-                        <p class="desc">C# Classes and ASP.NET project HTML UI demonstrations.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">ASP.NET</span>
-                            <span class="tag tag-green">C#</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 15 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">15</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Budget Shop & Care Connects <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • PHP • Bootstrap</p>
-                        <p class="desc">Multiple professional online tech and e-commerce websites handling payments via
-                            Bkash, Rocket, and Bank Transfers.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">WORDPRESS</span>
-                            <span class="tag tag-blue">PAYMENT GATEWAYS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 16 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">16</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/Shihab-Site-Auditor-pro" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Shihab Site Auditor pro <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">JavaScript • GitHub Repo</p>
-                        <p class="desc">Advanced SEO and site auditing tool.</p>
-                        <div class="tags">
-                            <span class="tag tag-orange">JAVASCRIPT</span>
-                            <span class="tag tag-purple">WEB TOOL</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 17 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">17</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/SITE-ANALYTICS-BY-SHIHAB" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">SITE-ANALYTICS-BY-SHIHAB <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">PHP • GitHub Repo</p>
-                        <p class="desc">Custom Site Analytics tool for tracking metrics.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">PHP</span>
-                            <span class="tag tag-orange">ANALYTICS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 18 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">18</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/PC-Power-Calculator" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">PC-Power-Calculator <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">HTML / JavaScript • GitHub Pages</p>
-                        <p class="desc">A web-based tool to dynamically calculate PC power consumption.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">HTML</span>
-                            <span class="tag tag-purple">CALCULATOR</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 19 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">19</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/TAX-Calculator" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">TAX-Calculator <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">HTML / JavaScript • GitHub Pages</p>
-                        <p class="desc">A web-based finance app to rapidly calculate tax liabilities.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">HTML</span>
-                            <span class="tag tag-blue">FINANCE</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 20 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">20</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/Pricevisible" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Pricevisible <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">PHP • GitHub Repo</p>
-                        <p class="desc">PHP based application repository.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">PHP</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 21 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">21</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/google-photos-album-image-url-fetch" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">google-photos-album-url-fetch <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Forked NPM Package • Node.js</p>
-                        <p class="desc">A utility package to fetch image URLs from Google Photos Albums.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">NPM</span>
-                            <span class="tag tag-purple">API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 22 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">22</div>
-                    <div class="row-content">
-                        <h3><a href="https://github.com/sshihabb007/AIUB-Grading-System-C-" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">AIUB-Grading-System <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">C++ • GitHub Repo</p>
-                        <p class="desc">C++ project designed for processing the grading system at AIUB.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">C++</span>
-                            <span class="tag tag-orange">EDUCATION</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 23 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">23</div>
-                    <div class="row-content">
-                        <h3><a href="https://hypex.co.uk/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Hypex Web Platform & Subnetworks <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • PHP • Plugin Development</p>
-                        <p class="desc">A dynamic WordPress platform featuring deep theme customization, custom plugin
-                            development, and core PHP adjustments. Includes connected subsites like Axing UK and Hypex
-                            Blog.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-blue">PHP</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 24 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">24</div>
-                    <div class="row-content">
-                        <h3><a href="https://mactechnology.com.au/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">MAC Technology Australia <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • Web Design • PHP</p>
-                        <p class="desc">Engineered and visually designed the official corporate website for MAC
-                            Technology Australia, implementing robust WordPress structures and responsive UI components.
-                        </p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-blue">PHP</span>
-                            <span class="tag tag-green">WEB DESIGN</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 25 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">25</div>
-                    <div class="row-content">
-                        <h3><a href="https://www.beri.com.bd/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">BERI - Bangladesh Education and Research
-                                Institute <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • Web Design • PHP</p>
-                        <p class="desc">Architected and actively maintain the official corporate web presence for BERI,
-                            deploying custom UI features and robust WordPress integrations.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-blue">PHP</span>
-                            <span class="tag tag-green">WEB DESIGN</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 26 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">26</div>
-                    <div class="row-content">
-                        <h3><a href="https://locusservices.com.au/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Locus Services <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • PHP • JavaScript • HTML • Tailwind CSS • HubSpot CRM • Cyber Security</p>
-                        <p class="desc">Engineered robust cybersecurity remediation, custom frontend development (JavaScript, HTML, Tailwind CSS), HubSpot CRM integration, and theme customization,
-                            successfully recovering the site from extensive malware infections and deep system
-                            vulnerabilities.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-orange">JAVASCRIPT</span>
-                            <span class="tag tag-blue">TAILWIND CSS</span>
-                            <span class="tag tag-purple">HUBSPOT CRM</span>
-                            <span class="tag tag-green">SECURITY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 27 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">27</div>
-                    <div class="row-content">
-                        <h3><a href="https://themisfamilylawyers.com.au/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">Themis Family Lawyers <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • Cyber Security • Malware Recovery</p>
-                        <p class="desc">Developed the entire site and successfully recovered it from hackers by cleaning
-                            injected malware codes and unauthorized admin users from the backend.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-green">SECURITY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 28 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number">28</div>
-                    <div class="row-content">
-                        <h3><a href="https://silversprig.com.au/" target="_blank" rel="noopener noreferrer"
-                                style="color: inherit; text-decoration: none;">SilverSprig <i
-                                    class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">WordPress • Node.js • Nodemailer • Gmail API</p>
-                        <p class="desc">South Australian registered aged care provider platform built with WordPress and
-                            Elementor, featuring custom Nodemailer Gmail API integration for secure, automated care
-                            inquiry routing.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WORDPRESS</span>
-                            <span class="tag tag-green">NODE.JS</span>
-                            <span class="tag tag-blue">GMAIL API</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Google for Education & Gemini Certifications Section -->
-            <div class="section-head" id="certifications"
-                style="margin-top: 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-                <div>
-                    <i class="fab fa-google" style="color: #4285F4;"></i> Google for Education & Gemini Certifications
-                </div>
-                <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer"
-                    class="btn-verify-wallet"
-                    style="font-size: 0.8rem; padding: 6px 14px; border-radius: 20px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; font-weight: 600;">
-                    <i class="fas fa-shield-alt" style="color: #34A853;"></i> Accredible Verified Wallet <i
-                        class="fas fa-external-link-alt" style="font-size: 0.7em;"></i>
-                </a>
-            </div>
-
-            <div class="data-list" id="certifications-list">
-                <!-- Credential 1 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number cred-icon-circle" style="color: #4285F4;">
-                        <i class="fab fa-google"></i>
-                    </div>
-                    <div class="row-content">
-                        <h3><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Google Certified Educator
-                                Level 1 <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Google for Education • Verified Credential</p>
-                        <p class="desc">Demonstrates fundamental pedagogical proficiency in leveraging Google Workspace
-                            for Education and digital learning tools to enrich teaching, streamline classroom
-                            collaboration, and enhance learning outcomes.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">GOOGLE WORKSPACE</span>
-                            <span class="tag tag-green">EDTECH</span>
-                            <span class="tag tag-purple">PEDAGOGY</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credential 2 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number cred-icon-circle" style="color: #4285F4;">
-                        <i class="fab fa-google"></i>
-                    </div>
-                    <div class="row-content">
-                        <h3><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Google Certified Educator
-                                Level 2 <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Google for Education • Advanced Certified</p>
-                        <p class="desc">Certifies advanced mastery in integrating transformative educational
-                            technologies, designing customized digital curricula, and optimizing collaborative academic
-                            workflows across institutional environments.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">ADVANCED EDTECH</span>
-                            <span class="tag tag-purple">CURRICULUM DESIGN</span>
-                            <span class="tag tag-orange">COLLABORATION</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credential 3 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number cred-icon-circle" style="color: #EA4335;">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <div class="row-content">
-                        <h3><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Gemini Certified Educator
-                                <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Google for Education • Generative AI & Gemini</p>
-                        <p class="desc">Validates specialized expertise in integrating Google Gemini generative AI
-                            across educational environments, covering intelligent instructional design, content
-                            generation, and ethical AI-assisted pedagogy.</p>
-                        <div class="tags">
-                            <span class="tag tag-orange">GEMINI AI</span>
-                            <span class="tag tag-blue">PROMPT CRAFTING</span>
-                            <span class="tag tag-green">GENERATIVE AI</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credential 4 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number cred-icon-circle" style="color: #FBBC05;">
-                        <i class="fas fa-chalkboard-teacher"></i>
-                    </div>
-                    <div class="row-content">
-                        <h3><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Gemini Certified Faculty
-                                <i class="fas fa-external-link-alt" style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Google for Education • Higher Ed & Academic Research</p>
-                        <p class="desc">Recognizes professional competency in applying Gemini AI for higher education
-                            curriculum planning, academic research acceleration, instructional design, and responsible
-                            AI implementation.</p>
-                        <div class="tags">
-                            <span class="tag tag-orange">HIGHER ED</span>
-                            <span class="tag tag-purple">ACADEMIC RESEARCH</span>
-                            <span class="tag tag-pink">ETHICAL AI</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Credential 5 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number cred-icon-circle" style="color: #34A853;">
-                        <i class="fas fa-user-graduate"></i>
-                    </div>
-                    <div class="row-content">
-                        <h3><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
-                                target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Gemini Certified
-                                University Student <i class="fas fa-external-link-alt"
-                                    style="font-size: 0.7em;"></i></a></h3>
-                        <p class="meta">Google for Education • Multimodal AI & Learning</p>
-                        <p class="desc">Validates foundational mastery of Gemini multimodal reasoning, active
-                            AI-augmented study workflows, analytical synthesis, and digital research techniques.</p>
-                        <div class="tags">
-                            <span class="tag tag-green">MULTIMODAL AI</span>
-                            <span class="tag tag-blue">ACTIVE LEARNING</span>
-                            <span class="tag tag-orange">AI RESEARCH</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="section-head" style="margin-top: 40px;">
-                <i class="fas fa-briefcase"></i> Work Experience
-            </div>
-            <div class="data-list" id="experience">
-                <!-- Exp 1 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number"><i class="fas fa-building" style="font-size: 0.9rem;"></i></div>
-                    <div class="row-content">
-                        <h3>Senior Software Engineer @ Bangladesh Education and Research Institute (BERI)</h3>
-                        <p class="meta">Mar 2022 - Present • Dhaka, Bangladesh</p>
-                        <p class="desc">Spearheaded Web Development and Application Maintenance. Additionally involved
-                            in technical content writing, programming implementations, and executing video edits for
-                            media outreach.</p>
-                        <div class="tags">
-                            <span class="tag tag-blue">FULL TIME</span>
-                            <span class="tag tag-green">WEB DEV</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Exp 2 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number"><i class="fas fa-building" style="font-size: 0.9rem;"></i></div>
-                    <div class="row-content">
-                        <h3>Web Developer (Remote) @ MAC Technology Australia Pty Ltd.</h3>
-                        <p class="meta">Nov 2022 - Present • Nailsworth, SA</p>
-                        <p class="desc">Handled remote web development projects, client-specific feature
-                            implementations, high-level IT Support, and graphic designing tasks.</p>
-                        <div class="tags">
-                            <span class="tag tag-orange">REMOTE</span>
-                            <span class="tag tag-blue">IT SUPPORT</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Exp 3 -->
-                <div class="data-row" data-aos="fade-right">
-                    <div class="row-number"><i class="fas fa-building" style="font-size: 0.9rem;"></i></div>
-                    <div class="row-content">
-                        <h3>Officer, IT @ i - Global Services</h3>
-                        <p class="meta">Sep 2019 - Mar 2020 • Mirpur-10, Dhaka, Bangladesh</p>
-                        <p class="desc">Responsibilities included Web Development and Maintenance, IT Support, and
-                            Graphics Designing.</p>
-                        <div class="tags">
-                            <span class="tag tag-pink">WEB DEV</span>
-                            <span class="tag tag-blue">IT SUPPORT</span>
-                            <span class="tag tag-green">DESIGN</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- Right Column (Sidebar) -->
-        <div class="content-right">
-
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-chart-line"></i> Trending Skills</h3>
-                <div class="pill-tags">
-                    <span class="pill"><i class="fab fa-js" style="color: #f1e05a; margin-right: 5px;"></i> JavaScript
-                        (AJAX/jQuery)</span>
-                    <span class="pill"><i class="fas fa-code" style="color: #00599c; margin-right: 5px;"></i>
-                        C/C++</span>
-                    <span class="pill"><i class="fab fa-java" style="color: #b07219; margin-right: 5px;"></i>
-                        Java</span>
-                    <span class="pill"><i class="fas fa-hashtag" style="color: #178600; margin-right: 5px;"></i>
-                        C#</span>
-                    <span class="pill"><i class="fab fa-python" style="color: #3572A5; margin-right: 5px;"></i>
-                        Python</span>
-                    <span class="pill"><i class="fab fa-php" style="color: #4F5D95; margin-right: 5px;"></i> PHP</span>
-                    <span class="pill"><i class="fas fa-laptop-code" style="color: #5C2D91; margin-right: 5px;"></i>
-                        ASP.NET</span>
-                    <span class="pill"><i class="fab fa-wordpress" style="color: #21759b; margin-right: 5px;"></i>
-                        WordPress</span>
-                    <span class="pill"><i class="fas fa-brain" style="color: #4285F4; margin-right: 5px;"></i> Vertex
-                        AI</span>
-                    <span class="pill"><i class="fas fa-network-wired" style="color: #0F9D58; margin-right: 5px;"></i>
-                        AI Model Training</span>
-                    <span class="pill"><i class="fas fa-robot" style="color: #DB4437; margin-right: 5px;"></i> AI
-                        Automation</span>
-                    <span class="pill"><i class="fas fa-database" style="color: #F80000; margin-right: 5px;"></i> Oracle
-                        PL/SQL</span>
-                    <span class="pill"><i class="fas fa-users-cog" style="color: #FF9800; margin-right: 5px;"></i>
-                        CRM</span>
-                    <span class="pill"><i class="fas fa-film" style="color: #E91E63; margin-right: 5px;"></i> Video
-                        Editing</span>
-                    <span class="pill"><i class="fas fa-bezier-curve" style="color: #9C27B0; margin-right: 5px;"></i>
-                        Graphics Designing</span>
-                    <span class="pill"><i class="fas fa-paw" style="color: #FF5722; margin-right: 5px;"></i>
-                        OpenClaw</span>
-                    <span class="pill"><i class="fas fa-microchip" style="color: #00BCD4; margin-right: 5px;"></i>
-                        Agentic AI</span>
-                </div>
-            </div>
-
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-user-graduate"></i> Academic Journey</h3>
-
-                <div class="list-item">
-                    <div class="list-icon" style="color:#A855F7;">M</div>
-                    <div class="list-text">
-                        <h4>M.Sc. in Computer Science</h4>
-                        <p>AIUB • CGPA: 3.77</p>
-                    </div>
-                </div>
-                <div class="list-item">
-                    <div class="list-icon" style="color:#3B82F6;">B</div>
-                    <div class="list-text">
-                        <h4>B.Sc. in Computer Science and Engineering</h4>
-                        <p>AIUB • CGPA: 3.65</p>
-                    </div>
-                </div>
-                <div class="list-item" style="border-bottom: none;">
-                    <div class="list-text">
-                        <p style="font-size:0.75rem; color: var(--text-muted);">
-                            HSC GPA: 4.90<br>SSC GPA: 5.00<br>Safiuddin Sarkar Academy & College (SSAC)
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="sidebar-panel" data-aos="fade-left">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
-                    <h3 style="margin-bottom: 0;"><i class="fab fa-google" style="color: #4285F4;"></i> Google Certified
-                    </h3>
-                    <span
-                        style="font-size: 0.75rem; background: rgba(52, 168, 83, 0.15); color: #10B981; padding: 3px 8px; border-radius: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
-                        <i class="fas fa-check-circle"></i> Verified
+                <!-- Fixed-Width Pausable Terminal Command Bar -->
+                <div id="shihab_terminal_bar" class="shihab_terminal_bar">
+                    <span class="sr-only">Featured engineering workflows: Senior Software Engineer at BERI, MHS Download Manager on Windows x64, Gemini AI IELTS platform, 11 web utilities, and WordPress security hardening.</span>
+                    <span class="shihab_term_line" aria-hidden="true">
+                        <span class="shihab_term_prompt">$</span>
+                        <span id="shihab_terminal_text" class="shihab_term_cmd">shihab init --role "Sr. Software Engineer @ BERI"</span>
+                        <span class="shihab_term_cursor"></span>
                     </span>
+                    <button type="button" id="shihab_term_toggle" class="shihab_term_toggle" aria-pressed="false" aria-label="Pause terminal command preview" title="Pause preview">
+                        <i class="fas fa-pause" aria-hidden="true"></i>
+                    </button>
                 </div>
 
-                <div
-                    style="background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: 6px; padding: 14px; margin-bottom: 16px;">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
-                        <div
-                            style="width: 36px; height: 36px; border-radius: 50%; background: #4285F4; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9rem;">
-                            MH
-                        </div>
-                        <div>
-                            <h4 style="margin: 0; font-size: 0.95rem; color: var(--text-main);">Mehedi Hasan Shihab</h4>
-                            <p style="margin: 0; font-size: 0.75rem; color: var(--text-muted);">Google for Education • 5
-                                Credentials</p>
-                        </div>
+                <!-- Primary & Secondary Hero CTAs -->
+                <div class="shihab_hero_ctas">
+                    <a href="#projects" class="btn-primary">
+                        <i class="fas fa-layer-group" aria-hidden="true"></i>
+                        Explore 29+ Projects
+                    </a>
+                    <a href="asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        Download Resume<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                </div>
+
+                <!-- Direct Social Chips -->
+                <div class="shihab_hero_socials">
+                    <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="noopener noreferrer" class="shihab_social_chip">
+                        <i class="fab fa-linkedin" style="color:#0A66C2;" aria-hidden="true"></i> LinkedIn<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                    <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" class="shihab_social_chip">
+                        <i class="fab fa-github" aria-hidden="true"></i> GitHub<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                    <a href="mailto:sshihabb007@gmail.com" class="shihab_social_chip">
+                        <i class="fas fa-envelope" style="color:#EF4444;" aria-hidden="true"></i> Email
+                    </a>
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_social_chip">
+                        <i class="fab fa-google" style="color:#4285F4;" aria-hidden="true"></i> Google Wallet<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                    <a href="https://www.facebook.com/sshihabb007/" target="_blank" rel="noopener noreferrer" class="shihab_social_chip">
+                        <i class="fab fa-facebook" style="color:#1877F2;" aria-hidden="true"></i> Facebook<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                </div>
+
+                <!-- 6-Column KPI Glass Cards -->
+                <div class="shihab_stats_grid">
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fas fa-folder-open shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">29+</div>
+                        <div class="shihab_stat_label">Shipped Projects</div>
                     </div>
-                    <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0; line-height: 1.4;">
-                        Officially verified educational technology & Gemini AI credentials issued by Google for
-                        Education.
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fas fa-briefcase shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">7+</div>
+                        <div class="shihab_stat_label">Years Experience</div>
+                    </div>
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fas fa-toolbox shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">11</div>
+                        <div class="shihab_stat_label">Free Web Tools</div>
+                    </div>
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fab fa-google shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">5</div>
+                        <div class="shihab_stat_label">Google Certs</div>
+                    </div>
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fas fa-graduation-cap shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">3.77</div>
+                        <div class="shihab_stat_label">M.Sc. CS CGPA</div>
+                    </div>
+                    <div class="glass-card-hover shihab_stat_card">
+                        <i class="fas fa-microchip shihab_stat_icon" aria-hidden="true"></i>
+                        <div class="shihab_stat_value">17+</div>
+                        <div class="shihab_stat_label">Tech Skills</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 2: CORE CAPABILITIES (6-CARD 3x2 GRID)
+             ================================================================ -->
+        <section id="capabilities" class="shihab_section shihab_section_bg">
+            <div class="shihab_wrap">
+                <div class="shihab_section_header">
+                    <h2 class="shihab_section_title">Everything I Build for <span class="gradient-text">Modern Systems</span></h2>
+                    <p class="shihab_section_sub">
+                        End-to-end engineering spanning responsive full-stack platforms, native Windows x64 software, privacy-first browser extensions, and real-time Gemini AI applications.
                     </p>
                 </div>
 
-                <ul style="list-style: none; padding-left: 0; margin: 0 0 16px 0; font-size: 0.85rem;">
-                    <li style="margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px;">
-                        <i class="fas fa-check" style="color: #4285F4; margin-top: 3px; font-size: 0.8rem;"></i>
-                        <span style="color: var(--text-main); font-weight: 500;">Google Certified Educator Level
-                            1</span>
-                    </li>
-                    <li style="margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px;">
-                        <i class="fas fa-check" style="color: #4285F4; margin-top: 3px; font-size: 0.8rem;"></i>
-                        <span style="color: var(--text-main); font-weight: 500;">Google Certified Educator Level
-                            2</span>
-                    </li>
-                    <li style="margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px;">
-                        <i class="fas fa-check" style="color: #EA4335; margin-top: 3px; font-size: 0.8rem;"></i>
-                        <span style="color: var(--text-main); font-weight: 500;">Gemini Certified Educator</span>
-                    </li>
-                    <li style="margin-bottom: 10px; display: flex; align-items: flex-start; gap: 8px;">
-                        <i class="fas fa-check" style="color: #FBBC05; margin-top: 3px; font-size: 0.8rem;"></i>
-                        <span style="color: var(--text-main); font-weight: 500;">Gemini Certified Faculty</span>
-                    </li>
-                    <li style="margin-bottom: 0; display: flex; align-items: flex-start; gap: 8px;">
-                        <i class="fas fa-check" style="color: #34A853; margin-top: 3px; font-size: 0.8rem;"></i>
-                        <span style="color: var(--text-main); font-weight: 500;">Gemini Certified University
-                            Student</span>
-                    </li>
-                </ul>
+                <div class="shihab_grid_3">
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+                        <h3>Full-Stack Web Platforms</h3>
+                        <p>Architecting fast, maintainable web applications from reactive frontends to secure relational and NoSQL APIs across React, Node.js, Laravel, and ASP.NET.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">MERN Stack</span>
+                            <span class="shihab_chip">Laravel</span>
+                            <span class="shihab_chip">ASP.NET</span>
+                        </div>
+                    </article>
 
-                <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer"
-                    class="btn btn-outline"
-                    style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; font-size: 0.82rem; padding: 9px; border-color: #4285F4; color: #4285F4; text-decoration: none; border-radius: 6px; font-weight: 600;">
-                    <i class="fab fa-google"></i> View Accredible Wallet <i class="fas fa-external-link-alt"
-                        style="font-size: 0.7em;"></i>
-                </a>
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+                        <h3>Windows Native &amp; Systems</h3>
+                        <p>Clean-room portable PE32+ x64 Windows suites written in pure C# / .NET with Win32 P/Invoke, DirectX WPF interfaces, NTFS segment engines, and zero bloat.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">C# / .NET 4.8</span>
+                            <span class="shihab_chip">Win32 API</span>
+                            <span class="shihab_chip">WPF</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+                        <h3>Browser Extensions &amp; Privacy</h3>
+                        <p>Hardened Manifest V3 extensions for Chrome, Brave, and Firefox featuring Shadow DOM isolation, DPAPI vaults, kill-switches, and multi-protocol VPN tunnels.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Manifest V3</span>
+                            <span class="shihab_chip">Shadow DOM</span>
+                            <span class="shihab_chip">MS-SSTP / IKEv2</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
+                        <h3>Gemini, LLM &amp; Agentic AI</h3>
+                        <p>Real-time Vertex AI and Gemini Live streaming platforms, LLM model training workflows, prompt engineering, OpenClaw, and 15-tool MCP server integrations.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Vertex AI</span>
+                            <span class="shihab_chip">Gemini Live</span>
+                            <span class="shihab_chip">MCP &amp; Agents</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-user-shield" aria-hidden="true"></i></div>
+                        <h3>WordPress &amp; Cyber Recovery</h3>
+                        <p>Enterprise WordPress platforms, custom PHP plugins, HubSpot CRM &amp; Gmail API OAuth2 pipelines, plus emergency forensic malware cleanup and hardening.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">WordPress</span>
+                            <span class="shihab_chip">Malware Recovery</span>
+                            <span class="shihab_chip">HubSpot CRM</span>
+                        </div>
+                    </article>
+
+                    <article class="glass-card-hover shihab_feature_card">
+                        <div class="shihab_feature_icon"><i class="fas fa-bezier-curve" aria-hidden="true"></i></div>
+                        <h3>UI/UX &amp; Creative Production</h3>
+                        <p>Polished responsive design systems, brand graphics, technical documentation, and video post-production combining Figma, Adobe Creative Suite, and motion craft.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Figma</span>
+                            <span class="shihab_chip">Photoshop / Ai</span>
+                            <span class="shihab_chip">Video Editing</span>
+                        </div>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-cog"></i> Other Skills</h3>
-                <div
-                    style="border: 1px solid var(--border-color); background: var(--bg-hover); padding: 16px; border-radius: 6px; margin-bottom: 24px;">
-                    <ul
-                        style="list-style: none; padding-left: 0; margin: 0; font-size: 0.95rem; color: var(--text-main); font-weight: 500;">
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <i class="fas fa-bezier-curve"
-                                style="color: #0284C7; font-size: 1.1rem; width: 22px; text-align: center;"></i>
-                            Graphics Designing
-                        </li>
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <span
-                                style="background: #001e36; color: #31A8FF; padding: 2px; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: bold; border-radius: 3px;">Ps</span>
-                            Adobe Photoshop
-                        </li>
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <span
-                                style="background: #330000; color: #FF9A00; padding: 2px; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: bold; border-radius: 3px;">Ai</span>
-                            Adobe Illustrator
-                        </li>
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <span
-                                style="background: #000000; color: #FFFFFF; padding: 2px; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: bold; border-radius: 3px;">Cc</span>
-                            Capcut
-                        </li>
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <span
-                                style="background: #3AB39D; color: #FFFFFF; padding: 2px; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: bold; border-radius: 3px;">Fm</span>
-                            Filmora
-                        </li>
-                        <li style="margin-bottom: 12px; display: flex; align-items: center; gap: 10px;">
-                            <span
-                                style="background: linear-gradient(135deg, #00C4CC, #7D2AE8); color: white; padding: 2px; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: bold; border-radius: 50%;">C</span>
-                            Canva
-                        </li>
-                        <li style="display: flex; align-items: center; gap: 10px;">
-                            <i class="fab fa-figma"
-                                style="color: #F24E1E; font-size: 1.2rem; width: 22px; text-align: center;"></i> Figma
-                        </li>
-                    </ul>
+        <!-- ================================================================
+             SECTION 3: TECH STACKS (4x2 GRID + GIT & CRAFT STRIP)
+             ================================================================ -->
+        <section id="stacks" class="shihab_section shihab_section_surface">
+            <div class="shihab_wrap">
+                <div class="shihab_section_header">
+                    <h2 class="shihab_section_title"><span class="gradient-text">8 Core Stacks</span> Mastered</h2>
+                    <p class="shihab_section_sub">
+                        Production-tested languages, runtimes, databases, and creative toolchains powering desktop apps, AI platforms, and cloud websites.
+                    </p>
                 </div>
 
-                <!-- Soft Skills with Dot indicators -->
-                <div style="margin-bottom: 18px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Project Management</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 6 active, 1 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
+                <div class="shihab_grid_4">
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#38BDF8;"><i class="fab fa-react" aria-hidden="true"></i></div>
+                        <h3>JavaScript &amp; React</h3>
+                        <p>ES6+, React.js, AJAX/jQuery, Shadow DOM</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#22C55E;"><i class="fab fa-node-js" aria-hidden="true"></i></div>
+                        <h3>Node.js &amp; Express</h3>
+                        <p>WebSockets, REST APIs, Gmail API, NPM</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#8B5CF6;"><i class="fas fa-hashtag" aria-hidden="true"></i></div>
+                        <h3>C# &amp; .NET / WPF</h3>
+                        <p>Win32 P/Invoke, ASP.NET, PE32+ x64</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#F43F5E;"><i class="fab fa-laravel" aria-hidden="true"></i></div>
+                        <h3>PHP &amp; Laravel</h3>
+                        <p>MVC Architecture, Eloquent, Custom Plugins</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#60A5FA;"><i class="fab fa-python" aria-hidden="true"></i></div>
+                        <h3>Python &amp; Vertex AI</h3>
+                        <p>Gemini API, LLM Training, OpenClaw, Agents</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#0EA5E9;"><i class="fab fa-wordpress" aria-hidden="true"></i></div>
+                        <h3>WordPress &amp; Security</h3>
+                        <p>Elementor, WooCommerce, Malware Forensics</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#F97316;"><i class="fas fa-database" aria-hidden="true"></i></div>
+                        <h3>Oracle PL/SQL &amp; SQL</h3>
+                        <p>Oracle 10G, SQL Server, MySQL, MongoDB</p>
+                    </div>
+                    <div class="glass-card-hover shihab_stack_card">
+                        <div class="shihab_stack_icon" style="color:#FACC15;"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+                        <h3>C/C++, Java &amp; UI</h3>
+                        <p>Algorithms, Tailwind CSS, Figma, Adobe</p>
                     </div>
                 </div>
 
-                <div style="margin-bottom: 18px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Problem Solving</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 6 active, 1 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
+                <!-- Git Language Telemetry + Creative & Soft Skills Companion Row -->
+                <div class="shihab_craft_grid">
+                    <div class="glass-card shihab_craft_panel">
+                        <h3><i class="fas fa-code-branch" aria-hidden="true"></i> Most Used Languages (Git) &amp; Trending Skills</h3>
+                        <div class="shihab_lang_bar" aria-hidden="true">
+                            <div style="width: 30.71%; background:#F1E05A;" title="JavaScript 30.71%"></div>
+                            <div style="width: 27.00%; background:#563D7C;" title="CSS 27.00%"></div>
+                            <div style="width: 17.02%; background:#E34C26;" title="HTML 17.02%"></div>
+                            <div style="width: 15.17%; background:#178600;" title="C# 15.17%"></div>
+                            <div style="width: 5.83%; background:#4F5D95;" title="PHP 5.83%"></div>
+                            <div style="width: 4.28%; background:#B07219;" title="Java 4.28%"></div>
                         </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
+                        <div class="shihab_lang_legend">
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#F1E05A;"></span>JavaScript 30.71%</span>
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#563D7C;"></span>CSS 27.00%</span>
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#E34C26;"></span>HTML 17.02%</span>
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#178600;"></span>C# 15.17%</span>
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#4F5D95;"></span>PHP 5.83%</span>
+                            <span class="shihab_lang_item"><span class="shihab_lang_dot" aria-hidden="true" style="background:#B07219;"></span>Java 4.28%</span>
                         </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                    </div>
-                </div>
-
-                <div style="margin-bottom: 18px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Prompt Engineering</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 5 active, 2 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
+                        <div class="pill-tags">
+                            <span class="pill">JavaScript (AJAX/jQuery)</span>
+                            <span class="pill">C / C++</span>
+                            <span class="pill">Java</span>
+                            <span class="pill">C#</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">PHP</span>
+                            <span class="pill">ASP.NET</span>
+                            <span class="pill">WordPress</span>
+                            <span class="pill">Vertex AI</span>
+                            <span class="pill">AI Model Training</span>
+                            <span class="pill">AI Automation</span>
+                            <span class="pill">Oracle PL/SQL</span>
+                            <span class="pill">CRM</span>
+                            <span class="pill">OpenClaw</span>
+                            <span class="pill">Agentic AI</span>
                         </div>
                     </div>
-                </div>
 
-                <div style="margin-bottom: 18px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Creativity</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 5 active, 2 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
+                    <div class="glass-card shihab_craft_panel">
+                        <h3><i class="fas fa-palette" aria-hidden="true"></i> Creative Suite &amp; Leadership Craft</h3>
+                        <div class="shihab_creative_badges">
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#001E36; color:#31A8FF;">Ps</span> Photoshop</span>
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#330000; color:#FF9A00;">Ai</span> Illustrator</span>
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#111827; color:#FFFFFF;">Cc</span> CapCut</span>
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:#0D9488; color:#FFFFFF;">Fm</span> Filmora</span>
+                            <span class="shihab_creative_pill"><span class="shihab_app_mark" aria-hidden="true" style="background:linear-gradient(135deg,#00C4CC,#7D2AE8); color:#FFFFFF;">C</span> Canva</span>
+                            <span class="shihab_creative_pill"><i class="fab fa-figma" style="color:#F24E1E;" aria-hidden="true"></i> Figma</span>
                         </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                    </div>
-                </div>
-
-                <div style="margin-bottom: 18px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Leadership</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 5 active, 2 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                    </div>
-                </div>
-
-                <div style="margin-bottom: 8px;">
-                    <div style="font-size: 1.05rem; margin-bottom: 8px; color: var(--text-main); font-weight: 500;">
-                        Digital Marketing</div>
-                    <div style="display: flex; gap: 6px;">
-                        <!-- 4 active, 3 inactive -->
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--text-muted);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
-                        </div>
-                        <div style="width: 10px; height: 10px; border-radius: 50%; background: var(--border-color);">
+                        <div class="shihab_soft_grid">
+                            <div class="shihab_soft_item">
+                                <span>Project Management</span>
+                                <span class="shihab_dots" role="meter" aria-label="Project Management proficiency" aria-valuenow="6" aria-valuemin="0" aria-valuemax="7" aria-valuetext="6 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
+                            <div class="shihab_soft_item">
+                                <span>Problem Solving</span>
+                                <span class="shihab_dots" role="meter" aria-label="Problem Solving proficiency" aria-valuenow="6" aria-valuemin="0" aria-valuemax="7" aria-valuetext="6 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
+                            <div class="shihab_soft_item">
+                                <span>Prompt Engineering</span>
+                                <span class="shihab_dots" role="meter" aria-label="Prompt Engineering proficiency" aria-valuenow="5" aria-valuemin="0" aria-valuemax="7" aria-valuetext="5 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
+                            <div class="shihab_soft_item">
+                                <span>Creativity</span>
+                                <span class="shihab_dots" role="meter" aria-label="Creativity proficiency" aria-valuenow="5" aria-valuemin="0" aria-valuemax="7" aria-valuetext="5 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
+                            <div class="shihab_soft_item">
+                                <span>Leadership</span>
+                                <span class="shihab_dots" role="meter" aria-label="Leadership proficiency" aria-valuenow="5" aria-valuemin="0" aria-valuemax="7" aria-valuetext="5 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
+                            <div class="shihab_soft_item">
+                                <span>Digital Marketing</span>
+                                <span class="shihab_dots" role="meter" aria-label="Digital Marketing proficiency" aria-valuenow="4" aria-valuemin="0" aria-valuemax="7" aria-valuetext="4 out of 7"><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot filled" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span><span class="shihab_dot" aria-hidden="true"></span></span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-code-branch"></i> Most Used Languages (Git)</h3>
-
-                <!-- Progress Bar -->
-                <div
-                    style="display: flex; width: 100%; height: 12px; border-radius: 6px; overflow: hidden; margin-bottom: 24px;">
-                    <div style="width: 30.71%; background-color: #f1e05a;" title="JavaScript 30.71%"></div>
-                    <div style="width: 27.00%; background-color: #563d7c;" title="CSS 27.00%"></div>
-                    <div style="width: 17.02%; background-color: #e34c26;" title="HTML 17.02%"></div>
-                    <div style="width: 15.17%; background-color: #178600;" title="C# 15.17%"></div>
-                    <div style="width: 5.83%; background-color: #4F5D95;" title="PHP 5.83%"></div>
-                    <div style="width: 4.28%; background-color: #b07219;" title="Java 4.28%"></div>
+        <!-- ================================================================
+             SECTION 4: CAREER & ACADEMIC JOURNEY (VERTICAL STEP FLOW)
+             ================================================================ -->
+        <section id="experience" class="shihab_section shihab_section_bg">
+            <div class="shihab_wrap_narrow">
+                <div class="shihab_section_header">
+                    <h2 class="shihab_section_title">Career &amp; Academic <span class="gradient-text">Journey</span></h2>
+                    <p class="shihab_section_sub">
+                        From foundational IT engineering to Senior Software Engineer, international remote delivery, and M.Sc. Computer Science research.
+                    </p>
                 </div>
 
-                <!-- Legend -->
-                <div
-                    style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 10px; font-size: 0.9rem; font-weight: 500;">
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #f1e05a; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">JavaScript 30.71%</span>
+                <div class="shihab_steps_flow">
+                    <!-- Step 1 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_blue" aria-hidden="true">1</span>
+                                <h3>Senior Software Engineer &mdash; BERI</h3>
+                            </div>
+                            <span class="shihab_step_meta">Mar 2022 &ndash; Present &middot; Dhaka, BD</span>
+                        </div>
+                        <div class="shihab_step_codebox">
+                            <span class="shihab_code_cyan">"Spearheaded Web Development and Application Maintenance at Bangladesh Education and Research Institute (BERI), leading programming implementations, technical content authoring, and media post-production."</span>
+                        </div>
+                    </article>
+
+                    <div class="shihab_step_arrow" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6"></path></svg>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #178600; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">C# 15.17%</span>
+
+                    <!-- Step 2 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_purple" aria-hidden="true">2</span>
+                                <h3>Web Developer (Remote) &mdash; MAC Technology Australia</h3>
+                            </div>
+                            <span class="shihab_step_meta">Nov 2022 &ndash; Present &middot; Nailsworth, SA</span>
+                        </div>
+                        <div class="shihab_step_box">
+                            <div class="shihab_chip_row" style="margin-bottom: 12px;">
+                                <span class="tag tag-purple">Remote Delivery</span>
+                                <span class="tag tag-blue">Custom Web Features</span>
+                                <span class="tag tag-green">Cyber Security &amp; Recovery</span>
+                                <span class="tag tag-orange">High-Level IT Support</span>
+                            </div>
+                            <p style="font-size: 0.88rem; color: var(--text-muted); line-height: 1.6;">
+                                Delivered production client platforms across Australia—including AI IELTS (Gemini Live), SilverSprig Aged Care, Locus Services, Themis Family Lawyers, and MAC Technology's corporate web presence.
+                            </p>
+                        </div>
+                    </article>
+
+                    <div class="shihab_step_arrow" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6"></path></svg>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #563d7c; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">CSS 27.00%</span>
+
+                    <!-- Step 3 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_orange" aria-hidden="true">3</span>
+                                <h3>Officer, IT &mdash; i-Global Services</h3>
+                            </div>
+                            <span class="shihab_step_meta">Sep 2019 &ndash; Mar 2020 &middot; Mirpur-10, Dhaka</span>
+                        </div>
+                        <div class="shihab_step_box">
+                            <div class="shihab_step_minigrid">
+                                <div class="shihab_mini_tile">
+                                    <div class="shihab_mini_label">Engineering</div>
+                                    <div class="shihab_mini_val">Web Dev &amp; Maintenance</div>
+                                </div>
+                                <div class="shihab_mini_tile">
+                                    <div class="shihab_mini_label">Operations</div>
+                                    <div class="shihab_mini_val">Enterprise IT Support</div>
+                                </div>
+                                <div class="shihab_mini_tile">
+                                    <div class="shihab_mini_label">Visuals</div>
+                                    <div class="shihab_mini_val">Graphics Designing</div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="shihab_step_arrow" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6"></path></svg>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #4F5D95; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">PHP 5.83%</span>
+
+                    <!-- Step 4 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_emerald" aria-hidden="true">4</span>
+                                <h3>M.Sc. in Computer Science &mdash; AIUB</h3>
+                            </div>
+                            <span class="shihab_step_meta">CGPA 3.77 / 4.00</span>
+                        </div>
+                        <div class="shihab_step_codebox" tabindex="0" role="region" aria-label="M.Sc. Computer Science degree details">
+                            <div class="shihab_code_muted">// Graduate Computer Science Profile</div>
+                            <div><span class="shihab_code_pink">const</span> <span class="shihab_code_yellow">mastersDegree</span> = {</div>
+                            <div style="padding-left:16px;">institution: <span class="shihab_code_green">"American International University-Bangladesh (AIUB)"</span>,</div>
+                            <div style="padding-left:16px;">program: <span class="shihab_code_green">"M.Sc. in Computer Science"</span>,</div>
+                            <div style="padding-left:16px;">cgpa: <span class="shihab_code_cyan">3.77</span>,</div>
+                            <div style="padding-left:16px;">researchFocus: [<span class="shihab_code_green">"Artificial Intelligence"</span>, <span class="shihab_code_green">"Machine Learning"</span>, <span class="shihab_code_green">"Agentic Systems"</span>]</div>
+                            <div>};</div>
+                        </div>
+                    </article>
+
+                    <div class="shihab_step_arrow" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6"></path></svg>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #e34c26; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">HTML 17.02%</span>
+
+                    <!-- Step 5 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_sky" aria-hidden="true">5</span>
+                                <h3>B.Sc. in CSE &amp; Academic Foundations</h3>
+                            </div>
+                            <span class="shihab_step_meta">AIUB &amp; SSAC</span>
+                        </div>
+                        <div class="shihab_step_box">
+                            <div class="shihab_check_grid">
+                                <div class="shihab_check_item"><i class="fas fa-check" aria-hidden="true"></i> B.Sc. in CSE (AIUB) &mdash; CGPA 3.65</div>
+                                <div class="shihab_check_item"><i class="fas fa-check" aria-hidden="true"></i> HSC (SSAC) &mdash; GPA 4.90</div>
+                                <div class="shihab_check_item"><i class="fas fa-check" aria-hidden="true"></i> SSC (SSAC) &mdash; GPA 5.00</div>
+                                <div class="shihab_check_item"><i class="fas fa-check" aria-hidden="true"></i> Fluent English &amp; Native Bengali</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="shihab_step_arrow" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14m0 0l-6-6m6 6l6-6"></path></svg>
                     </div>
-                    <div style="display: flex; align-items: center; gap: 8px;">
-                        <span
-                            style="width: 12px; height: 12px; border-radius: 50%; background-color: #b07219; display: inline-block;"></span>
-                        <span style="color: var(--text-main);">Java 4.28%</span>
-                    </div>
+
+                    <!-- Step 6 -->
+                    <article class="glass-card shihab_step_card">
+                        <div class="shihab_step_head">
+                            <div class="shihab_step_title_wrap">
+                                <span class="shihab_step_num shihab_step_grad" aria-hidden="true">6</span>
+                                <h3>Engineering Ethos, Traits &amp; Research Interests</h3>
+                            </div>
+                            <span class="shihab_step_meta">Work Culture</span>
+                        </div>
+                        <div class="shihab_step_box">
+                            <div class="pill-tags" style="margin-bottom: 12px;">
+                                <span class="tag tag-blue">Hardworking</span>
+                                <span class="tag tag-green">Fast Learner</span>
+                                <span class="tag tag-purple">Punctual</span>
+                                <span class="tag tag-orange">Good Team Player</span>
+                                <span class="tag tag-pink">Thrives Under Pressure</span>
+                                <span class="tag tag-blue">Principled &amp; Flexible</span>
+                            </div>
+                            <p style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.6;">
+                                <strong style="color: var(--text-main);">Core Interests:</strong> Artificial Intelligence, Web Development, AI Research, Machine Learning, New Technical Challenges, Graphics Designing, Video Editing, and Digital Marketing.
+                            </p>
+                        </div>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-heart"></i> Interests</h3>
-                <ul
-                    style="list-style: none; padding-left: 0; margin: 0; font-size: 0.9rem; color: var(--text-muted);">
-                    <li style="margin-bottom: 8px;"><i class="fas fa-microchip"
-                            style="width: 20px; color: var(--tag-blue-text);"></i> Artificial Intelligence</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-laptop-code"
-                            style="width: 20px; color: var(--tag-green-text);"></i> Web Development</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-search"
-                            style="width: 20px; color: var(--tag-purple-text);"></i> Research in AI</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-robot"
-                            style="width: 20px; color: var(--tag-orange-text);"></i> Machine Learning</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-project-diagram"
-                            style="width: 20px; color: var(--tag-pink-text);"></i> New Projects and Challenges</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-paint-brush"
-                            style="width: 20px; color: var(--tag-blue-text);"></i> Graphics Designing</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-video"
-                            style="width: 20px; color: var(--tag-green-text);"></i> Video Editing</li>
-                    <li style="margin-bottom: 2px;"><i class="fas fa-bullhorn"
-                            style="width: 20px; color: var(--tag-purple-text);"></i> Digital Marketing</li>
-                </ul>
-            </div>
-
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-user-circle"></i> Personal Summary</h3>
-                <ul
-                    style="list-style: none; padding-left: 0; margin: 0; font-size: 0.9rem; color: var(--text-muted);">
-                    <li style="margin-bottom: 8px;"><i class="fas fa-walking"
-                            style="width: 20px; color: var(--tag-blue-text);"></i> Hardworking</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-brain"
-                            style="width: 20px; color: var(--tag-green-text);"></i> Fast Learner</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-stopwatch"
-                            style="width: 20px; color: var(--tag-purple-text);"></i> Punctual</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-users"
-                            style="width: 20px; color: var(--tag-orange-text);"></i> Good Team Player</li>
-                    <li style="margin-bottom: 8px;"><i class="fas fa-weight-hanging"
-                            style="width: 20px; color: var(--tag-pink-text);"></i> Able to work under pressure</li>
-                    <li style="margin-bottom: 2px;"><i class="fas fa-compress-arrows-alt"
-                            style="width: 20px; color: var(--text-main);"></i> Firm Principles with flexible attitude
-                    </li>
-                </ul>
-            </div>
-
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-comments"></i> Language Proficiency</h3>
-                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; margin-top: 5px;">
-                    Excellent written and Oral competence in both-</p>
-                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
-                    <img src="https://flagcdn.com/w20/us.png" alt="US Flag"
-                        style="border-radius: 2px; box-shadow: 0 0 2px rgba(0,0,0,0.5);">
-                    <span style="font-size: 0.9rem; color: var(--text-main); font-weight: 500;">English &</span>
+        <!-- ================================================================
+             SECTION 5: INTERACTIVE 29+ PROJECTS GALLERY
+             ================================================================ -->
+        <section id="projects" class="shihab_section shihab_section_surface">
+            <div class="shihab_wrap">
+                <div class="shihab_section_header">
+                    <h2 class="shihab_section_title"><span class="gradient-text">29+ Shipped</span> Projects Gallery</h2>
+                    <p class="shihab_section_sub">
+                        Browse production client websites, open-source Windows systems, browser extensions, AI applications, and developer packages.
+                    </p>
                 </div>
-                <div style="display: flex; align-items: center; gap: 10px;">
-                    <img src="https://flagcdn.com/w20/bd.png" alt="BD Flag"
-                        style="border-radius: 2px; box-shadow: 0 0 2px rgba(0,0,0,0.5);">
-                    <span style="font-size: 0.9rem; color: var(--text-main); font-weight: 500;">Bengali</span>
+
+                <!-- Domain Filter Bar -->
+                <div class="shihab_filter_group">
+                    <span class="shihab_filter_label">Domain</span>
+                    <div id="shihab_cat_filters" class="shihab_filter_bar" role="group" aria-label="Filter projects by domain"></div>
+                </div>
+
+                <!-- Release Type Filter Bar -->
+                <div class="shihab_filter_group">
+                    <span class="shihab_filter_label">Release Type</span>
+                    <div id="shihab_type_filters" class="shihab_filter_bar" role="group" aria-label="Filter projects by release type"></div>
+                </div>
+
+                <!-- Dynamic 3-Column Card Grid -->
+                <div id="shihab_gallery_grid" class="shihab_gallery_grid"></div>
+
+                <!-- Load More & Accessible Live Count Status -->
+                <div class="shihab_gallery_controls">
+                    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+                        <button type="button" id="shihab_load_more_btn" class="btn-primary">
+                            Load More <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <a href="front/projects" class="btn-secondary">
+                            Full Technical Archive <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <div id="shihab_gallery_count" class="shihab_gallery_meta" role="status" aria-live="polite" aria-atomic="true">Showing 6 of 29 projects</div>
+                    <p class="shihab_gallery_summary">
+                        29 projects cataloged &bull;
+                        <span style="color:var(--tag-blue-text); font-weight:600;">7 domains</span> &bull;
+                        <span style="color:var(--tag-orange-text); font-weight:600;">7 live production sites</span> &bull;
+                        <span style="color:var(--tag-green-text); font-weight:600;">22 open-source repos</span>
+                    </p>
                 </div>
             </div>
+        </section>
 
-            <div class="sidebar-panel" data-aos="fade-left">
-                <h3><i class="fas fa-users-cog"></i> References</h3>
+        <!-- ================================================================
+             SECTION 6: INTERACTIVE WEB TOOLS SUITE
+             ================================================================ -->
+        <section id="tools-showcase" class="shihab_section shihab_section_bg">
+            <div class="shihab_wrap">
+                <div class="shihab_section_header">
+                    <span class="shihab_eyebrow"><i class="fas fa-toolbox" aria-hidden="true"></i> Free &amp; Privacy-First</span>
+                    <h2 class="shihab_section_title">Interactive <span class="gradient-text">Web Tools</span></h2>
+                    <p class="shihab_section_sub">
+                        11 zero-bloat online utilities engineered to run instantly inside your browser with full offline PWA support.
+                    </p>
+                </div>
 
-                <div class="list-item" style="padding: 10px 0;">
-                    <div class="list-text">
-                        <h4 style="font-size: 0.85rem; text-transform: uppercase;">Dr. Khandaker Tabin Hasan</h4>
-                        <p style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">
-                            Professor, Head of Graduate Program, CS & Dept. of MIS.<br>
-                            Faculty of Science and Technology<br>
-                            American International University - Bangladesh<br>
-                            Email: <a href="mailto:tabin@aiub.edu"
-                                style="color: var(--tag-blue-text); text-decoration: none;">tabin@aiub.edu</a>
-                        </p>
+                <div class="shihab_grid_3">
+                    <a href="tools/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-th-large" aria-hidden="true"></i></div>
+                        <h3>Tools Hub (All 17 Suites)</h3>
+                        <p>Browse all 5 flagship enterprise/desktop/extension suites alongside AIELTS and all 11 browser utilities in one unified command center.</p>
+                        <span class="shihab_tool_cta">Open Tools Hub <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+
+                    <a href="compressor/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-image" aria-hidden="true"></i></div>
+                        <h3>Image &amp; Audio Converter</h3>
+                        <p>Client-side WebP/PNG/JPEG compression and lossless/lossy audio conversion with zero server uploads.</p>
+                        <span class="shihab_tool_cta">Launch Converter <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+
+                    <a href="audio-to-text/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-microphone" aria-hidden="true"></i></div>
+                        <h3>ScribeAI &mdash; Audio to Text</h3>
+                        <p>Fast voice dictation and audio transcription studio supporting real-time speech capture and clean text export.</p>
+                        <span class="shihab_tool_cta">Launch ScribeAI <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+
+                    <a href="qr-generator/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-qrcode" aria-hidden="true"></i></div>
+                        <h3>QR Generator Pro</h3>
+                        <p>Custom styled QR codes for URLs, Wi-Fi, vCards, and logos with instant high-resolution SVG/PNG export.</p>
+                        <span class="shihab_tool_cta">Launch QR Pro <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+
+                    <a href="tax-calculator/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-calculator" aria-hidden="true"></i></div>
+                        <h3>NBR BD e-Return Tax Tool</h3>
+                        <p>Accurate Bangladesh income tax slab, investment rebate, and net payable breakdown calculator.</p>
+                        <span class="shihab_tool_cta">Launch Tax Tool <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+
+                    <a href="universal-downloader/" class="glass-card-hover shihab_tool_card">
+                        <div class="shihab_tool_icon"><i class="fas fa-download" aria-hidden="true"></i></div>
+                        <h3>Universal Downloader</h3>
+                        <p>Streamlined multi-source media utility crafted for fast link inspection and clean file saving.</p>
+                        <span class="shihab_tool_cta">Launch Downloader <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </a>
+                </div>
+
+                <!-- Quick Links to All 6 Additional Web Utilities -->
+                <nav class="shihab_more_tools_strip" aria-label="Additional web calculators">
+                    <a href="advanced-calculator/" class="shihab_quick_tool_link"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Scientific Calculator</a>
+                    <a href="power-calculator/" class="shihab_quick_tool_link"><i class="fas fa-plug" aria-hidden="true"></i> PC Power Calculator Pro</a>
+                    <a href="land-calculator/" class="shihab_quick_tool_link"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator Pro</a>
+                    <a href="currency-converter/" class="shihab_quick_tool_link"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter Pro</a>
+                    <a href="bmi-calculator/" class="shihab_quick_tool_link"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                    <a href="age-calculator/" class="shihab_quick_tool_link"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 7: VERIFIED GOOGLE CREDENTIALS & ACADEMIC REFERENCES
+             ================================================================ -->
+        <section id="certifications" class="shihab_section shihab_section_tinted">
+            <div class="shihab_orb shihab_orb_blue" style="top:10%; left:25%; opacity:0.55;" aria-hidden="true"></div>
+            <div class="shihab_wrap">
+                <div class="shihab_section_header">
+                    <span class="shihab_eyebrow"><i class="fab fa-google" aria-hidden="true"></i> Google for Education &amp; Gemini</span>
+                    <h2 class="shihab_section_title">Verified <span class="gradient-text">Credentials</span></h2>
+                    <p class="shihab_section_sub">
+                        5 official Google for Education &amp; Gemini AI certifications verified on Accredible, backed by university faculty endorsements.
+                    </p>
+                </div>
+
+                <div class="shihab_grid_3">
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:rgba(66,133,244,0.16); color:#4285F4;"><i class="fab fa-google" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Verified</span>
+                        </div>
+                        <h3>Google Certified Educator Level 1<span class="sr-only"> (opens in new tab)</span></h3>
+                        <p>Demonstrates pedagogical proficiency leveraging Google Workspace for Education and collaborative digital learning workflows.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Google Workspace</span>
+                            <span class="shihab_chip">EdTech</span>
+                        </div>
+                    </a>
+
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:rgba(66,133,244,0.16); color:#4285F4;"><i class="fab fa-google" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Advanced</span>
+                        </div>
+                        <h3>Google Certified Educator Level 2<span class="sr-only"> (opens in new tab)</span></h3>
+                        <p>Certifies advanced mastery integrating transformative educational technologies and custom digital curricula across institutions.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Curriculum Design</span>
+                            <span class="shihab_chip">Collaboration</span>
+                        </div>
+                    </a>
+
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:rgba(234,67,53,0.16); color:#EA4335;"><i class="fas fa-brain" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Gemini AI</span>
+                        </div>
+                        <h3>Gemini Certified Educator<span class="sr-only"> (opens in new tab)</span></h3>
+                        <p>Validates expertise integrating Google Gemini generative AI for instructional design, content generation, and ethical pedagogy.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Gemini AI</span>
+                            <span class="shihab_chip">Prompt Crafting</span>
+                        </div>
+                    </a>
+
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:rgba(251,188,5,0.16); color:#D97706;"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Higher Ed</span>
+                        </div>
+                        <h3>Gemini Certified Faculty<span class="sr-only"> (opens in new tab)</span></h3>
+                        <p>Recognizes competency applying Gemini AI to higher-education curriculum planning, academic research acceleration, and responsible AI.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Academic Research</span>
+                            <span class="shihab_chip">Ethical AI</span>
+                        </div>
+                    </a>
+
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:rgba(52,168,83,0.16); color:#059669;"><i class="fas fa-user-graduate" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Multimodal</span>
+                        </div>
+                        <h3>Gemini Certified University Student<span class="sr-only"> (opens in new tab)</span></h3>
+                        <p>Validates mastery of Gemini multimodal reasoning, AI-augmented study workflows, analytical synthesis, and research methodology.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Multimodal AI</span>
+                            <span class="shihab_chip">AI Research</span>
+                        </div>
+                    </a>
+
+                    <div class="glass-card shihab_cert_card" style="justify-content:center;">
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_icon" style="background:var(--tag-blue-bg); color:var(--primary-text);"><i class="fas fa-language" aria-hidden="true"></i></span>
+                            <span class="shihab_verified_pill">Bilingual</span>
+                        </div>
+                        <h3>Languages &amp; Global Readiness</h3>
+                        <p>Excellent written and oral fluency in both <strong>English</strong> and <strong>Bengali</strong>, supporting international remote teams across Australia, the UK, and Bangladesh.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">English (Fluent)</span>
+                            <span class="shihab_chip">Bengali (Native)</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="list-item" style="border-bottom: none; padding: 10px 0 0 0;">
-                    <div class="list-text">
-                        <h4 style="font-size: 0.85rem; text-transform: uppercase;">Dr. S. M. Hasan Mahmud</h4>
-                        <p style="font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">
-                            Assistant Professor<br>
-                            Faculty of Science and Technology<br>
-                            Daffodil International University <br>
-                            American International University - Bangladesh (AIUB)<br>
-                            Email: <a href="mailto:hasan.swe@aiub.edu"
-                                style="color: var(--tag-blue-text); text-decoration: none;">hasan.swe@aiub.edu</a>
-                        </p>
+                <!-- Academic References (proper h3 heading level under h2) -->
+                <div class="shihab_refs_grid">
+                    <div class="glass-card shihab_ref_card">
+                        <div class="shihab_ref_badge" aria-hidden="true">TH</div>
+                        <div>
+                            <h3>DR. KHANDAKER TABIN HASAN</h3>
+                            <p>
+                                Professor, Head of Graduate Program, CS &amp; Dept. of MIS<br>
+                                Faculty of Science and Technology, AIUB<br>
+                                Email: <a href="mailto:tabin@aiub.edu">tabin@aiub.edu</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="glass-card shihab_ref_card">
+                        <div class="shihab_ref_badge" aria-hidden="true">HM</div>
+                        <div>
+                            <h3>DR. S. M. HASAN MAHMUD</h3>
+                            <p>
+                                Assistant Professor, Faculty of Science and Technology<br>
+                                Daffodil International University &amp; AIUB<br>
+                                Email: <a href="mailto:hasan.swe@aiub.edu">hasan.swe@aiub.edu</a>
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-        </div>
+                <!-- Horizontal Featured Credential Wallet Banner -->
+                <div class="shihab_featured_banner">
+                    <div>
+                        <span class="shihab_verified_pill"><i class="fas fa-shield-alt" aria-hidden="true"></i> Official Accredible Digital Wallet</span>
+                        <h3>Verify All 5 Google &amp; Gemini Credentials</h3>
+                        <p>Inspect live cryptographic verification badges issued directly by Google for Education on Accredible.</p>
+                    </div>
+                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Open Accredible Wallet <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 8: FINAL AURORA CTA
+             ================================================================ -->
+        <section id="contact-cta" class="shihab_section shihab_section_surface aurora-bg shihab_final_cta">
+            <div class="shihab_orb shihab_orb_blue" style="top:-80px; left:-40px;" aria-hidden="true"></div>
+            <div class="shihab_orb shihab_orb_orange" style="bottom:-120px; right:-40px;" aria-hidden="true"></div>
+
+            <div class="shihab_wrap_narrow">
+                <img src="asset/Shihab.jpg" alt="Mehedi Hasan Shihab portrait" width="84" height="84" loading="lazy" decoding="async" class="shihab_cta_avatar">
+                <h2 class="shihab_section_title">Ready to Build <span class="gradient-text">Something Great?</span></h2>
+                <p class="shihab_section_sub" style="margin-bottom: 30px;">
+                    Open to full-stack engineering roles, AI &amp; Gemini platform architecture, desktop &amp; browser systems, and strategic technical consulting.
+                </p>
+
+                <div class="shihab_hero_ctas" style="margin-bottom: 0;">
+                    <a href="front/contact" class="btn-primary">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        Get in Touch
+                    </a>
+                    <a href="asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+                        Download Resume<span class="sr-only"> (opens in new tab)</span>
+                    </a>
+                </div>
+
+                <div class="shihab_trust_row">
+                    <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> 7+ Years Engineering</span>
+                    <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> Remote &amp; Global Ready</span>
+                    <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> 5 Google Certifications</span>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
+    <!-- Native Accessible Project Details Dialog -->
+    <dialog id="shihab_project_modal" class="shihab_modal" aria-labelledby="shihab_modal_title">
+        <div class="shihab_modal_inner">
+            <div class="shihab_modal_top">
+                <span style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-muted);">Project Specification</span>
+                <button type="button" id="shihab_modal_close" class="shihab_modal_close" aria-label="Close modal">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div id="shihab_modal_body"></div>
+        </div>
+    </dialog>
+
+    <!-- 5-Column Footer -->
     <div id="site-footer"></div>
 
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({
-            duration: 800,
-            once: true
-        });
-    </script>
-    <script src="js/load-components.js?v=2.8"></script>
-    <script src="js/theme.js"></script>
-    <script src="js/shihab-security.js"></script>
-
-
+    <script src="js/load-components.js?v=3.1" defer></script>
+    <script src="js/theme.js?v=3.1" defer></script>
+    <script src="js/portfolio-uupm.js?v=3.2" defer></script>
+    <script src="js/shihab-security.js" defer></script>
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
+                navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service Worker registration failed', err));
             });
         }
     </script>

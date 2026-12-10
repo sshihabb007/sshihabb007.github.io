@@ -5,86 +5,138 @@
   'use strict';
 
   const mehedi_toolsCatalog = {
+    'mhs-crm': {
+      id: 'mhs-crm',
+      title: 'MHS CRM',
+      subtitle: '100% White-Label Enterprise Customer Relationship Management Platform (118 PostgreSQL Tables, 32 Workspaces & MCP Server)',
+      group: 'flagship',
+      category: 'flagship',
+      categoryLabel: 'Flagship Enterprise Platform',
+      icon: 'fas fa-building',
+      accent: 'orange',
+      version: '10 Hardened Phases',
+      license: '123 Passing Tests',
+      runtime: 'Next.js 15.5 + React 19 · Express 4.21 + TypeScript 5.6 · PostgreSQL 16+',
+      overview:
+        'Complete, 100% white-label enterprise CRM engineered across 10 TDD phases with 10 Vitest + Supertest suites (123 passing tests), strict Next.js TypeScript & ESLint production build gates (0 errors), and automated zero-third-party-brand verification. Unifies 22 standard + unlimited custom modules, 118 PostgreSQL tables (preserving 6,550+ real leads), deterministic automation, CPQ, omnichannel communications, isolated customer portal, BI/Reports, Field Sales Map, Native AI Assistant, JSON-RPC 2.0 MCP Server, Sandbox, and CLI.',
+      specs: [
+        { label: 'Frontend & Backend', value: '32 Next.js 15 App Router Workspaces (React 19, Recharts, Leaflet) · 10 Express 4.21 Routers · 18 Domain Services' },
+        { label: 'Database & Modules', value: '118 PostgreSQL Tables (ACID + JSONB + AES-256-GCM) · 22 Standard Modules + Unlimited Custom & M:N Modules' },
+        { label: 'Security & Governance', value: 'JWT + TOTP 2FA · RBAC Profiles/Roles/Territories · FLS · CIDR IP Allowlists · SSRF Guard · GDPR · Isolated Portal' },
+        { label: 'Verification & DevOps', value: '10 Vitest Suites / 123 Passing Tests · 0 Brand Violations · Sandbox Diff/Deploy/Rollback · mhscrm-cli' }
+      ],
+      capabilities: [
+        {
+          lead: 'No-Code Customization Studio & Zero-Eval Engines',
+          detail: 'Dynamic Custom Modules & Fields, 1:N & auto-provisioned M:N Linking Modules, zero-eval recursive-descent Formula Engine, Subform Roll-Up Summaries (SUM/COUNT/MIN/MAX/AVG), Profile Multi-Layouts, Layout Rules, ReDoS-safe Validation Rules, Wizards, Canvas/Kiosk Studio, Client Scripts, and Multi-Pipelines.'
+        },
+        {
+          lead: 'Deterministic Process Management & Automation',
+          detail: 'Workflow Rules (zero-eval boolean grouping & scheduled jobs), Multi-Blueprint State Machines (role ownership, checklists, attachments, SLA), Sequential/Unanimous Approvals, Pre-Entry Reviews, Cadences, Cross-Module Journeys, Round-Robin/Load Assignment, DST-accurate Case SLA Escalation, Macros, and HMAC Webhooks.'
+        },
+        {
+          lead: 'Enterprise Security, RBAC, FLS, Encryption & GDPR',
+          detail: 'JWT sessions with server-side revocation and 10-attempt lockout, RFC-6238 TOTP 2FA, dual-axis Profile/Role/Group/Sharing/Territory access + Field-Level Security (READ_WRITE/READ_ONLY/HIDDEN), AES-256-GCM field encryption at rest, immutable Audit Logs, 60-day Recycle Bin, and GDPR Consent/Portability/Erasure.'
+        },
+        {
+          lead: 'CPQ, Multi-Currency FX, Appointments, E-Sign & Forecasting',
+          detail: 'Tiered Price Books, atomic Quote → Sales Order → Invoice conversion with transactional stock movements, immutable Digital E-Signature PDFs (/esign/[token]), multi-currency FX home roll-ups, public Appointment Booking (/book), Role/Territory Forecasts, and versioned ACL Documents.'
+        },
+        {
+          lead: 'Omnichannel, Isolated Portal, Recharts BI & Leaflet Field Map',
+          detail: 'Real email pixel open/click tracking, Sales Inbox, CTI Telephony + HMAC Twilio bridge, Live Chat & Social Hub with 1-click Lead/Case conversion, tenant-isolated Customer Portal (/portal), real-time SSE Live Signals & Team Chat, Matrix/Scheduled Reports (CSV/XLSX/PDF), Sales Gamification, and Leaflet GPS Geo Check-In Map.'
+        },
+        {
+          lead: 'Native MHS AI Assistant, JSON-RPC 2.0 MCP Server, CQL & CLI',
+          detail: 'Encrypted multi-provider AI (OpenAI/Anthropic/Gemini/Local) for FLS-safe enrichment, win prediction, OCR & drafting; RBAC-gated JSON-RPC 2.0 MCP server (/api/v1/mcp); AST-validated CQL cross-module queries; Sandbox metadata diff/deploy/rollback; OAuth 2.0 Vault; and mhscrm-cli.'
+        }
+      ],
+      snippetLabel: 'Quick Start & MHS CRM CLI',
+      snippet: 'cd backend && npm run db:init && npm test\ncd frontend && npm run lint && npx tsc --noEmit && npm run build\nnpx tsx ../cli/mhscrm-cli.ts status\nnpx tsx ../cli/mhscrm-cli.ts pull --out ./crm-metadata\nnpx tsx ../cli/mhscrm-cli.ts push --in ./crm-metadata --dry-run',
+      primaryAction: {
+        label: 'View on GitHub',
+        icon: 'fab fa-github',
+        url: 'https://github.com/sshihabb007/MHS-CRM',
+        external: true
+      }
+    },
+
     'mhs-download-manager': {
       id: 'mhs-download-manager',
-      title: 'MHS Download Manager',
-      subtitle: 'High-Speed Windows x64 Download Accelerator, Smart Browser Stream Sniffer & Lossless Media Muxer',
+      title: 'MHS Download Manager (Rust Native Edition)',
+      subtitle: 'Native Rust + Win32/Direct2D Windows x64 Download Accelerator, Full BitTorrent P2P Client, Stream Sniffer, Lossless Muxer & 16-Tool MCP Server',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Software',
       icon: 'fas fa-bolt',
       accent: 'blue',
-      version: 'v1.0.7',
+      version: 'v2.0.0',
       license: 'MIT License',
-      runtime: 'Windows 10/11 x64 · Chrome/Brave/Edge/Opera/Firefox MV3',
+      runtime: 'Windows 10/11 x64 · Rust 2024 (+crt-static) · 14-Browser MV3',
       overview:
-        'Clean-room, open-source Windows x64 download accelerator (mdm.exe) paired with a Manifest V3 Chromium and Firefox browser extension suite. Engineered in pure C# (.NET Framework 4.8) and vanilla JavaScript with zero external NuGet packages, zero third-party DLLs, and a built-in lossless ISO-BMFF/Matroska container muxer that requires no external ffmpeg.exe installation.',
+        'Ground-up, clean-room rewrite of the entire desktop application, Tokio async transfer engines, BitTorrent stack, lossless ISO-BMFF/Matroska muxer, local servers, Setup Wizard, and Uninstaller in Rust (Edition 2024). Delivers hardware-accelerated Win32/Direct2D performance with zero .NET Framework and zero VC++ Redistributable dependencies while preserving 100% drop-in v1.2.4 upgrade compatibility.',
       specs: [
-        { label: 'Platforms', value: 'Windows 10 / 11 (x64 Setup & Portable) + 14 Browsers (9 Chromium, 5 Firefox)' },
-        { label: 'Core Engine', value: 'Pure C# (.NET Framework 4.8 csc.exe) · 1–128 Sparse NTFS Segments' },
-        { label: 'Protocols & Media', value: 'HTTP/HTTPS, FTP/FTPS, BitTorrent/Magnet (BEP-3/9/10/15/19), HLS, InnerTube HD/4K' },
-        { label: 'Security & Privacy', value: 'DoH, SOCKS5/PAC Relay, VPN Kill-Switch, Windows DPAPI Vault, SHA-256 Updater' }
+        { label: 'Platforms', value: 'Windows 10 / 11 (x64 Setup, Portable EXE & ZIP) + 14 Browsers (Chromium & Firefox MV3 v2.0.0)' },
+        { label: 'Core Engine', value: 'Pure Rust (Edition 2024) · Win32 + Direct2D + DirectWrite + Taffy · Tokio Async 1–128 Sparse Segments' },
+        { label: 'Protocols & Media', value: 'HTTP/HTTPS, FTP/FTPS, BitTorrent/Magnet, HLS, YouTube InnerTube & fbcdn.net Healing, Pure-Rust Muxer' },
+        { label: 'Security & Automation', value: '+crt-static LTO PE (CET/ASLR/DEP 0x8160) · DoH · VPN Kill-Switch · DPAPI Vault · 31 CLI + 16 MCP Tools' }
       ],
       capabilities: [
         {
-          lead: '1–128 Sparse Dynamic Segment Engine',
-          detail: 'Pre-allocates unified NTFS sparse .mhs.part files (FSCTL_SET_SPARSE) with 4096-byte page-aligned dynamic halving, Connection 1 reuse, TTFB stall preemption, RFC 9110 ETag + 64-byte resume overlap checks, multi-segment FTP/FTPS, and CRC32/MD5/SHA-1/SHA-256/SHA-512 checksum verification.'
+          lead: 'Pure-Rust Win32 + Direct2D + DirectWrite + Taffy GUI (mhs-ui)',
+          detail: 'Hardware-accelerated native desktop UI with dark/light DWM chrome, 11-button gradient vector ribbon, 8-column VirtualGrid, 10 built-in + custom .toml themes, and standalone TopMost Download File Info, Dual-Bar Progress, Speed Sparkline, and 3-tab Torrent Inspector dialogs.'
         },
         {
-          lead: '14-Browser Capture & Pure C# Lossless Muxer',
-          detail: 'Auto-registers Native Messaging across 9 Chromium + 5 Firefox browsers over an authenticated loopback bridge (127.0.0.1:45779). Features an outside-corner Download Video pill, MHS STREAM SNIFFER, DNR inline & POST form capture, EME DRM respect, InnerTube HD/4K resolver, and pure C# MP4/WebM/MKV muxing.'
+          lead: 'Tokio Async 1–128 Sparse NTFS Engine & CDN Hardening',
+          detail: 'Dynamic segmentation with authoritative live-probe size reconciliation (preventing Facebook fbcdn.net DASH 206 mismatches), 4-worker parallel companion audio, pure-Rust lossless MP4/WebM/MKV muxing, YouTube InnerTube multi-client healing, and post-probe HLS routing.'
         },
         {
-          lead: 'BitTorrent, Media Suite & Debrid Cloud',
-          detail: 'Includes a full BitTorrent & Magnet client (.torrent creator, UDP trackers, WebSeeds, IP blocklists), managed yt-dlp/ffmpeg/gallery-dl helpers, Real-Debrid / AllDebrid / Premiumize unlockers, Google Drive/Docs export, and Zip-Slip/bomb-safe archive extraction.'
+          lead: 'Browser Extension v2.0.0 (Chromium + Firefox MV3)',
+          detail: 'Synced to v2.0.0 with chrome.storage.session bridge token persistence across Service Worker sleeps, proactive X-MHS-Bridge-Token auth with automatic 401/403 refresh + Native Messaging fallback, resilient /shihab/relay-jobs long-polling, and Stream Sniffer.'
         },
         {
-          lead: 'Privacy, Kill-Switch & DPAPI Vault',
-          detail: 'Encrypted DNS-over-HTTPS (Cloudflare, Google, Quad9, AdGuard, NextDNS, Custom), authenticated local SOCKS5 & WinHTTP PAC relay, strict Network Adapter / VPN Kill-Switch with netwatch auto-resume, Windows DPAPI credential storage, and Mark-of-the-Web tagging.'
+          lead: 'Hardware-Hardened Native PE Binaries (SEC-11)',
+          detail: 'Statically linked (+crt-static) with fat LTO, stripped symbols, /DYNAMICBASE, /NXCOMPAT, /HIGHENTROPYVA, /CETCOMPAT (0x8160), asInvoker manifest, valid PE checksum, and zero developer paths—paired with a dedicated ~348 KB payload-free Uninstall.exe.'
         },
         {
-          lead: 'LAN Remote QR Web UI, CLI, Headless & 15-Tool MCP Server',
-          detail: 'Mobile-responsive LAN dashboard (:8463) with 8-digit pairing and ISO/IEC 18004 QR codes, Sun–Sat queue scheduler, RSS 2.0/Atom auto-downloader, 5 themes + .toml custom themes, 28 languages, crash watchdog, --headless daemon, full --cli, and a 15-tool --mcp JSON-RPC 2.0 stdio server.'
-        },
-        {
-          lead: 'Fail-Closed GitHub Releases Auto-Updater',
-          detail: 'Checks GitHub Releases with REST + web fallback, alerts via tray, themed dialog, and browser extension banner, verifies SHA256SUMS.txt before applying silent upgrades for both Setup and Portable editions.'
+          lead: '100% v1.2.4 Drop-In Compatibility, 31 CLI & 16-Tool MCP Server',
+          detail: 'Seamlessly preserves existing settings, download history, DPAPI/AES vault entries, LAN QR Web UI (:8463), legacy IDM switches (/d /p /f /n /q /a /s), all 31 --cli subcommands, --headless daemon mode, and all 16 --mcp JSON-RPC 2.0 tools.'
         }
       ],
       downloads: [
         {
-          label: 'Setup Installer (x64)',
-          meta: 'MHS-Download-Manager-Setup-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Setup-1.0.7-x64.exe'
+          label: 'Setup Installer (x64 Recommended)',
+          meta: 'MHS-Download-Manager-Setup-2.0.0-x64.exe',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/download/v2.0.0/MHS-Download-Manager-Setup-2.0.0-x64.exe'
         },
         {
-          label: 'Portable Executable (x64)',
-          meta: 'MHS-Download-Manager-Portable-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Portable-1.0.7-x64.exe'
+          label: 'Portable Single-File EXE (x64)',
+          meta: 'MHS-Download-Manager-Portable-2.0.0-x64.exe',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/download/v2.0.0/MHS-Download-Manager-Portable-2.0.0-x64.exe'
         },
         {
-          label: 'Browser Extension Archive',
-          meta: 'MHS-Browser-Extension-1.0.7.zip (MV3)',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Browser-Extension-1.0.7.zip'
+          label: 'Portable ZIP Archive (x64)',
+          meta: 'MHS-Download-Manager-Portable-2.0.0-x64.zip',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/download/v2.0.0/MHS-Download-Manager-Portable-2.0.0-x64.zip'
         },
         {
-          label: 'All Releases & SHA-256 Sums',
-          meta: 'v1.0.7 → v1.0.0 on GitHub Releases',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest'
+          label: 'Browser Extension v2.0.0 (MV3)',
+          meta: 'MHS-Browser-Extension-2.0.0.zip + SHA256SUMS.txt',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/download/v2.0.0/MHS-Browser-Extension-2.0.0.zip'
         }
       ],
-      snippetLabel: 'CLI & Automation Examples',
+      snippetLabel: 'CLI & 16-Tool MCP Automation',
       snippet: 'mdm.exe /d <URL> /p <LocalPath> /n\nmdm.exe --cli get <URL>\nmdm.exe --cli status --json\nmdm.exe --headless\nmdm.exe --mcp',
       primaryAction: {
-        label: 'Download v1.0.7',
+        label: 'Download v2.0.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest',
+        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest',
         external: true
       },
       secondaryAction: {
         label: 'GitHub Repository',
         icon: 'fab fa-github',
-        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER',
+        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-',
         external: true
       }
     },
@@ -163,72 +215,82 @@
       }
     },
 
-    'vsc': {
-      id: 'vsc',
-      title: 'Video Speed Controller (VSC)',
-      subtitle: 'Lightweight Manifest V3 HTML5 Video & Audio Speed Controller for Chrome & Brave',
+    'mediaman': {
+      id: 'mediaman',
+      title: 'MediaMan',
+      subtitle: 'All-in-One Manifest V3 Chrome & Brave Image Downloader Studio + Lightweight HTML5 Video Speed Controller',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Extension',
-      icon: 'fas fa-tachometer-alt',
+      icon: 'fas fa-photo-film',
       accent: 'pink',
-      version: 'v1.0.2',
+      version: 'v2.4.0',
       license: 'MIT License',
-      runtime: 'Chrome & Brave (Chromium 111+) · Manifest V3',
+      runtime: 'Chrome & Brave (Chromium 111+) · Manifest V3 · Signed CRX3',
       overview:
-        'Precision HTML5 <video> and <audio> playback speed controller engineered for minimal runtime overhead, Shadow DOM isolation, SPA navigation resilience, intelligent playback-rate arbitration, and live per-platform / site-wise controller positioning — with zero custom CSS required and strictly minimal “storage” permission.',
+        'All-in-one Manifest V3 Chrome and Brave extension uniting a dual-mode Side Panel / Popup 4K Image Downloader & Studio with a lightweight Shadow DOM HTML5 <video> and <audio> speed controller. Ships with cryptographically signed CRX3 packages, Chromium Omaha updates.xml auto-update support, zero runtime dependencies, and strictly local-only processing.',
       specs: [
-        { label: 'Browsers & Standard', value: 'Google Chrome & Brave Browser (Chromium 111+) · Manifest V3' },
-        { label: 'Permissions & Privacy', value: '“storage” only · Zero analytics · Zero external network calls' },
-        { label: 'Speed Range & Precision', value: '0.07× to 16.00× continuous control with smart 1.00× snapping' },
-        { label: 'Rendering Architecture', value: 'Shadow DOM + shared constructable CSSStyleSheet · GPU translate3d drag' }
+        { label: 'Browsers & Packaging', value: 'Google Chrome & Brave (MV3) · Signed CRX3 + Unpacked ZIP + Omaha updates.xml' },
+        { label: 'Image Studio Engine', value: '4K/4096px+ Max-Res Recovery · On-Page Hover Button · MV3 Offscreen PNG/JPEG/WEBP Converter' },
+        { label: 'Video Speed Engine', value: '0.07×–16.00× Continuous Control · Shadow DOM Isolation · Per-Site Positioning Studio' },
+        { label: 'Security & Testing', value: '6-Gate URL/Range Security · Zero Telemetry · 52 Automated Unit & Live Chrome/Brave E2E Tests' }
       ],
       capabilities: [
         {
-          lead: 'Per-Platform & Site-Wise Positioning Studio (No Custom CSS)',
-          detail: 'Configure independent overlay positions for Global Default, YouTube, Facebook, Instagram, X (Twitter), or any custom domain / regex rule. Anchor to 8 corners/edges, nudge in 1px/5px/10px/25px increments, or enter exact Offset X/Y pixels with a real-time 16:9 Live Preview Stage.'
+          lead: 'On-Page Quick Download Hover Button & 4K Max-Resolution Recovery',
+          detail: 'Hover any image on Instagram, Facebook, X, Reddit, or galleries for 1-click preferred-format download (Original, PNG, JPEG, WEBP, or New Tab). Click-time discovery resolves 4K/4096px+ originals from signed Relay JSON, data-orig-file, <picture>/srcset, CSS image-set(), and CDN upgrades with parallel Range verification.'
         },
         {
-          lead: 'Popup Quick Site Positioning & Live Tab Sync',
-          detail: 'Switch anchor points or nudge offsets directly from the toolbar popup and watch open video tabs update live without reloading, or drag the badge temporarily over any video during playback.'
+          lead: 'Dual-Mode Side Panel, Compact/Bigger Popup & Full-Tab Gallery',
+          detail: 'Opens via toolbar click or Ctrl+Shift+Y in Chrome’s native Side Panel (auto-syncing on tab switch), 500×600 / 800×600 Popup, or Full Tab. Responsive 2→N multi-column gallery with Standard/Compact toggle, HI-RES badges, and WCAG 2.2 AA polish.'
         },
         {
-          lead: 'Speed Arbiter & Intent Classifier',
-          detail: 'Dedicated site handlers (YouTube, Facebook, Netflix, and generic HTML5 players) detect hostile player playback-rate resets without interfering with legitimate seeks and suppress false feedback loops.'
+          lead: 'Deep Multi-Source Discovery & Faceted Filtering',
+          detail: 'Scans DOM <img>, <picture>, CSS background-image, sanitized inline <svg>, <canvas>, and Shadow DOM with faceted Size presets (Large 800+ default, HD 720p+, Full HD, 2K/4K, custom pixel bounds), Type, Layout, Smart Filter, /regex/ search, and 8 Sort modes.'
         },
         {
-          lead: 'Shadow DOM Isolation & Fullscreen-Aware Anchoring',
-          detail: 'Backed by a single shared constructable CSSStyleSheet, ResizeObserver, and MutationObserver so overlays remain cleanly anchored inside responsive and fullscreen players without mutating host layout.'
+          lead: 'Embedded Video Speed Controller (0.07×–16.00×)',
+          detail: 'Full HTML5 <video>/<audio> speed controller with Per-Site Positioning Studio (8 anchors, 16:9 Live Preview, no custom CSS), Speed Arbiter defeating hostile player rate-resets, customizable key chords (X/C/S/D/Z/G/V/M/J), and timestamp bookmarks.'
         },
         {
-          lead: 'Full Keyboard Shortcuts, Mouse Wheel & Timestamp Markers',
-          detail: 'Default keys X (-0.1×), C (+0.1×), S/D (rewind/advance 5s), Z (reset 1.0×), G (toggle 1.6×), V (hide/show), and M/J (bookmark/jump timestamps) — all customizable with Ctrl/Alt/Shift/Meta chords plus Pause, Mute, and Volume controls.'
+          lead: 'Signed CRX3 Distribution & GitHub Releases Auto-Update',
+          detail: 'Pure-Node RSA-2048/SHA-256 CRX3 signing & verification pipeline generating signed .crx releases, Chromium Omaha updates.xml for automatic updates, and a hardened in-extension release update notifier.'
         }
       ],
       downloads: [
         {
-          label: 'Pre-Built Extension Release (v1.0.2)',
-          meta: 'VideoSpeedController-v1.0.2.zip (Load Unpacked)',
-          url: 'https://github.com/sshihabb007/VSC/releases/latest'
+          label: 'Signed CRX3 Package (v2.4.0)',
+          meta: 'MediaMan-v2.4.0.crx (Drag & Drop + Auto-Update)',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/download/v2.4.0/MediaMan-v2.4.0.crx'
         },
         {
-          label: 'Source Code & Build Pipeline',
-          meta: 'esbuild bundler + unit & live Chrome/Brave E2E tests',
-          url: 'https://github.com/sshihabb007/VSC'
+          label: 'Unpacked Extension ZIP (v2.4.0)',
+          meta: 'MediaMan-v2.4.0.zip (Load Unpacked)',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/download/v2.4.0/MediaMan-v2.4.0.zip'
+        },
+        {
+          label: 'Chromium Auto-Update Manifest',
+          meta: 'updates.xml (Omaha Protocol)',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/download/v2.4.0/updates.xml'
+        },
+        {
+          label: 'Source Code & CI Pipeline',
+          meta: '52 unit tests + Chrome/Brave E2E + CRX3 release workflow',
+          url: 'https://github.com/sshihabb007/MediaMan'
         }
       ],
-      snippetLabel: 'Default Keyboard Shortcuts',
-      snippet: 'X / C  → Decrease / Increase speed (±0.1×)\nS / D  → Rewind / Advance (5s)\nZ / G  → Reset to 1.0× / Toggle preferred 1.6×\nV      → Show / Hide controller overlay\nM / J  → Set / Jump to timestamp marker',
+      snippetLabel: 'Quick Shortcuts (Image Studio & Video Speed)',
+      snippet: 'Ctrl+Shift+Y → Open MediaMan Side Panel / Popup\nX / C        → Decrease / Increase video speed (±0.1×)\nS / D        → Rewind / Advance (5s)\nZ / G        → Reset 1.0× / Toggle preferred speed\nV / M / J    → Toggle badge / Set & jump timestamp',
       primaryAction: {
-        label: 'Download v1.0.2',
+        label: 'Download v2.4.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/VSC/releases/latest',
+        url: 'https://github.com/sshihabb007/MediaMan/releases/latest',
         external: true
       },
       secondaryAction: {
         label: 'GitHub Repository',
         icon: 'fab fa-github',
-        url: 'https://github.com/sshihabb007/VSC',
+        url: 'https://github.com/sshihabb007/MediaMan',
         external: true
       }
     },
@@ -309,6 +371,46 @@
         label: 'GitHub Repository',
         icon: 'fab fa-github',
         url: 'https://github.com/sshihabb007/MASTER-VPN-PRO',
+        external: true
+      }
+    },
+
+    'aielts': {
+      id: 'aielts',
+      title: 'AIELTS — AI-Powered IELTS Practice Platform',
+      subtitle: 'All-in-One IELTS Preparation Platform with Google Gemini / Vertex AI Mock Exams & Real-Time Band Feedback',
+      group: 'web',
+      category: 'media-ai',
+      categoryLabel: 'Media & AI · EdTech',
+      icon: 'fas fa-brain',
+      accent: 'orange',
+      runtime: 'Live Production Web Platform · Google Gemini & Vertex AI',
+      overview:
+        'Comprehensive AI-powered English and IELTS practice platform engineered with Node.js, WebSockets, and Google Gemini / Vertex AI. Delivers full timed Reading, Writing, Listening, and interactive Speaking mock exams with natural AI voices, instant band score evaluations, suggested answers, and personalized study plans for students and teachers worldwide.',
+      specs: [
+        { label: 'Exam Modules', value: 'Complete IELTS Reading, Writing, Listening & Interactive Speaking Simulations' },
+        { label: 'AI Evaluation Stack', value: 'Google Gemini Live API · Vertex AI · Natural Google LLM TTS Voices' },
+        { label: 'Learning Workflow', value: '1. Diagnostic Skill Check → 2. Smart AI Study Plan → 3. Timed Practice & Progress' },
+        { label: 'Platform URL', value: 'https://aielts.com.au/ (Production Web Application)' }
+      ],
+      capabilities: [
+        {
+          lead: 'Complete 4-Module Timed IELTS Mock Tests',
+          detail: 'Simulates real exam conditions across Writing, Speaking, Reading, and Listening modules with suggested model answers and detailed band score breakdowns.'
+        },
+        {
+          lead: 'Real-Time AI Speaking & Writing Band Feedback',
+          detail: 'Interactive speaking sessions with natural-sounding Google LLM TTS voices, IELTS Speaking Part 1 answer checking, and instant structured Writing Task feedback to identify exact scoring gaps.'
+        },
+        {
+          lead: 'Diagnostic Skill Check & Smart Study Plan',
+          detail: 'Establishes a clear baseline band score report, highlights strengths and weaknesses, and builds a personalized daily study plan with targeted tasks and progress tracking.'
+        }
+      ],
+      primaryAction: {
+        label: 'Visit AIELTS (aielts.com.au)',
+        icon: 'fas fa-external-link-alt',
+        url: 'https://aielts.com.au/',
         external: true
       }
     },
@@ -807,10 +909,11 @@
   let shihab_backdropPointerDown = false;
 
   function mehedi_getCatalogItem(itemId) {
-    if (!itemId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, itemId)) {
+    const resolvedId = itemId === 'vsc' ? 'mediaman' : itemId;
+    if (!resolvedId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, resolvedId)) {
       return null;
     }
-    return mehedi_toolsCatalog[itemId];
+    return mehedi_toolsCatalog[resolvedId];
   }
 
   // Build search index combining card text + full catalog specifications
@@ -832,7 +935,7 @@
     document.documentElement.style.colorScheme = isLight ? 'light' : 'dark';
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', isLight ? '#F2EFE9' : '#070B14');
+      metaTheme.setAttribute('content', isLight ? '#F8FAFC' : '#0B0B10');
     }
   }
 

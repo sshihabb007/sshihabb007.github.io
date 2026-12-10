@@ -6,8 +6,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#070B14",
-  "theme_color": "#3B82F6",
+  "background_color": "#0B0B10",
+  "theme_color": "#2563EB",
   "description": "Professional portfolio and free web tools by Mehedi Hasan Shihab — QR Generator, Calculator, Currency Converter, and more.",
   "categories": ["utilities", "productivity"],
   "icons": [
@@ -35,7 +35,7 @@
       "name": "All Tools & Software",
       "short_name": "Tools",
       "url": "./tools/",
-      "description": "Browse all 15 open-source software suites and online web tools"
+      "description": "Browse all 17 open-source software suites, MHS CRM, AIELTS, and online web tools"
     },
     {
       "name": "QR Code Generator",

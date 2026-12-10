@@ -1,102 +1,62 @@
-# Project Design System & UI Guidelines
+# Project Design System & UI Guidelines (v3.0 — uupm.cc Architecture)
 
-This document serves as the single source of truth for the project's UI structure, color combinations, themes, and design patterns. When implementing new features, this document must be strictly followed to ensure visual consistency.
+This document serves as the single source of truth for the portfolio's UI structure, color tokens, typography, glassmorphism surfaces, and component patterns.
 
 ## 1. Typography
-- **Primary Font Family**: `'Inter', system-ui, -apple-system, sans-serif`
-- **Font Weights**: `400` (Regular), `500` (Medium), `600` (Semi-bold), `700` (Bold), `800` (Extra-bold)
-- **Line Height**: `1.5` globally, adjusted for specific headings.
+- **Display & Headings (`h1`–`h4`, `.font-heading`)**: `'Space Grotesk', ui-sans-serif, system-ui, sans-serif` (weights `500`, `600`, `700`)
+- **Body & UI Controls**: `'DM Sans', 'Inter', ui-sans-serif, system-ui, sans-serif` (weights `400`, `500`, `600`, `700`)
+- **Code & Terminal**: `'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
 
 ## 2. Color Palette & Themes
-
-The project supports both Dark Mode (default) and Light Mode. These are controlled via CSS variables attached to `:root` and `body.light-mode`.
+Controlled via CSS custom properties on `:root` (Dark Mode default) and `body.light-mode` (Light Mode), while preserving legacy variable bridges (`--bg-dark`, `--bg-card`, `--bg-hover`, `--border-color`, `--text-main`, `--text-muted`, `--primary-color`) for all 12 standalone utility tools.
 
 ### Dark Mode (Default)
-- **Background (Main)**: `#070B14` (`--bg-dark`)
-- **Background (Cards/Sections)**: `#111526` (`--bg-card`)
-- **Background (Hover State)**: `#1A2033` (`--bg-hover`)
-- **Border Color**: `#1F293B` (`--border-color`)
-- **Text (Main)**: `#F8FAFC` (`--text-main`)
-- **Text (Muted)**: `#94A3B8` (`--text-muted`)
+- **Canvas Background**: `#0B0B10` (`--uupm-bg` / `--bg-dark`)
+- **Alternating Section Surface**: `#121218` (`--uupm-surface` / `--bg-card`)
+- **Elevated Glass Surface**: `rgba(17, 24, 39, 0.85)` (`--uupm-surface-elevated`)
+- **Interactive Glass Surface**: `rgba(255, 255, 255, 0.05)` → hover `rgba(255, 255, 255, 0.09)`
+- **Borders**: `rgba(255, 255, 255, 0.10)` / `#1E293B` (`--border-color`)
+- **Primary Text**: `#F8FAFC` (`--text-main`)
+- **Muted Text**: `#94A3B8` (`--text-muted`)
 
-### Light Mode (`.light-mode`)
-- **Background (Main)**: `#F2EFE9` (`--bg-dark`)
-- **Background (Cards/Sections)**: `#FAF8F2` (`--bg-card`)
-- **Background (Hover State)**: `#E8E4DB` (`--bg-hover`)
-- **Border Color**: `#D5CFC4` (`--border-color`)
-- **Text (Main)**: `#36312B` (`--text-main`)
-- **Text (Muted)**: `#736C61` (`--text-muted`)
+### Light Mode (`body.light-mode`)
+- **Canvas Background**: `#F8FAFC` (`--uupm-bg` / `--bg-dark`)
+- **Alternating Section Surface**: `#FFFFFF` (`--uupm-surface` / `--bg-card`)
+- **Glass Surface**: `rgba(255, 255, 255, 0.85)` → hover `rgba(255, 255, 255, 0.98)`
+- **Borders**: `rgba(226, 232, 240, 0.90)` / `#E2E8F0`
+- **Primary Text**: `#0F172A` (`--text-main`)
+- **Muted Text**: `#475569` (`--text-muted`)
 
-### Core Brand Colors
-- **Primary Color**: `#3B82F6` (Blue)
-- **Brand Gradient**: `linear-gradient(135deg, var(--primary-color) 0%, var(--primary-color) 100%)`
+### Brand & Accent Tokens
+- **Primary**: `#2563EB` (`--color-primary` / `--primary-color`)
+- **Primary Light**: `#3B82F6`
+- **Primary Dark**: `#1D4ED8`
+- **Accent**: `#F97316` (Orange)
+- **Signature Display Gradient (`.gradient-text`)**: `linear-gradient(90deg, var(--primary-color) 0%, #3B82F6 48%, #F97316 100%)`
 
-### Tag / Badge Colors
-Used for skills, categories, and labels.
-- **Green**: Background `rgba(16, 185, 129, 0.1)`, Text `#10B981`
-- **Orange**: Background `rgba(245, 158, 11, 0.1)`, Text `#F59E0B`
-- **Pink**: Background `rgba(236, 72, 153, 0.1)`, Text `#EC4899`
-- **Blue**: Background `rgba(59, 130, 246, 0.1)`, Text `#3B82F6`
-- **Purple**: Background `rgba(168, 85, 247, 0.1)`, Text `#A855F7`
+## 3. Core Visual Primitives
+- **Aurora Background (`.aurora-bg`)**: Layered cobalt-blue and warm-orange radial gradients paired with subtle ambient blurred floating orbs (`.shihab_orb_blue`, `.shihab_orb_orange`), automatically paused under `prefers-reduced-motion: reduce`.
+- **Glass Cards (`.glass-card` / `.glass-card-hover`)**: `16px` border radius, `backdrop-filter: blur(16px)`, subtle border highlights, and soft primary-tinted hover elevation.
+- **Buttons**:
+  - `.btn-primary`: Electric-blue linear gradient (`#2563EB` → `#3B82F6`), white text, `12px` radius.
+  - `.btn-secondary` / `.btn-outline`: Translucent frosted glass surface with crisp subtle border.
 
----
+## 4. Structural Layout
+- **Floating Pill Navbar (`.navbar`)**: Fixed `top: 16px`, `max-width: 1152px`, `rounded-2xl` frosted glass (`blur(24px)`), gradient geometric SVG emblem, desktop links with gradient-highlighted `Tools` dropdown, theme toggle (`#sshihabb007-theme-toggle`), GitHub star pill, `Contact` CTA, and accessible slide-down mobile drawer (`#shihab_mobile_drawer`).
+  - Portfolio aurora pages carry `<body class="shihab_aurora_page">` so the navbar floats seamlessly over full-bleed aurora headers.
+  - Standalone tool pages omit that class and automatically receive `.shihab_nav_spacer` (`92px` desktop / `82px` mobile) so no tool header is ever overlapped.
+- **Section Cadence (`index.html`)**: Alternates `--uupm-bg` (`#0B0B10`) and `--uupm-surface` (`#121218`) across:
+  1. Full-Viewport Aurora Hero (pills, identity chip, 2-line gradient H1, live terminal bar, CTAs, 6 KPI glass cards)
+  2. Core Capabilities (`3×2` grid)
+  3. Core Tech Stacks (`4×2` grid + Git language & creative/soft-skills strip)
+  4. Career & Academic Journey (6-step vertical numbered cards with down-arrow connectors)
+  5. Interactive 28+ Projects Gallery (domain + release-type filters, visual cards, Load More, native `<dialog>` detail viewer)
+  6. Interactive Web Tools Suite (`3×2` showcase + quick-launch pills for all 12 tool routes)
+  7. Verified Google Credentials & Academic References (tinted band + horizontal Accredible Wallet banner)
+  8. Final Aurora CTA
+  9. 5-Column Structured Footer (`components/footer.html`)
 
-## 3. Global UI Elements & Effects
-
-### Glowing Hero Effect
-- **Glow 1**: Purple-ish (`--hero-glow-1`)
-- **Glow 2**: Blue-ish (`--hero-glow-2`)
-- **Implementation**: Used as a pseudo-element (`::before`) with a `radial-gradient` to create a soft ambient background light at the top of headers/hero sections.
-
-### Buttons (`.btn`)
-- **Base Padding**: `10px 20px`
-- **Border Radius**: `6px`
-- **Font**: `0.9rem`, `600` weight
-- **Primary Button (`.btn-primary`)**: Uses `var(--text-main)` for background and `var(--bg-dark)` for text.
-- **Outline Button (`.btn-outline`)**: Transparent background, `1px solid var(--border-color)`, `var(--text-main)` text. On hover, background changes to `var(--bg-hover)`.
-- **Social Buttons (`.btn-social`)**: Specific brand colors (LinkedIn, GitHub, Email, Facebook) with `8px 16px` padding and `0.8rem` bold uppercase text.
-
----
-
-## 4. Structural Layouts
-
-### Navbar (`.navbar`)
-- **Positioning**: `sticky`, `top: 0`, `z-index: 100`
-- **Layout**: Flexbox with `space-between`.
-- **Components**: `.nav-brand` (left), `.nav-links` (center), `.nav-actions` (right, includes theme toggle).
-- **Responsive**: Stacks or wraps on mobile (`max-width: 768px`).
-
-### Main Content Grid (`.container`) - Portfolio Pages Only
-- **Usage**: Strict usage for main portfolio pages (Home, Projects, Experience). **DO NOT use for utility tools.**
-- **Max Width**: `1200px`, centered.
-- **Layout**: 2-column grid (`2fr 1fr` ratio) on desktop.
-  - `.content-left`: Main lists, projects, experiences.
-  - `.content-right`: Sidebar widgets (skills, academics).
-
-### Utility Tools Layout
-- **Usage**: For all standalone utility tools (e.g., Age Calculator, Tax Calculator, Compressor).
-- **Container Strategy**: Avoid the `.container` class as it forces a `2fr 1fr` split. Instead, use fluid Tailwind containers on the `<main>` tag:
-  `<main class="w-full max-w-7xl mx-auto flex-grow flex flex-col items-center justify-center px-4 py-10">`
-- **Responsive Layouts**: Inside the tool, rely purely on Tailwind's responsive modifiers (`grid-cols-1 lg:grid-cols-3`, `flex-col md:flex-row`) to handle component stacking on mobile and tablet without interference from the global stylesheet.
-
-### Data Rows / Cards (`.data-row`)
-- **Usage**: Project list, experience list.
-- **Styling**: `var(--bg-card)` background, `1px solid var(--border-color)` border, `8px` border-radius.
-- **Hover Effect**: Border color changes to `var(--primary-color)`.
-- **Layout**: Grid layout (e.g., `30px 1fr` for number and content).
-
-### Sidebar Panels (`.sidebar-panel`)
-- **Styling**: Same card base (`--bg-card`, `--border-color`, `8px` radius) but with `16px` padding.
-- **Headers**: Usually an `<h3>` with an icon colored `var(--primary-color)`.
-- **Pill Tags (`.pill`)**: Used for skills. Transparent background, border, `20px` radius. Hover effect changes border to primary color and background to hover state.
-
----
-
-## 5. Implementation Rules
-1. **Never hardcode hex colors** for layout elements. Always use `var(--bg-dark)`, `var(--bg-card)`, `var(--text-main)`, etc., to ensure Light/Dark mode compatibility.
-2. **Follow existing class conventions**: Use `.data-row`, `.section-head`, `.tag`, and `.btn` utilities rather than creating new custom classes for similar elements.
-3. **Respect spacing**: Maintain consistent padding/margins (`16px`, `20px`, `24px` scales) and `8px` border radii for cards.
-4. **Responsive First**: Always verify that new layouts collapse cleanly on tablets (`992px`), mobile (`768px`), and small screens (`480px`).
-5. **Brand Identifiers in Code**: For all new tools, strictly use `shihab`, `mehedi`, and `sshihabb007` as prefixes for all HTML IDs, CSS classes, JavaScript variables, and functions (e.g., `mehedi_calculate`, `shihab_btn`).
-6. **Developer Attribution**: At the top of every new tool page (typically below the main title), clearly include the developer's name linked back to the site's home directory. Example: `Developed by <a href="../">Mehedi Hasan Shihab</a>`.
-7. **Theme Variable Strictness**: Do not use Tailwind's `dark:` classes (e.g. `dark:text-white`) or hardcoded color utilities (e.g. `text-slate-800`) on structural elements like `<body>` or `<nav>`. Since the project uses a custom JavaScript theme switcher that applies a `.light-mode` class, Tailwind's OS-level dark mode will conflict with it. Always strictly use the defined CSS variables (`var(--text-main)`, `var(--bg-dark)`) to guarantee flawless Bright/Dark mode toggling.
+## 5. Engineering Rules
+1. Never hardcode theme colors for layout surfaces—always reference CSS custom properties so Dark & Light toggling stays WCAG AA compliant.
+2. Keep custom JS/CSS identifiers prefixed with `shihab_`, `mehedi_`, or `sshihabb007_`.
+3. Maintain full keyboard accessibility (`focus-visible`, `aria-expanded`, Escape-dismissible dropdowns/drawers/modals) and `prefers-reduced-motion: reduce` support.

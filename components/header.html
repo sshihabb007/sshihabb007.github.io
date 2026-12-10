@@ -1,58 +1,106 @@
-<nav class="navbar">
-    <a href="{{basePath}}" class="nav-brand" style="text-decoration: none;"><span>Mehedi
-            Hasan</span>Shihab</a>
-    <div class="nav-links">
-        <a href="{{basePath}}">Home</a>
-        <a href="{{basePath}}front/projects">Notable Projects</a>
-        <a href="{{basePath}}#certifications">Certifications</a>
-        <a href="{{basePath}}#experience">Experience</a>
-        <div class="nav-dropdown">
-            <div class="shihab_nav_dropdown_trigger">
-                <a href="{{basePath}}tools/" class="shihab_nav_tools_link">Tools</a>
-                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
-            </div>
-            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
-                <a href="{{basePath}}tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Projects (15)</a>
-                <a href="{{basePath}}advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
-                <a href="{{basePath}}compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
-                <a href="{{basePath}}audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
-                <a href="{{basePath}}tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
-                <a href="{{basePath}}power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
-                <a href="{{basePath}}age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
-                <a href="{{basePath}}bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
-                <a href="{{basePath}}land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
-                <a href="{{basePath}}currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
-                <a href="{{basePath}}qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
-                <a href="{{basePath}}universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+<header>
+    <nav class="navbar" aria-label="Primary Navigation">
+        <a href="{{basePath}}" class="nav-brand" translate="no">
+            <svg viewBox="0 0 48 48" fill="none" class="shihab_brand_svg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="shihabLogoGradNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#2563EB"></stop>
+                        <stop offset="50%" stop-color="#3B82F6"></stop>
+                        <stop offset="100%" stop-color="#F97316"></stop>
+                    </linearGradient>
+                    <linearGradient id="shihabLogoInnerNav" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#F97316"></stop>
+                        <stop offset="100%" stop-color="#2563EB"></stop>
+                    </linearGradient>
+                </defs>
+                <circle cx="24" cy="24" r="21.5" stroke="url(#shihabLogoGradNav)" stroke-width="3" fill="none"></circle>
+                <rect x="13" y="13" width="12" height="12" rx="2.5" fill="url(#shihabLogoGradNav)" opacity="0.92"></rect>
+                <rect x="18" y="18" width="12" height="12" rx="2.5" fill="url(#shihabLogoInnerNav)" opacity="0.82"></rect>
+                <rect x="23" y="23" width="12" height="12" rx="2.5" fill="url(#shihabLogoGradNav)" opacity="0.92"></rect>
+                <circle cx="36" cy="12" r="2.2" fill="#F97316"></circle>
+                <circle cx="12" cy="36" r="1.8" fill="#3B82F6"></circle>
+            </svg>
+            <span class="shihab_brand_name">
+                <span class="shihab_brand_full">Mehedi Hasan Shihab</span>
+                <span class="shihab_brand_short">Shihab</span>
+            </span>
+        </a>
+
+        <div class="nav-links">
+            <a href="{{basePath}}">Home</a>
+            <a href="{{basePath}}#stacks">Stacks</a>
+            <a href="{{basePath}}#experience">Experience</a>
+            <a href="{{basePath}}front/projects">Projects</a>
+            <a href="{{basePath}}#certifications">Certifications</a>
+            <div class="nav-dropdown">
+                <div class="shihab_nav_dropdown_trigger">
+                    <a href="{{basePath}}tools/" class="shihab_nav_tools_link">
+                        <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <span>Tools</span>
+                    </a>
+                    <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret"
+                        aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu">
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                    <a href="{{basePath}}tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Projects (17)</a>
+                    <a href="{{basePath}}advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                    <a href="{{basePath}}compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                    <a href="{{basePath}}audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                    <a href="{{basePath}}tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                    <a href="{{basePath}}power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                    <a href="{{basePath}}age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                    <a href="{{basePath}}bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                    <a href="{{basePath}}land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                    <a href="{{basePath}}currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                    <a href="{{basePath}}qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                    <a href="{{basePath}}universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+                </div>
             </div>
         </div>
-    </div>
-    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
-        <button id="sshihabb007-theme-toggle" class="btn btn-outline"
-            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
-            aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
-        <a href="{{basePath}}front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
-                class="fas fa-envelope"></i> Contact Me</a>
-    </div>
-</nav>
 
-<!-- Color Switcher (fixed, bottom-left) -->
-<div class="color-switcher-container">
-    <div class="color-palette" id="color-palette" style="display: none;">
-        <button class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #ccc;" aria-label="Default theme"></button>
-        <button class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan theme"></button>
-        <button class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue theme"></button>
-        <button class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple theme"></button>
-        <button class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink theme"></button>
-        <button class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green theme"></button>
-        <button class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange theme"></button>
-    </div>
-    <div class="switcher-controls">
-        <button id="palette-toggle" class="icon-btn" aria-label="Open color palette"><i class="fas fa-palette"></i></button>
-    </div>
-</div>
+        <div class="nav-actions">
+            <button id="sshihabb007-theme-toggle" type="button" class="shihab_theme_btn" aria-label="Light mode" aria-pressed="false" title="Switch to Light Mode">
+                <i class="fas fa-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" class="shihab_github_pill" aria-label="29+ projects by Mehedi Hasan Shihab on GitHub">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <i class="fas fa-star shihab_star" aria-hidden="true"></i>
+                <span>29+</span>
+            </a>
+            <a href="{{basePath}}front/contact" class="btn-primary shihab_nav_cta">Contact</a>
+            <button id="shihab_mobile_menu_btn" type="button" class="shihab_mobile_menu_btn" aria-label="Open navigation menu" aria-controls="shihab_mobile_drawer" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
 
-<!-- Back to Top -->
-<button id="back-to-top" class="back-to-top" aria-label="Back to Top">
-    <i class="fas fa-arrow-up"></i>
-</button>
+    <nav id="shihab_mobile_drawer" class="shihab_mobile_drawer" aria-label="Mobile Navigation" hidden>
+        <a href="{{basePath}}"><i class="fas fa-home" aria-hidden="true"></i> Home</a>
+        <a href="{{basePath}}#capabilities"><i class="fas fa-layer-group" aria-hidden="true"></i> Capabilities</a>
+        <a href="{{basePath}}#stacks"><i class="fas fa-code" aria-hidden="true"></i> Tech Stack</a>
+        <a href="{{basePath}}#experience"><i class="fas fa-briefcase" aria-hidden="true"></i> Experience</a>
+        <a href="{{basePath}}front/projects"><i class="fas fa-folder-open" aria-hidden="true"></i> All Projects (29+)</a>
+        <a href="{{basePath}}#certifications"><i class="fab fa-google" aria-hidden="true"></i> Certifications</a>
+        <a href="{{basePath}}front/contact"><i class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub Profile <span class="sr-only">(opens in new tab)</span></a>
+        <div class="shihab_mobile_drawer_group">Web Tools Suite</div>
+        <div class="shihab_mobile_tools_grid">
+            <a href="{{basePath}}tools/"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools (17)</a>
+            <a href="{{basePath}}compressor/"><i class="fas fa-image" aria-hidden="true"></i> Converter</a>
+            <a href="{{basePath}}audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+            <a href="{{basePath}}qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Pro</a>
+            <a href="{{basePath}}tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calc</a>
+            <a href="{{basePath}}universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Downloader</a>
+            <a href="{{basePath}}advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Sci Calc</a>
+            <a href="{{basePath}}currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency</a>
+            <a href="{{basePath}}power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calc</a>
+            <a href="{{basePath}}land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calc</a>
+            <a href="{{basePath}}bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calc</a>
+            <a href="{{basePath}}age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calc</a>
+        </div>
+    </nav>
+</header>
+
+<div class="shihab_nav_spacer" aria-hidden="true"></div>
