@@ -836,26 +836,37 @@
     }
   }
 
-  function mehedi_syncUrlParams() {
-    const params = new URLSearchParams();
-    if (shihab_activeCategory && shihab_activeCategory !== 'all') {
-      params.set('cat', shihab_activeCategory);
-    }
-    if (shihab_searchQuery.trim()) {
-      params.set('q', shihab_searchQuery.trim());
-    }
-    if (shihab_activeModalId) {
-      params.set('item', shihab_activeModalId);
-    }
-    const queryStr = params.toString();
-    const hashStr = window.location.hash || '';
-    const nextUrl = queryStr
-      ? `${window.location.pathname}?${queryStr}${hashStr}`
-      : `${window.location.pathname}${hashStr}`;
-    try {
-      window.history.replaceState(null, '', nextUrl);
-    } catch (e) {
-      // Ignore History API restrictions in sandboxed/file origins
+  let mehedi_urlSyncTimer = 0;
+  let mehedi_searchTrackTimer = 0;
+
+  function mehedi_syncUrlParams(immediate) {
+    const run = () => {
+      const params = new URLSearchParams();
+      if (shihab_activeCategory && shihab_activeCategory !== 'all') {
+        params.set('cat', shihab_activeCategory);
+      }
+      if (shihab_searchQuery.trim()) {
+        params.set('q', shihab_searchQuery.trim());
+      }
+      if (shihab_activeModalId) {
+        params.set('item', shihab_activeModalId);
+      }
+      const queryStr = params.toString();
+      const hashStr = window.location.hash || '';
+      const nextUrl = queryStr
+        ? `${window.location.pathname}?${queryStr}${hashStr}`
+        : `${window.location.pathname}${hashStr}`;
+      try {
+        window.history.replaceState(null, '', nextUrl);
+      } catch (e) {
+        // Ignore History API restrictions in sandboxed/file origins
+      }
+    };
+    window.clearTimeout(mehedi_urlSyncTimer);
+    if (immediate) {
+      run();
+    } else {
+      mehedi_urlSyncTimer = window.setTimeout(run, 250);
     }
   }
 
@@ -914,7 +925,7 @@
     });
 
     if (shouldSyncUrl) {
-      mehedi_syncUrlParams();
+      mehedi_syncUrlParams(false);
     }
   }
 
@@ -1068,7 +1079,14 @@
       shihab_modal.setAttribute('open', '');
     }
 
-    mehedi_syncUrlParams();
+    mehedi_syncUrlParams(true);
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'tool_detail_open', {
+        tool_id: itemId,
+        tool_title: item.title,
+        tool_category: item.categoryLabel
+      });
+    }
 
     const modalBody = shihab_modal.querySelector('.shihab_modal_body');
     if (modalBody) modalBody.scrollTop = 0;
@@ -1087,7 +1105,7 @@
       shihab_modal.removeAttribute('open');
     }
     shihab_activeModalId = null;
-    mehedi_syncUrlParams();
+    mehedi_syncUrlParams(true);
 
     let focusTarget = shihab_lastFocusedTrigger;
     if ((!focusTarget || focusTarget === document.body) && closedItemId) {
@@ -1107,8 +1125,27 @@
     shihab_searchInput.addEventListener('input', (e) => {
       shihab_searchQuery = e.target.value;
       mehedi_applyFilters(true);
+      window.clearTimeout(mehedi_searchTrackTimer);
+      const q = shihab_searchQuery.trim();
+      if (q.length >= 2 && typeof window.gtag === 'function') {
+        mehedi_searchTrackTimer = window.setTimeout(() => {
+          window.gtag('event', 'tools_catalog_search', { search_term: q });
+        }, 650);
+      }
     });
   }
+
+  document.addEventListener('click', (e) => {
+    if (typeof window.gtag !== 'function') return;
+    const link = e.target && e.target.closest ? e.target.closest('a[href*="github.com/sshihabb007/"][href*="/releases"]') : null;
+    if (link) {
+      const card = link.closest('[data-tool-id]');
+      window.gtag('event', 'software_download_click', {
+        software_id: card ? card.getAttribute('data-tool-id') : (shihab_activeModalId || 'flagship'),
+        download_url: link.getAttribute('href')
+      });
+    }
+  }, { passive: true });
 
   if (shihab_searchClear) {
     shihab_searchClear.addEventListener('click', () => {

@@ -1,56 +1,18 @@
-const CACHE_NAME = 'sshihabb007-pwa-v25';
+const CACHE_NAME = 'sshihabb007-pwa-v28';
+// Lean core app shell (runtime SWR & Network-First fetch handler caches pages, tools, and Three.js modes lazily on visit)
 const STATIC_ASSETS = [
     './',
-    './index.html',
     './manifest.json',
-    './css/style.css?v=2.8',
+    './css/style.css?v=2.9',
     './css/home-structure.css?v=1.1',
-    './js/theme.js',
-    './js/load-components.js?v=2.8',
-    './js/shihab-security.js',
+    './css/ayan-animations.css?v=1.2',
+    './js/theme.js?v=2.9',
+    './js/load-components.js?v=2.9',
     './js/home-data.js?v=1.1',
-    './js/home-ui.js?v=1.1',
-    './asset/fav.png',
-    './asset/Shihab.jpg',
-    './asset/og-card.jpg',
-    './asset/aiub-logo.png',
-    './asset/ssac-crest.svg',
-    './asset/gemini-sparkle.svg',
+    './js/home-ui.js?v=1.4',
     './components/header.html?v=2.8',
     './components/footer.html?v=2.8',
-    './front/projects',
-    './front/contact',
-    // Tools Hub
-    './tools/',
-    './tools/index.html',
-    './tools/tools.css?v=1.2',
-    './tools/tools.js?v=1.1',
-    // Tools
-    './advanced-calculator/',
-    './advanced-calculator/index.html',
-    './age-calculator/',
-    './age-calculator/index.html',
-    './audio-to-text/',
-    './audio-to-text/index.html',
-    './bmi-calculator/',
-    './bmi-calculator/index.html',
-    './compressor/',
-    './compressor/index.html',
-    './currency-converter/',
-    './currency-converter/index.html',
-    './land-calculator/',
-    './land-calculator/index.html',
-    './power-calculator/',
-    './power-calculator/index.html',
-    './qr-generator/',
-    './qr-generator/index.html',
-    './tax-calculator/',
-    './tax-calculator/index.html',
-    './universal-downloader/',
-    './universal-downloader/index.html',
-    './universal-downloader/style.css',
-    './universal-downloader/script.js',
-    './universal-downloader/manifest.json'
+    './asset/fav.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -120,9 +82,13 @@ self.addEventListener('fetch', (event) => {
                     });
                 }
                 return response;
-            }).catch(() => cachedResponse || caches.match(event.request, { ignoreSearch: true }));
+            }).catch(() => cachedResponse || caches.match(event.request, { ignoreSearch: true }).then((r) => r || Response.error()));
 
-            return cachedResponse || networkFetch;
+            if (cachedResponse) {
+                event.waitUntil(networkFetch);
+                return cachedResponse;
+            }
+            return networkFetch;
         })
     );
 });

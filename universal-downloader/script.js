@@ -229,6 +229,9 @@ const mehedi_initUniversalDownloader = () => {
                         card.style.cssText = "background-color: var(--bg-dark); border-color: var(--border-color); aspect-ratio: 1/1; position: relative;";
 
                         const img = document.createElement('img');
+                        img.width = 300;
+                        img.height = 300;
+                        img.decoding = 'async';
                         img.src = mediaSrc;
                         img.alt = `Slide ${index + 1}`;
                         img.className = "w-full h-full object-cover transition duration-300 group-hover:scale-110";
@@ -332,6 +335,7 @@ const mehedi_initUniversalDownloader = () => {
                 if (shihab_downloadBtn) {
                     shihab_downloadBtn.href   = mehedi_result.url;
                     shihab_downloadBtn.target = '_blank';
+                    shihab_downloadBtn.rel = 'noopener noreferrer';
                 }
 
                 // Render video thumbnail/preview player

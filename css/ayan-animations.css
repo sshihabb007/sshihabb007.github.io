@@ -1,0 +1,2626 @@
+/* ==========================================================================
+   Mehedi Hasan Shihab — Complete 10-Mode Animation & Theme System
+   Faithful implementation of all 89+ @keyframes, 10 Dark/Light theme modes,
+   floating animation pickers, tactical crosshair cursor, and section
+   choreography — strictly scoped to homepage (body.shihab-home-v6).
+   ========================================================================== */
+
+@property --sa {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+/* ==========================================================================
+   1. ALL @keyframes (Global, Hero, Sections, Modals, Sketch, Neural, UI)
+   ========================================================================== */
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes spinRev { to { transform: rotate(-360deg); } }
+@keyframes fadeUp { 0% { opacity: 0; transform: translateY(32px); } 100% { opacity: 1; transform: translateY(0); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+@keyframes pulseActive { 0% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.4); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes pulseActiveDark { 0% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.4); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes serviceOrbit { to { --sa: 360deg; } }
+@keyframes navGlow { to { background-position: -200% 0; } }
+@keyframes cyberXhairSpin { to { transform: rotate(360deg); } }
+@keyframes shimmer { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.7; } }
+
+/* Hero */
+@keyframes heroHi { from { opacity: 0; transform: translateX(-26px); filter: blur(6px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes heroName { from { clip-path: inset(0 100% 0 0); opacity: 0; transform: translateX(-18px); } to { clip-path: inset(0 -6% 0 0); opacity: 1; transform: none; } }
+@keyframes heroFlow { to { background-position: 200% 50%; } }
+@keyframes heroCaret { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes heroWord { from { opacity: 0; filter: blur(6px); } to { opacity: 1; filter: blur(0); } }
+@keyframes heroAuraSpin { to { transform: rotate(360deg); } }
+@keyframes heroOrbit { to { transform: rotate(360deg); } }
+@keyframes heroBtnSheen { 0%, 58% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+@keyframes heroDlBob { 0%, 100% { transform: translateY(-1.5px); } 50% { transform: translateY(2.5px); } }
+@keyframes heroStatsRise { from { transform: translateY(100%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes heroStatIn { from { opacity: 0; transform: translateY(18px) scale(0.9); filter: blur(6px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes heroStatsTravel { from { transform: translateX(-120%); } to { transform: translateX(420%); } }
+@keyframes heroStatGlow { 0%, 100% { filter: drop-shadow(0 0 0 transparent); } 50% { filter: drop-shadow(0 0 10px color-mix(in srgb, var(--accent2) 65%, transparent)); } }
+@keyframes heroStatBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes heroStatDiv { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes socialPop { 0% { opacity: 0; transform: translateY(18px) scale(0.4) rotate(-20deg); } 100% { opacity: 0.92; transform: none; } }
+@keyframes socialRing { 0% { opacity: 0.55; transform: scale(1); } 65%, 100% { opacity: 0; transform: scale(1.8); } }
+@keyframes socialBob { 0%, 100% { translate: 0; } 50% { translate: 0 -1.6px; } }
+@keyframes socialWiggle { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-16deg) scale(1.1); } 45% { transform: rotate(13deg) scale(1.1); } 70% { transform: rotate(-7deg); } }
+
+/* Education */
+@keyframes eduRail { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.5); } }
+@keyframes eduCardIn { 0% { opacity: 0; filter: blur(8px); transform: perspective(900px) rotateX(8deg) scale(0.96); } 100% { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes eduMobIn { 0% { opacity: 0; filter: blur(5px); transform: translateX(26px); } 100% { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes eduPop { 0% { opacity: 0; transform: scale(0.55) rotate(-14deg); } 100% { opacity: 1; transform: none; } }
+@keyframes eduSlide { 0% { opacity: 0; transform: translateX(24px); } 100% { opacity: 1; transform: none; } }
+@keyframes eduYear { 0% { opacity: 0; transform: translateX(40px); } 100% { opacity: 1; transform: none; } }
+@keyframes eduFloat { 0%, 100% { translate: 0; } 50% { translate: 0 -4px; } }
+@keyframes eduPulse { 0% { opacity: 0.45; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.35); } }
+@keyframes eduDialPulse { 0%, 100% { opacity: 0.55; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.08); } }
+
+/* Skills */
+@keyframes skillIn { 0% { opacity: 0; transform: translateY(26px) scale(0.86); } 100% { opacity: 1; transform: none; } }
+@keyframes skillsSweep { 0% { transform: translateX(-130%) skewX(-18deg); } 55%, 100% { transform: translateX(520%) skewX(-18deg); } }
+
+/* Services */
+@keyframes svcDrift { 0%, 100% { transform: translate(0) scale(1); } 33% { transform: translate(60px, -40px) scale(1.08); } 66% { transform: translate(-50px, 50px) scale(0.94); } }
+@keyframes svcIn { 0% { opacity: 0; filter: blur(8px); translate: 0 46px; scale: 0.96; } 100% { opacity: 1; filter: blur(0); translate: 0; scale: 1; } }
+@keyframes svcFloat { 0%, 100% { translate: 0; } 50% { translate: 0 -5px; } }
+@keyframes svcPulse { 0% { opacity: 0.55; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.55); } }
+
+/* Experience */
+@keyframes expIn { from { opacity: 0; transform: perspective(900px) translateY(54px) rotateX(9deg); filter: blur(8px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes expLi { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
+@keyframes expTag { from { opacity: 0; transform: translateY(10px) scale(0.8); } to { opacity: 1; transform: none; } }
+@keyframes expRing { 0% { transform: scale(1); opacity: 0.55; } 70%, 100% { transform: scale(2.6); opacity: 0; } }
+@keyframes expDate { from { opacity: 0; transform: translateX(30px) scale(0.9); } to { opacity: 1; transform: none; } }
+@keyframes expTitle { from { clip-path: inset(0 100% 0 0); opacity: 0; transform: translateX(-12px); } to { clip-path: inset(0 -10% 0 0); opacity: 1; transform: none; } }
+@keyframes expFade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes expSpark { 0%, 100% { transform: translate(-50%, -50%) scale(1); } 50% { transform: translate(-50%, -50%) scale(1.5); } }
+@keyframes expPing { 0% { transform: scale(1); opacity: 0.55; } 70%, 100% { transform: scale(2.1); opacity: 0; } }
+@keyframes expNudge { 0%, 100% { transform: translateX(-0.5px); } 50% { transform: translateX(1.5px); } }
+@keyframes expChipShine { 0%, 62% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+@keyframes expGlobeSpin { 0% { transform: scaleX(1); } 50% { transform: scaleX(0.04); } 100% { transform: scaleX(1); } }
+@keyframes expLiveDot { 0% { transform: scale(1); opacity: 0.6; } 70%, 100% { transform: scale(2.6); opacity: 0; } }
+@keyframes expSiteBob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -1.5px; } }
+@keyframes expSiteCaret { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+
+/* Projects & Modals */
+@keyframes projIn { 0% { opacity: 0; transform: translateY(44px) scale(0.94); } 100% { opacity: 1; transform: none; } }
+@keyframes projShine { 0% { transform: translateX(-160%) skewX(-20deg); } 100% { transform: translateX(380%) skewX(-20deg); } }
+@keyframes projLivePing { 0% { opacity: 0.55; transform: scale(1); } 75%, 100% { opacity: 0; transform: scale(1.35, 1.7); } }
+@keyframes projBadgeIn { 0% { opacity: 0; transform: translateY(10px) scale(0.8); } 100% { opacity: 1; transform: none; } }
+@keyframes ripWave { to { opacity: 0; transform: scale(1); } }
+@keyframes pmFade { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes pmFadeOut { to { opacity: 0; } }
+@keyframes pmIn { 0% { opacity: 0; transform: translateY(54px) scale(0.93); } 100% { opacity: 1; transform: none; } }
+@keyframes pmOut { to { opacity: 0; transform: translateY(30px) scale(0.96); } }
+@keyframes pmRise { 0% { opacity: 0; transform: translateY(18px); } 100% { opacity: 1; transform: none; } }
+@keyframes pmShimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+@keyframes pmSheen { 0% { opacity: 1; transform: translateX(-140%) skewX(-18deg); } 100% { opacity: 1; transform: translateX(520%) skewX(-18deg); } }
+@keyframes pmReveal { 0% { clip-path: circle(0px at var(--ox, 50%) var(--oy, 50%)); } 100% { clip-path: circle(150vmax at var(--ox, 50%) var(--oy, 50%)); } }
+@keyframes pmUnreveal { 0% { clip-path: circle(150vmax at var(--ox, 50%) var(--oy, 50%)); } 100% { clip-path: circle(0px at var(--ox, 50%) var(--oy, 50%)); } }
+@keyframes pmSlideNext { 0% { opacity: 0; transform: translateX(60px); } 100% { opacity: 1; transform: none; } }
+@keyframes pmSlidePrev { 0% { opacity: 0; transform: translateX(-60px); } 100% { opacity: 1; transform: none; } }
+@keyframes pmKen { 0% { transform: scale(1.04); } 100% { transform: scale(1.16) translate(-1.5%, -1%); } }
+@keyframes plFade { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes plZoom { 0% { opacity: 0; filter: blur(10px); transform: scale(0.82) translateY(24px); } 100% { opacity: 1; filter: none; transform: none; } }
+@keyframes pmCapText { 0% { clip-path: inset(0 100% 0 0); opacity: 0; transform: translateX(-10px); } 100% { clip-path: inset(0 -5% 0 0); opacity: 1; transform: none; } }
+@keyframes pmCapBadge { 0% { opacity: 0; transform: scale(0.5) rotate(-12deg); } 100% { opacity: 1; transform: none; } }
+
+/* Live Web Tools (Publications) */
+@keyframes pubCardIn { 0% { opacity: 0; transform: translateY(40px) scale(0.97); } 100% { opacity: 1; transform: none; } }
+@keyframes pubSheen { 0% { opacity: 1; transform: translateX(-160%) skewX(-20deg); } 100% { opacity: 1; transform: translateX(440%) skewX(-20deg); } }
+
+/* Certifications */
+@keyframes certIn { 0% { opacity: 0; filter: blur(8px); translate: 0 48px; scale: 0.94; } 100% { opacity: 1; filter: blur(0); translate: 0; scale: 1; } }
+@keyframes certIconPop { 0% { opacity: 0; transform: scale(0.3) rotate(-25deg); } 100% { opacity: 1; transform: none; } }
+@keyframes certFloat { 0%, 100% { translate: 0; } 50% { translate: 0 -4px; } }
+@keyframes certPulse { 0% { opacity: 0.5; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.5); } }
+
+/* Contact */
+@keyframes ctGrad { to { background-position: 200% 0; } }
+@keyframes contactInL { 0% { opacity: 0; transform: translateX(-30px); } 100% { opacity: 1; transform: none; } }
+@keyframes contactInR { 0% { opacity: 0; transform: translateX(30px); } 100% { opacity: 1; transform: none; } }
+@keyframes contactInUp { 0% { opacity: 0; transform: translateY(18px); } 100% { opacity: 1; transform: none; } }
+@keyframes contactSheen { 0% { opacity: 1; transform: translateX(-160%) skewX(-20deg); } 100% { opacity: 1; transform: translateX(420%) skewX(-20deg); } }
+@keyframes ccPulse { 0% { opacity: 0.5; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.55); } }
+@keyframes cfShake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }
+@keyframes cfSheen { 0%, 55% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+@keyframes cfPlane { 0% { opacity: 1; transform: translate(0) rotate(0); } 45% { opacity: 0; transform: translate(34px, -34px) rotate(12deg); } 46% { opacity: 0; transform: translate(-30px, 26px); } 100% { opacity: 1; transform: translate(0) rotate(0); } }
+@keyframes cfConfetti { 0% { opacity: 1; transform: translate(0) rotate(0) scale(0.4); } 70% { opacity: 1; } 100% { transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1); opacity: 0; } }
+
+/* Sketch & Neural Special Modes */
+@keyframes sketchSvcOutline { 0% { clip-path: inset(0 100% 0 0); opacity: 0.12; } 100% { clip-path: inset(0); opacity: 0.48; } }
+@keyframes sketchSvcWiggle { 0%, 88%, 100% { rotate: 0deg; } 91% { rotate: -2deg; } 95% { rotate: 1.5deg; } }
+@keyframes sketchSvcPulse { 0%, 100% { opacity: 0.22; transform: scale(0.98); } 50% { opacity: 0.5; transform: scale(1.04); } }
+@keyframes sketchPhotoReveal { to { clip-path: inset(0); } }
+@keyframes sketchPencilPass { 0% { clip-path: inset(0 100% 0 0); opacity: 0.72; } 84% { clip-path: inset(0); opacity: 0.42; } 100% { clip-path: inset(0); opacity: 0; } }
+@keyframes neuralBrainFlow { to { stroke-dashoffset: -44px; } }
+@keyframes neuralNodePulse { 0% { opacity: 0.48; } 100% { opacity: 1; } }
+@keyframes neuralSignal { 0% { opacity: 0.8; transform: scale(0.7); } 100% { opacity: 0; transform: scale(2.2); } }
+
+
+/* ==========================================================================
+   2. THEME PALETTE TOKENS (Scoped to Homepage, Synced with body.light-mode)
+   ========================================================================== */
+html:has(body.shihab-home-v6) {
+  scroll-behavior: auto; /* handled by eased rAF smooth anchor scroller */
+  --bg: #eef2f7;
+  --surface: #ffffff;
+  --surface2: #f4f7fb;
+  --accent: #2563eb;
+  --accent2: #0ea5e9;
+  --accent3: #14b8a6;
+  --accent4: #f59e0b;
+  --nav-active: #c81e1e;
+  --text: #1e293b;
+  --muted: #52627a;
+  --border: #cbd5e1;
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --nav-bg-unscrolled: rgba(238, 242, 247, 0.86);
+  --hero-grad: linear-gradient(160deg, #eef2f7 0%, #e8f0fe 55%, #f0fafa 100%);
+  --ring1-color: rgba(37, 99, 235, 0.75);
+  --ring2-color: rgba(14, 165, 233, 0.6);
+  --card-glow-default: 0 8px 24px -4px rgba(37, 99, 235, 0.16), 0 0 14px rgba(37, 99, 235, 0.1);
+  --card-glow-hover: 0 16px 40px -10px rgba(37, 99, 235, 0.34), 0 0 28px 4px rgba(37, 99, 235, 0.18);
+  --mode-card-wash: none;
+  --mode-control-fx: none;
+}
+
+html.dark:has(body.shihab-home-v6) {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --surface2: #263348;
+  --accent: #3b82f6;
+  --accent2: #38bdf8;
+  --accent3: #2dd4bf;
+  --accent4: #fbbf24;
+  --nav-active: #ff6b6b;
+  --text: #f1f5f9;
+  --muted: #a3b4ca;
+  --border: #334155;
+  --nav-bg: rgba(30, 41, 59, 0.94);
+  --nav-bg-unscrolled: rgba(15, 23, 42, 0.82);
+  --hero-grad: linear-gradient(160deg, #0f172a 0%, #1e293b 55%, #1e293b 100%);
+  --ring1-color: rgba(56, 189, 248, 0.42);
+  --ring2-color: rgba(45, 212, 191, 0.34);
+  --card-glow-default: 0 8px 24px -4px rgba(56, 189, 248, 0.08), 0 0 10px rgba(56, 189, 248, 0.04);
+  --card-glow-hover: 0 16px 40px -10px rgba(56, 189, 248, 0.25), 0 0 24px 2px rgba(56, 189, 248, 0.15);
+}
+
+/* Bridge animation-mode defaults into nw1 tokens while preserving Color Switcher inline overrides */
+body.shihab-home-v6 {
+  --bg-dark: var(--bg);
+  --bg-card: var(--surface);
+  --bg-hover: var(--surface2);
+  --border-color: var(--border);
+  --text-main: var(--text);
+  --text-muted: var(--muted);
+  --primary-color: var(--accent);
+  background-color: var(--bg);
+  color: var(--text-main);
+  --shihab-bg: var(--bg);
+  --shihab-surface: var(--surface);
+  --shihab-surface-2: var(--surface2);
+  --shihab-border: var(--border);
+  --shihab-text: var(--text-main);
+  --shihab-muted: var(--muted);
+  --shihab-accent: var(--primary-color);
+  --shihab-accent-text: color-mix(in srgb, var(--primary-color) 62%, #ffffff);
+  --shihab-accent-fill: color-mix(in srgb, var(--primary-color) 76%, #0b1120);
+  --shihab-card-shadow: var(--card-glow-default);
+  --shihab-card-shadow-hover: var(--card-glow-hover);
+  font-family: 'DM Sans', 'Inter', sans-serif;
+  transition: background-color 0.35s ease, color 0.3s ease;
+}
+
+body.shihab-home-v6.light-mode {
+  --shihab-text: color-mix(in srgb, var(--text-main) 28%, #1e293b);
+  --shihab-accent-text: color-mix(in srgb, var(--primary-color) 85%, #0f172a);
+  --shihab-accent-fill: color-mix(in srgb, var(--primary-color) 92%, #0f172a);
+}
+
+body.shihab-home-v6 h1,
+body.shihab-home-v6 h2,
+body.shihab-home-v6 h3,
+body.shihab-home-v6 h4,
+body.shihab-home-v6 .shihab_section_heading,
+body.shihab-home-v6 .shihab_section_label,
+body.shihab-home-v6 .shihab_pill_btn,
+body.shihab-home-v6 .shihab_filter_tab,
+body.shihab-home-v6 .shihab_tech_badge,
+body.shihab-home-v6 .shihab_skill_label,
+body.shihab-home-v6 .shihab_svc_num,
+body.shihab-home-v6 .shihab_edu_year,
+body.shihab-home-v6 .shihab_exp_date,
+body.shihab-home-v6 .shihab_exp_chip {
+  font-family: 'Syne', 'Inter', sans-serif;
+}
+
+/* Mode-specific ambient accents for standard 7 modes */
+html:has(body.shihab-home-v6)[data-animation-mode="galaxy"] { --mode-card-wash: radial-gradient(ellipse at 90% 0%, rgba(182, 154, 255, 0.12), transparent 55%); }
+html:has(body.shihab-home-v6)[data-animation-mode="neural"] { --mode-card-wash: radial-gradient(circle at 90% 10%, rgba(54, 223, 189, 0.12), transparent 54%); }
+html:has(body.shihab-home-v6)[data-animation-mode="waves"]  { --mode-card-wash: radial-gradient(ellipse at 50% 0%, rgba(65, 202, 255, 0.12), transparent 60%); }
+html:has(body.shihab-home-v6)[data-animation-mode="warp"]   { --mode-card-wash: linear-gradient(120deg, transparent 35%, rgba(92, 131, 255, 0.11), transparent 70%); }
+html:has(body.shihab-home-v6)[data-animation-mode="tunnel"] { --mode-card-wash: repeating-radial-gradient(ellipse at 100% 0%, transparent 0 36px, rgba(192, 132, 252, 0.06) 37px 38px); }
+html:has(body.shihab-home-v6)[data-animation-mode="pulse"]  { --mode-card-wash: radial-gradient(circle at 50% 0%, rgba(251, 87, 157, 0.12), transparent 58%); }
+html:has(body.shihab-home-v6)[data-animation-mode="thunder"]{ --mode-card-wash: linear-gradient(145deg, rgba(167, 186, 255, 0.1), transparent 55%); }
+
+
+/* ==========================================================================
+   3. SCENE LAYER STACKING (WebGL Global BG, Hero WebGL, Tools Double-Helix)
+   ========================================================================== */
+#shihab_bg_scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_home_main,
+body.shihab-home-v6 #site-footer,
+body.shihab-home-v6 > footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* Pause all offscreen infinite animations automatically when section is outside viewport (never pause #home LCP) */
+body.shihab-home-v6 .shihab_home_main > section:not(#home):not(.is-in-view) *,
+body.shihab-home-v6 .shihab_home_main > section:not(#home):not(.is-in-view) *::before,
+body.shihab-home-v6 .shihab_home_main > section:not(#home):not(.is-in-view) *::after {
+  animation-play-state: paused !important;
+}
+
+body.shihab-home-v6 .shihab_home_main > section:not(#home) {
+  background: transparent;
+}
+
+#shihab_hero_scene {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Viewport-sized sticky container for #tools 3D Double-Helix (prevents 4000px mobile VRAM spikes) */
+#shihab_tools_scene {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  margin-bottom: -100vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_hero_live {
+  background: var(--hero-grad);
+  min-height: calc(100vh - 68px);
+}
+
+body.shihab-home-v6 .shihab_hero_live::before {
+  opacity: 0.42;
+}
+
+body.shihab-home-v6 .shihab_hero_grid {
+  position: relative;
+  z-index: 2;
+}
+
+body.shihab-home-v6 .shihab_hero_stats_bar {
+  z-index: 3;
+}
+
+/* Ambient Hero Blobs (zero-filter radial gradients for zero GPU blur-texture overhead) */
+body.shihab-home-v6 .shihab_blob {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body.shihab-home-v6 .shihab_blob--1 { width: 680px; height: 680px; background: radial-gradient(circle, rgba(37, 99, 235, 0.22) 0%, transparent 68%); top: -180px; right: -160px; }
+body.shihab-home-v6 .shihab_blob--2 { width: 520px; height: 520px; background: radial-gradient(circle, rgba(14, 165, 233, 0.2) 0%, transparent 68%); bottom: -110px; left: -2%; }
+body.shihab-home-v6 .shihab_blob--3 { width: 420px; height: 420px; background: radial-gradient(circle, rgba(20, 184, 166, 0.16) 0%, transparent 68%); top: 24%; left: 38%; }
+
+
+/* ==========================================================================
+   4. NAVBAR GLIDING INDICATOR, SCROLLED GLASS & HEADER DOODLE
+   ========================================================================== */
+body.shihab-home-v6 .navbar {
+  background: var(--nav-bg-unscrolled) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+body.shihab-home-v6 .navbar.is-scrolled {
+  background: var(--nav-bg) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+  border-bottom-color: var(--border);
+}
+
+body.shihab-home-v6 .navbar .nav-links {
+  position: relative;
+}
+
+body.shihab-home-v6 .navbar .nav-links > a,
+body.shihab-home-v6 .navbar .shihab_nav_tools_link {
+  transition: color 0.35s ease, transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (pointer: coarse) {
+  body.shihab-home-v6 .navbar {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--nav-bg) !important;
+  }
+}
+
+body.shihab-home-v6 .navbar .nav-links a.is-active-nav {
+  color: var(--nav-active) !important;
+  transform: translateY(-2px);
+  text-shadow: 0 0 14px color-mix(in srgb, var(--nav-active) 36%, transparent);
+}
+
+body.shihab-home-v6 .shihab_nav_indicator {
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  height: 3px;
+  width: 0;
+  opacity: 0;
+  border-radius: 3px;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--nav-active), #ff7a45, var(--nav-active));
+  background-size: 200% 100%;
+  box-shadow: 0 0 12px color-mix(in srgb, var(--nav-active) 65%, transparent), 0 0 2px rgba(255, 122, 69, 0.85);
+  transition: transform 0.6s cubic-bezier(0.34, 1.25, 0.64, 1),
+    width 0.6s cubic-bezier(0.34, 1.25, 0.64, 1),
+    opacity 0.4s ease;
+  animation: navGlow 2.6s linear infinite;
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_nav_indicator.is-shown {
+  animation-play-state: running;
+}
+
+html:is([data-animation-mode="sketch"], [data-animation-mode="wildfire"], [data-animation-mode="code"]) body.shihab-home-v6 .navbar .nav-links a.is-active-nav {
+  color: var(--shihab-accent-text) !important;
+  text-shadow: 0 0 14px color-mix(in srgb, var(--accent) 42%, transparent);
+}
+
+html:is([data-animation-mode="sketch"], [data-animation-mode="wildfire"], [data-animation-mode="code"]) body.shihab-home-v6 .shihab_nav_indicator {
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent));
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+.sketch-header-doodle {
+  display: none;
+  fill: none;
+  stroke: #2378df;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 34px;
+  height: 24px;
+  margin-left: 7px;
+  overflow: visible;
+  transform: rotate(-4deg);
+  vertical-align: middle;
+}
+
+html[data-animation-mode="sketch"] .sketch-header-doodle {
+  display: inline-block;
+}
+
+
+/* ==========================================================================
+   5. DESKTOP FLOATING ANIMATION PICKER (.anim-picker) & MOBILE DROPDOWN (.anim-dd)
+   ========================================================================== */
+.anim-picker {
+  position: absolute;
+  right: 24px;
+  bottom: 98px;
+  z-index: 4;
+  animation: fadeUp 0.7s 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.anim-picker__panel {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  padding: 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border) 88%, transparent);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 34px -12px rgba(2, 6, 23, 0.45), 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+  transition: box-shadow 0.4s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.anim-picker[data-open="true"] .anim-picker__panel {
+  box-shadow: 0 18px 44px -12px rgba(2, 6, 23, 0.55), 0 0 0 1px color-mix(in srgb, var(--accent) 38%, transparent);
+}
+
+.anim-picker__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 12px 4px 5px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.25s ease;
+}
+
+.anim-picker__head:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.anim-picker__head:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.anim-picker__cur {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--accent);
+  box-shadow: 0 6px 18px -4px color-mix(in srgb, var(--accent) 70%, transparent);
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.anim-picker[data-open="true"] .anim-picker__cur {
+  transform: rotate(360deg);
+}
+
+.anim-picker__caption {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  min-width: 78px;
+}
+
+.anim-picker__caption-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.anim-picker__caption-value {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.anim-picker__chev {
+  color: var(--muted);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.25s ease;
+}
+
+.anim-picker__head:hover .anim-picker__chev {
+  color: var(--accent);
+}
+
+.anim-picker[data-open="true"] .anim-picker__chev {
+  transform: rotate(180deg);
+}
+
+.anim-picker__list {
+  max-width: 0;
+  opacity: 0;
+  visibility: hidden;
+  overflow: hidden;
+  clip-path: inset(-48px 0 -12px 0);
+  transition: max-width 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s ease, margin 0.4s ease, clip-path 0.4s ease, visibility 0s linear 0.55s;
+}
+
+.anim-picker[data-open="true"] .anim-picker__list {
+  max-width: 640px;
+  opacity: 1;
+  visibility: visible;
+  overflow: visible;
+  margin-right: 4px;
+  clip-path: inset(-54px -100px -16px -100px);
+  transition: max-width 0.55s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.3s ease, margin 0.4s ease, clip-path 0.4s ease, visibility 0s;
+}
+
+.anim-picker__inner {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 6px 0 4px;
+  border-right: 1px solid var(--border);
+  margin-right: 2px;
+}
+
+.anim-opt {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  opacity: 0;
+  transform: translateX(14px) scale(0.7);
+  transition: background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease,
+    opacity 0.3s ease, transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.anim-picker[data-open="true"] .anim-opt {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s, 0s, 0s, calc(var(--k, 0) * 28ms + 120ms), calc(var(--k, 0) * 28ms + 120ms);
+}
+
+.anim-picker[data-open="true"] .anim-opt:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  transform: translateY(-3px) scale(1.08);
+  transition-delay: 0s;
+}
+
+.anim-opt:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.anim-opt.is-active {
+  color: #ffffff;
+  background: var(--accent);
+  box-shadow: 0 6px 18px -4px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+.anim-opt::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, 4px);
+  padding: 4px 9px;
+  border-radius: 8px;
+  background: var(--text);
+  color: var(--bg);
+  font-family: 'Syne', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  z-index: 10;
+}
+
+.anim-opt:hover::after,
+.anim-opt:focus-visible::after {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Mobile Navbar Dropdown (.anim-dd button + body-portaled .anim-dd__menu) */
+.anim-dd {
+  display: none;
+  position: relative;
+}
+
+body.shihab-home-v6 .nav-actions .anim-dd__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 36px;
+  padding: 0 9px !important;
+  font-size: 0.85rem !important;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease !important;
+}
+
+body.shihab-home-v6 .nav-actions .anim-dd__btn:hover {
+  transform: none !important;
+}
+
+.anim-dd__btn:focus-visible,
+.anim-dd__item:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.anim-dd[data-open="true"] .anim-dd__btn {
+  background: var(--surface2);
+  border-color: var(--accent);
+}
+
+.anim-dd__btn svg:first-child {
+  color: var(--accent);
+}
+
+.anim-dd__chev {
+  opacity: 0.7;
+  transition: transform 0.25s ease;
+}
+
+.anim-dd[data-open="true"] .anim-dd__chev {
+  transform: rotate(180deg);
+}
+
+.anim-dd__menu {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  top: 72px;
+  z-index: 1200;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+  transform-origin: top right;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px) scale(0.97);
+  transition: opacity 0.2s ease, transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.28s;
+}
+
+.anim-dd__menu[data-open="true"] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.2s ease, transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s;
+}
+
+.anim-dd__item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  min-width: 0;
+  padding: 9px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: var(--surface2);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.68rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+    opacity 0.3s ease, transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.anim-dd__menu[data-open="true"] .anim-dd__item {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s, 0s, 0s, calc(var(--k, 0) * 24ms + 60ms), calc(var(--k, 0) * 24ms + 60ms);
+}
+
+.anim-dd__item:active {
+  transform: scale(0.97);
+}
+
+.anim-dd__item.is-active {
+  color: var(--nav-active);
+  background: color-mix(in srgb, var(--nav-active) 10%, var(--surface));
+  border-color: color-mix(in srgb, var(--nav-active) 38%, transparent);
+}
+
+.anim-dd__item-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  color: var(--shihab-accent-text);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.anim-dd__item.is-active .anim-dd__item-icon {
+  color: var(--nav-active);
+  background: color-mix(in srgb, var(--nav-active) 15%, transparent);
+}
+
+.anim-dd__item-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .anim-picker { display: none !important; }
+  .anim-dd { display: block; }
+}
+
+
+/* ==========================================================================
+   6. SPECIAL MODE VISUAL OVERLAYS (Neural Brain SVG, Code Crosshair, Sketch)
+   ========================================================================== */
+
+/* Neural Brain SVG Overlay */
+.neural-hero-brain {
+  position: absolute;
+  top: 13%;
+  left: 10%;
+  width: clamp(340px, 38vw, 600px);
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.18;
+  display: none;
+}
+
+html[data-animation-mode="neural"] .neural-hero-brain {
+  display: block;
+}
+
+.neural-hero-brain svg {
+  width: 100%;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 0 7px rgba(71, 211, 255, 0.18));
+}
+
+.neural-brain-outline {
+  fill: rgba(29, 78, 216, 0.06);
+  stroke: url(#neuralBrainStroke);
+  stroke-width: 2.2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.neural-brain-fold {
+  fill: none;
+  stroke: rgba(124, 188, 255, 0.7);
+  stroke-width: 1.35px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.neural-brain-links {
+  fill: none;
+  stroke: rgba(68, 213, 255, 0.7);
+  stroke-width: 1.2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 6 5;
+  animation: neuralBrainFlow 7s linear infinite;
+}
+
+.neural-brain-nodes circle {
+  fill: #8beaff;
+  stroke: #d9fbff;
+  stroke-width: 0.8px;
+  filter: drop-shadow(0 0 4px rgba(67, 220, 255, 0.9));
+  animation: neuralNodePulse 2.8s ease-in-out infinite alternate;
+}
+
+.neural-brain-nodes circle:nth-child(3n) { animation-delay: -0.9s; }
+.neural-brain-nodes circle:nth-child(3n+1) { animation-delay: -1.7s; }
+
+.neural-brain-signal {
+  fill: none;
+  stroke: #c4b5fd;
+  stroke-width: 2px;
+  opacity: 0.75;
+  transform-box: fill-box;
+  transform-origin: 50%;
+  animation: neuralSignal 2.6s ease-out infinite;
+}
+
+@media (max-width: 768px) {
+  .neural-hero-brain {
+    width: min(72vw, 330px);
+    top: 48%;
+    left: 2%;
+  }
+}
+
+/* Code Mode Tactical Emerald Crosshair Cursor (respects reduced-motion, forced-colors & text inputs) */
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  html.cyber-cursor,
+  html.cyber-cursor * {
+    cursor: none !important;
+  }
+
+  html.cyber-cursor input,
+  html.cyber-cursor textarea,
+  html.cyber-cursor select,
+  html.cyber-cursor [contenteditable] {
+    cursor: text !important;
+  }
+}
+
+html.cyber-cursor .cursor-dot,
+html.cyber-cursor .cursor-outline {
+  display: none !important;
+}
+
+.cyber-xhair {
+  --xh: #19f58b;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: 2147483000;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  will-change: transform;
+}
+
+html:not(.dark) .cyber-xhair {
+  --xh: #047857;
+}
+
+.cyber-xhair svg {
+  position: absolute;
+  left: -44px;
+  top: -44px;
+  overflow: visible;
+  transition: transform 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+  filter: drop-shadow(0 0 1.5px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 5px color-mix(in srgb, var(--xh) 55%, transparent));
+}
+
+.cyber-xhair.is-down svg { transform: scale(0.8); }
+.cyber-xhair circle,
+.cyber-xhair path { fill: none; stroke: var(--xh); stroke-width: 2.2; stroke-linecap: round; }
+.cyber-xhair .cyber-xhair__dot { fill: var(--xh); stroke: none; }
+.cyber-xhair__dash { transform-origin: 44px 44px; animation: cyberXhairSpin 10s linear infinite; }
+
+/* Sketch Mode Backdrop & Hero Doodles */
+.sketch-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  display: none;
+}
+
+html[data-animation-mode="sketch"] .sketch-backdrop {
+  display: block;
+}
+
+.sketch-backdrop svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.28;
+}
+
+.sketch-doodle {
+  fill: none;
+  stroke-width: 2.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sketch-label {
+  fill: currentColor;
+  stroke: none;
+  font: 700 15px "Segoe Print", "Comic Sans MS", cursive;
+}
+
+.sketch-doodle--blue   { stroke: #2378df; color: #2378df; }
+.sketch-doodle--pink   { stroke: #e94873; color: #e94873; }
+.sketch-doodle--green  { stroke: #229447; color: #229447; }
+.sketch-doodle--orange { stroke: #ee8a13; color: #ee8a13; }
+.sketch-doodle--purple { stroke: #8b45bb; color: #8b45bb; }
+
+.sketch-hero-doodles {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+  display: none;
+}
+
+html[data-animation-mode="sketch"] .sketch-hero-doodles {
+  display: block;
+}
+
+.sketch-hero-doodles svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.2;
+}
+
+.sketch-hero-doodles-mobile { display: none; }
+
+@media (max-width: 768px) {
+  .sketch-backdrop svg { opacity: 0.2; }
+  .sketch-doodle { stroke-width: 4px; }
+  .sketch-hero-doodles-desktop { display: none; }
+  .sketch-hero-doodles-mobile { display: block; opacity: 0.14; }
+  .sketch-label { font-size: 28px; }
+}
+
+
+/* ==========================================================================
+   7. FULL MODE THEME OVERHAULS: CODE, WILDFIRE & SKETCH (Dark + Light)
+   ========================================================================== */
+
+/* ---- CODE MODE (Crimson Cyber Terminal) ---- */
+html:has(body.shihab-home-v6)[data-animation-mode="code"] {
+  --bg: #10090d;
+  --surface: #1b1018;
+  --surface2: #29151f;
+  --accent: #ff3b57;
+  --accent2: #ff795f;
+  --accent3: #ffc857;
+  --accent4: #c92649;
+  --text: #fff0f2;
+  --muted: #d0a0a9;
+  --border: #592638;
+  --nav-bg: rgba(27, 12, 20, 0.96);
+  --nav-bg-unscrolled: rgba(16, 9, 13, 0.88);
+  --hero-grad: linear-gradient(145deg, #10090d, #241018 58%, #35111c);
+  --card-glow-default: 0 8px 26px rgba(255, 59, 87, 0.14);
+  --card-glow-hover: 0 16px 42px rgba(255, 59, 87, 0.3);
+  --mode-card-wash: repeating-linear-gradient(0deg, transparent 0 28px, rgba(255, 59, 87, 0.04) 29px 30px);
+  --mode-font: "Consolas", "Courier New", monospace;
+  color-scheme: dark;
+}
+
+html:not(.dark):has(body.shihab-home-v6)[data-animation-mode="code"] {
+  --bg: #fff3f4;
+  --surface: #fffafb;
+  --surface2: #ffe8eb;
+  --accent: #c92649;
+  --accent2: #e05344;
+  --accent3: #d97706;
+  --text: #35171e;
+  --muted: #6e3f4a;
+  --border: #ebc4cb;
+  --nav-bg: rgba(255, 250, 251, 0.96);
+  --nav-bg-unscrolled: rgba(255, 243, 244, 0.9);
+  --hero-grad: linear-gradient(145deg, #fff8f8, #ffeaee 62%, #fff1e8);
+  --card-glow-default: 0 8px 24px rgba(195, 35, 62, 0.1);
+  --card-glow-hover: 0 16px 38px rgba(195, 35, 62, 0.22);
+  color-scheme: light;
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6,
+html[data-animation-mode="code"] body.shihab-home-v6 h1,
+html[data-animation-mode="code"] body.shihab-home-v6 h2,
+html[data-animation-mode="code"] body.shihab-home-v6 h3,
+html[data-animation-mode="code"] body.shihab-home-v6 button,
+html[data-animation-mode="code"] body.shihab-home-v6 .navbar a {
+  font-family: var(--mode-font) !important;
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .navbar {
+  border-bottom: 1px solid rgba(255, 59, 87, 0.38);
+  box-shadow: 0 5px 26px rgba(255, 30, 65, 0.12);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .nav-brand span {
+  color: var(--accent) !important;
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_nav_indicator {
+  background: repeating-linear-gradient(90deg, #ff3b57 0 8px, #ff9a75 8px 10px);
+  height: 2px;
+  box-shadow: 0 0 14px rgba(255, 59, 87, 0.72);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_section_heading {
+  color: var(--accent);
+  text-shadow: 0 0 18px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html.dark[data-animation-mode="code"] body.shihab-home-v6 .shihab_home_main > section:not(#home),
+html.dark[data-animation-mode="wildfire"] body.shihab-home-v6 .shihab_home_main > section:not(#home) {
+  background-color: rgba(17, 25, 35, 0.64);
+  background-image: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, transparent), transparent 62%);
+  border-top: 1px solid rgba(160, 177, 198, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+html.dark[data-animation-mode="code"] body.shihab-home-v6 .shihab_home_main > section:nth-of-type(odd):not(#home),
+html.dark[data-animation-mode="wildfire"] body.shihab-home-v6 .shihab_home_main > section:nth-of-type(odd):not(#home) {
+  background-color: rgba(23, 33, 45, 0.72);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_card,
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_svc_card,
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_project_card,
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_cert_card,
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_ct_card,
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_skill_tile {
+  border-radius: 8px;
+  border-color: color-mix(in srgb, var(--accent) 44%, var(--border));
+  box-shadow: inset 3px 0 color-mix(in srgb, var(--accent) 55%, transparent), var(--card-glow-default);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6 .shihab_pill_btn--primary,
+html[data-animation-mode="code"] body.shihab-home-v6 .anim-opt.is-active {
+  background: linear-gradient(115deg, #8d1834, #b91c43 58%, #c92146) !important;
+  border-color: #ff6679 !important;
+  color: #ffffff !important;
+  border-radius: 6px;
+}
+
+/* ---- WILD FIRE MODE (Ember Dark & Warm Parchment Light + Serif) ---- */
+html:has(body.shihab-home-v6)[data-animation-mode="wildfire"] {
+  --bg: #100d11;
+  --surface: #1b171b;
+  --surface2: #29201d;
+  --accent: #f04b24;
+  --accent2: #ff8a24;
+  --accent3: #ffd166;
+  --accent4: #b92d1e;
+  --nav-active: #ff7849;
+  --text: #fff2df;
+  --muted: #d0b39b;
+  --border: #67412d;
+  --nav-bg: rgba(24, 17, 20, 0.95);
+  --nav-bg-unscrolled: rgba(18, 14, 18, 0.88);
+  --hero-grad: linear-gradient(155deg, #100d16 0%, #211515 62%, #3a1b10 100%);
+  --ring1-color: rgba(255, 111, 35, 0.55);
+  --ring2-color: rgba(255, 190, 73, 0.42);
+  --card-glow-default: 0 8px 26px rgba(255, 88, 25, 0.14);
+  --card-glow-hover: 0 18px 42px rgba(255, 92, 24, 0.28);
+  --mode-font: "Georgia", "Times New Roman", serif;
+  color-scheme: dark;
+}
+
+html.dark[data-animation-mode="wildfire"] body.shihab-home-v6 {
+  --shihab-accent-text: #ff865c;
+  --shihab-accent-fill: #b92b15;
+}
+
+html:not(.dark):has(body.shihab-home-v6)[data-animation-mode="wildfire"] {
+  --bg: #fff8ef;
+  --surface: #fffdf8;
+  --surface2: #fff0df;
+  --accent: #b92b15;
+  --accent2: #c2410c;
+  --accent3: #b45309;
+  --nav-active: #b92b15;
+  --text: #38251d;
+  --muted: #6f5446;
+  --border: #e7cbb4;
+  --nav-bg: rgba(255, 251, 245, 0.95);
+  --nav-bg-unscrolled: rgba(255, 248, 239, 0.88);
+  --hero-grad: linear-gradient(155deg, #fffaf3 0%, #fff3df 66%, #ffead9 100%);
+  --card-glow-default: 0 8px 24px rgba(178, 69, 28, 0.12);
+  --card-glow-hover: 0 16px 38px rgba(220, 88, 32, 0.24);
+  color-scheme: light;
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6,
+html[data-animation-mode="wildfire"] body.shihab-home-v6 h1,
+html[data-animation-mode="wildfire"] body.shihab-home-v6 h2,
+html[data-animation-mode="wildfire"] body.shihab-home-v6 h3 {
+  font-family: var(--mode-font) !important;
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6 .shihab_section_heading {
+  color: var(--accent2);
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6 .nav-brand span {
+  color: var(--accent2) !important;
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6 .shihab_pill_btn--primary,
+html[data-animation-mode="wildfire"] body.shihab-home-v6 .anim-opt.is-active {
+  background: linear-gradient(115deg, #991b1b, #b92b15 58%, #c2410c) !important;
+  border-color: #ea580c !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(185, 43, 21, 0.38);
+}
+
+/* ---- SKETCH MODE (Warm Paper, Dot Grid, Crayon Outlines & Doodles) ---- */
+html:has(body.shihab-home-v6)[data-animation-mode="sketch"],
+html.dark:has(body.shihab-home-v6)[data-animation-mode="sketch"] {
+  --bg: #fffdf7;
+  --surface: #fffefa;
+  --surface2: #fff8e9;
+  --accent: #1d64bd;
+  --accent2: #c2410c;
+  --accent3: #1b833d;
+  --accent4: #c2255c;
+  --nav-active: #164f91;
+  --text: #22201e;
+  --muted: #57524d;
+  --border: #d9d1c5;
+  --nav-bg: rgba(255, 253, 247, 0.96);
+  --nav-bg-unscrolled: rgba(255, 253, 247, 0.9);
+  --hero-grad: linear-gradient(155deg, #fffdf7 0%, #fffaf0 64%, #f6fbff 100%);
+  --ring1-color: rgba(35, 120, 223, 0.52);
+  --ring2-color: rgba(233, 72, 115, 0.42);
+  --card-glow-default: 2px 3px 0 rgba(35, 120, 223, 0.14);
+  --card-glow-hover: 3px 5px 0 rgba(238, 138, 19, 0.22);
+  color-scheme: light;
+}
+
+/* Hide theme toggle in sketch mode (scoped strictly to homepage) */
+html[data-animation-mode="sketch"] body.shihab-home-v6 #sshihabb007-theme-toggle {
+  display: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 {
+  --shihab-text: #22201e;
+  --shihab-muted: #57524d;
+  --shihab-accent-text: #164f91;
+  --shihab-accent-fill: #1768c4;
+  --shihab-fg-mix: 54%;
+  --shihab-fg-base: #1c1917;
+  --shihab-accent-2: #7e22ce;
+  --shihab-accent-3: #047857;
+  --shihab-accent-4: #b45309;
+  --shihab-accent-5: #be185d;
+  --shihab-accent-blue: #1d4ed8;
+  background-color: var(--bg);
+  background-image: radial-gradient(rgba(128, 103, 70, 0.1) 0.7px, transparent 0.7px);
+  background-size: 7px 7px;
+  font-family: "Segoe Print", "Comic Sans MS", "Trebuchet MS", cursive !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 h1,
+html[data-animation-mode="sketch"] body.shihab-home-v6 h2,
+html[data-animation-mode="sketch"] body.shihab-home-v6 h3,
+html[data-animation-mode="sketch"] body.shihab-home-v6 h4,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .navbar a,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_section_heading,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pill_btn,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_filter_tab {
+  font-family: "Segoe Print", "Comic Sans MS", "Trebuchet MS", cursive !important;
+  letter-spacing: -0.02em;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_section_heading {
+  color: #28231f !important;
+  text-decoration: underline wavy #e94873;
+  text-underline-offset: 7px;
+  text-decoration-thickness: 1.5px;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_section_label {
+  color: #1d4e89 !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_project_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pub_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_ct_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_skill_tile {
+  background-color: rgba(255, 254, 250, 0.94) !important;
+  border: 1.5px solid #d7cbbb !important;
+  border-radius: 15px 13px 16px 12px !important;
+  box-shadow: 2px 3px rgba(83, 69, 48, 0.12) !important;
+  transform: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pill_btn,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_filter_tab,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .anim-picker__panel,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .anim-dd__btn,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .anim-dd__item {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 2px solid #8c8174 !important;
+  border-radius: 13px !important;
+  box-shadow: 2px 3px rgba(35, 31, 25, 0.16) !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pill_btn--primary,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .anim-opt.is-active {
+  background-color: #1768c4 !important;
+  background-image: repeating-linear-gradient(164deg, transparent 0 5px, rgba(255, 255, 255, 0.08) 5px 7px) !important;
+  border-color: #124f96 !important;
+  color: #ffffff !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .nav-brand span {
+  color: #164f91 !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline::before {
+  display: none !important;
+  animation: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pf_bar .shihab_pf_pill {
+  display: none;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pf_bar .shihab_filter_tab {
+  color: #39342f !important;
+  background: #fffefa !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pf_bar .shihab_filter_tab.is-active {
+  color: #ffffff !important;
+  background: #1768c4 !important;
+  border-color: #124f96 !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pf_bar .shihab_filter_tab.is-active .shihab_pf_count {
+  color: #154f91 !important;
+  background: #ffffff !important;
+}
+
+/* Sketch Hero Portrait: Rectangular pencil reveal frame */
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_ring1,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_ring2,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_aura,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_orbit,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .svc-aurora {
+  display: none !important;
+  animation: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_wrap {
+  animation: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_inner {
+  border: 3px solid #39342f !important;
+  border-radius: 4px !important;
+  transform: none !important;
+  box-shadow: 3px 4px rgba(64, 54, 42, 0.22), 0 0 0 6px #fffdf7 !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_inner img {
+  filter: saturate(1.08) contrast(1.04);
+  clip-path: inset(0 100% 0 0);
+  animation: sketchPhotoReveal 1.55s steps(18, end) 0.12s forwards;
+  border-radius: 0 !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_inner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.46;
+  clip-path: inset(0 100% 0 0);
+  background: repeating-linear-gradient(132deg, transparent 0 5px, rgba(43, 38, 31, 0.22) 5px 6px);
+  border-radius: 3px;
+  animation: sketchPencilPass 1.55s steps(18, end) forwards;
+}
+
+/* Sketch Services Crayon Dashed Outline + Wiggle */
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_card::before { display: none; }
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_card::after {
+  inset: 7px;
+  padding: 0;
+  background: none;
+  -webkit-mask: none;
+  mask: none;
+  border: 1px dashed color-mix(in srgb, var(--c) 58%, transparent);
+  border-radius: 9px 12px 10px 13px;
+  opacity: 0.48;
+  animation: sketchSvcOutline 0.9s ease-out calc(var(--i, 0) * 90ms) backwards;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_icon {
+  border-radius: 15px 12px 16px 13px;
+  animation: sketchSvcWiggle 7s ease-in-out calc(var(--i, 0) * -0.65s) infinite;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_icon_pulse {
+  inset: -5px;
+  border: 1px dashed color-mix(in srgb, var(--c) 55%, transparent);
+  border-radius: 17px 13px 18px 15px;
+  animation: sketchSvcPulse 3.8s ease-in-out calc(var(--i, 0) * -0.7s) infinite;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_link {
+  text-decoration: underline wavy rgba(238, 138, 19, 0.68);
+  text-underline-offset: 4px;
+}
+
+/* Calm reveals in Sketch mode (keeps orbit/pulse accents hidden cleanly) */
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_reveal,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_logo_wrap,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_text > *,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_year,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_skill_tile,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_svc_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_project_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_pub_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_card {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_orbit,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_pulse,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_ring,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_icon_pulse,
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_project_card::after {
+  display: none !important;
+  animation: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_blob {
+  opacity: 0.07;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_skill_icon--invert_dark {
+  filter: none !important;
+}
+
+
+/* ==========================================================================
+   8. HERO SECTION CHOREOGRAPHY (#home — Frame-1 LCP-safe entrance)
+   ========================================================================== */
+@keyframes heroLcpSlide { from { transform: translateY(12px); } to { transform: none; } }
+
+body.shihab-home-v6 .shihab_hero_title {
+  animation: heroLcpSlide 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+body.shihab-home-v6 .shihab_hero_hi {
+  display: inline-block;
+  animation: heroLcpSlide 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+body.shihab-home-v6 .shihab_hero_name {
+  display: inline-block;
+  background: linear-gradient(110deg, var(--accent), var(--accent2), var(--accent3), var(--accent2), var(--accent));
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: heroLcpSlide 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both, heroFlow 6s linear 0.6s infinite;
+}
+
+html:not(.dark) body.shihab-home-v6 .shihab_hero_name {
+  background: linear-gradient(110deg, #1d4ed8, #0369a1, #0f766e, #0369a1, #1d4ed8);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+html:not(.dark):is([data-animation-mode="code"], [data-animation-mode="wildfire"]) body.shihab-home-v6 .shihab_hero_name {
+  background: linear-gradient(110deg, var(--accent), var(--accent2), #b45309, var(--accent2), var(--accent));
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+body.shihab-home-v6 .shihab_hero_role {
+  animation: fadeUp 0.55s 0.22s ease both;
+}
+
+/* Smooth opacity-only word cascade (zero filter:blur repaint storm on 65 inline spans) */
+@keyframes heroWordLite { from { opacity: 0; } to { opacity: 1; } }
+body.shihab-home-v6 .shihab_hero_word {
+  animation: heroWordLite 0.45s ease backwards;
+  animation-delay: calc(var(--w, 0) * 16ms + 320ms);
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group {
+  animation: fadeUp 0.6s 0.65s ease both;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary,
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary > *,
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* CV button continuous shimmer + bobbing download icon */
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.42) 50%, transparent 65%);
+  transform: translateX(-130%);
+  animation: heroBtnSheen 4.4s ease-in-out 2s infinite;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary:hover::before {
+  animation-duration: 1.5s;
+  animation-delay: 0s;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary svg {
+  animation: heroDlBob 2.2s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--primary:hover svg {
+  animation-duration: 0.8s;
+}
+
+/* Contact outline button: orbiting conic border + liquid left-to-right fill (high-contrast fill) */
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline {
+  background: transparent linear-gradient(var(--shihab-accent-fill), var(--shihab-accent-fill)) no-repeat left center / 0% 100%;
+  transition: background-size 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.3s ease, transform 0.25s ease, box-shadow 0.3s ease;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  padding: 2px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 290deg, var(--accent2) 335deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: serviceOrbit 5s linear infinite;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline:hover::before {
+  animation-duration: 2s;
+}
+
+body.shihab-home-v6 .shihab_hero_cta_group .shihab_pill_btn--outline:hover {
+  background-size: 100% 100%;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px -10px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Hero Social Icons: Pop, Pulse Ring, Idle Bob & Hover Wiggle */
+body.shihab-home-v6 .shihab_hero_social_group {
+  animation: fadeUp 0.6s 0.8s ease both;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon {
+  --sc: var(--accent);
+  position: relative;
+  animation: socialPop 0.65s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 85ms + 0.95s) backwards;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 50%;
+  border: 1.5px solid var(--sc);
+  opacity: 0;
+  pointer-events: none;
+  animation: socialRing 3.8s ease-out calc(var(--i, 0) * 0.6s + 1.8s) infinite;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon svg {
+  animation: socialBob 4.2s ease-in-out calc(var(--i, 0) * -0.7s) infinite;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:hover {
+  background: var(--sc);
+  border-color: var(--sc);
+  color: #ffffff;
+  box-shadow: 0 14px 28px -8px color-mix(in srgb, var(--sc) 75%, transparent);
+  transform: translateY(-6px) scale(1.14);
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:hover svg {
+  animation: socialWiggle 0.65s ease;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:hover svg path,
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:hover svg polyline {
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:nth-child(1) { --sc: #ea4335; }
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:nth-child(2) { --sc: #0a66c2; }
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:nth-child(3) { --sc: #6366f1; }
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:nth-child(4) { --sc: #1877f2; }
+body.shihab-home-v6 .shihab_hero_social_group .shihab_social_icon:nth-child(5) { --sc: #10b981; }
+
+/* Avatar Ring Color Sync + Stats Bar Choreography */
+body.shihab-home-v6 .shihab_ring1 { border-color: var(--ring1-color); }
+body.shihab-home-v6 .shihab_ring2 { border-color: var(--ring2-color); }
+
+body.shihab-home-v6 .shihab_hero_stats_bar {
+  animation: heroStatsRise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.75s backwards;
+}
+
+body.shihab-home-v6 .shihab_hero_stat {
+  animation: heroStatIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 130ms + 1.05s) backwards;
+}
+
+body.shihab-home-v6 .shihab_hero_stat_val {
+  display: inline-block;
+  animation: heroStatGlow 4.4s ease-in-out calc(var(--i, 0) * -1.2s + 2.2s) infinite;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.shihab-home-v6 .shihab_hero_stat:hover .shihab_hero_stat_val {
+  transform: scale(1.12);
+}
+
+body.shihab-home-v6 .shihab_hero_stat::after {
+  animation: heroStatBar 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 130ms + 1.55s) backwards;
+}
+
+body.shihab-home-v6 .shihab_hero_stat + .shihab_hero_stat::before {
+  animation: heroStatDiv 0.8s ease calc(var(--i, 0) * 130ms + 1.4s) backwards;
+}
+
+
+/* ==========================================================================
+   9. EDUCATION CHOREOGRAPHY (#education)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_edu_rail::before {
+  animation: eduRail 1.8s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_dot {
+  transition: background-color 0.5s ease, box-shadow 0.5s ease, scale 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.shihab-home-v6 .shihab_edu_item:not(.is-visible) .shihab_edu_dot {
+  scale: 0;
+}
+
+body.shihab-home-v6 .shihab_edu_dot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0;
+  pointer-events: none;
+  animation: expRing 3.2s ease-out infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_item:not(.is-reached) .shihab_edu_dot::after {
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_edu_connector {
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s;
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_connector {
+  transform: scaleX(1);
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_card {
+  animation: eduCardIn 0.95s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 90ms + 80ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_edu_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 26%;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 14%, transparent), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+}
+
+body.shihab-home-v6 .shihab_edu_card:hover::after {
+  animation: contactSheen 1.1s ease;
+}
+
+body.shihab-home-v6 .shihab_edu_orbit {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 280deg, var(--accent2) 330deg, var(--accent) 350deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 5s linear infinite;
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  body.shihab-home-v6 .shihab_edu_card:hover .shihab_edu_orbit {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+body.shihab-home-v6 .shihab_edu_ring {
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 240deg, var(--accent2) 315deg, var(--accent) 350deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: serviceOrbit 6s linear infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_logo {
+  animation: eduFloat 5s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0;
+  pointer-events: none;
+  animation: eduPulse 3.4s ease-out infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_item:not(.is-visible) .shihab_edu_logo,
+body.shihab-home-v6 .shihab_edu_item:not(.is-visible) .shihab_edu_pulse,
+body.shihab-home-v6 .shihab_edu_item:not(.is-visible) .shihab_edu_ring {
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_logo_wrap {
+  animation: eduPop 0.85s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 90ms + 0.15s) backwards;
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_text > * {
+  animation: eduSlide 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 90ms + 0.28s) backwards;
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_text > :nth-child(2) {
+  animation-delay: calc(var(--i, 0) * 90ms + 0.38s);
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_text > :nth-child(3) {
+  animation-delay: calc(var(--i, 0) * 90ms + 0.48s);
+}
+
+body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_year {
+  animation: eduYear 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.45s backwards;
+}
+
+body.shihab-home-v6 .shihab_edu_dial::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--gc, var(--accent)) 32%, transparent), transparent 68%);
+  animation: eduDialPulse 3.2s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_edu_grade {
+  position: relative;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_edu_grade::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.24) 50%, transparent 62%);
+  transform: translateX(-130%);
+  animation: heroBtnSheen 5s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .edu-dial-cap {
+  filter: drop-shadow(0 0 5px var(--gc, var(--accent))) drop-shadow(0 0 2px #ffffff);
+  transition: opacity 0.4s ease;
+}
+
+@media (max-width: 768px) {
+  body.shihab-home-v6 .shihab_edu_item.is-visible .shihab_edu_card {
+    animation: eduMobIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 80ms + 60ms) backwards;
+  }
+}
+
+
+/* ==========================================================================
+   10. SKILLS CHOREOGRAPHY (#skills)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_skills_stage:not(.is-visible) .shihab_skill_tile {
+  opacity: 0;
+}
+
+body.shihab-home-v6 .shihab_skills_stage.is-visible .shihab_skill_tile {
+  animation: skillIn 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.15) calc(var(--d, 0) * 1ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_skills_sweep {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_skills_sweep::after {
+  content: "";
+  position: absolute;
+  top: -10%;
+  bottom: -10%;
+  left: 0;
+  width: 16%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
+  animation: skillsSweep 9s ease-in-out 1.5s infinite;
+}
+
+html:not(.dark) body.shihab-home-v6 .shihab_skills_sweep::after {
+  background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.1), transparent);
+}
+
+body.shihab-home-v6 .shihab_skills_stage:not(.is-visible) .shihab_skills_sweep::after {
+  animation-play-state: paused;
+}
+
+
+/* ==========================================================================
+   11. SERVICES CHOREOGRAPHY (#services) + AMBIENT AURORA BLOBS
+   ========================================================================== */
+body.shihab-home-v6 .svc-aurora {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .svc-blob {
+  position: absolute;
+  width: 52vw;
+  max-width: 720px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  opacity: 0.22;
+  animation: svcDrift 22s ease-in-out infinite;
+}
+
+html.dark body.shihab-home-v6 .svc-blob { opacity: 0.28; }
+body.shihab-home-v6 .svc-blob--a { background: radial-gradient(circle, color-mix(in srgb, var(--accent) 48%, transparent) 0%, transparent 68%); top: 0%; left: -12%; }
+body.shihab-home-v6 .svc-blob--b { background: radial-gradient(circle, rgba(139, 92, 246, 0.44) 0%, transparent 68%); top: 34%; right: -14%; animation-duration: 26s; animation-delay: -7s; }
+body.shihab-home-v6 .svc-blob--c { background: radial-gradient(circle, color-mix(in srgb, var(--accent3) 42%, transparent) 0%, transparent 68%); bottom: -10%; left: 24%; animation-duration: 30s; animation-delay: -13s; }
+
+body.shihab-home-v6 .shihab_svc_grid {
+  perspective: 1200px;
+}
+
+body.shihab-home-v6 .shihab_svc_grid:not(.is-visible) .shihab_svc_card {
+  opacity: 0;
+}
+
+body.shihab-home-v6 .shihab_svc_grid.is-visible .shihab_svc_card {
+  animation: svcIn 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 0.11s) backwards;
+}
+
+/* Orbiting conic border on every Service card */
+body.shihab-home-v6 .shihab_svc_card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 292deg, color-mix(in srgb, var(--c) 95%, transparent) 338deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0.55;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 9s linear calc(var(--i, 0) * -1.5s) infinite;
+}
+
+body.shihab-home-v6 .shihab_svc_card:hover::after {
+  opacity: 1;
+  animation-duration: 3.8s;
+}
+
+body.shihab-home-v6 .shihab_svc_icon {
+  animation: svcFloat 5s ease-in-out calc(var(--i, 0) * -0.8s) infinite;
+}
+
+body.shihab-home-v6 .shihab_svc_icon_pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1.5px solid var(--c);
+  opacity: 0;
+  pointer-events: none;
+  animation: svcPulse 3.6s ease-out calc(var(--i, 0) * -0.6s) infinite;
+}
+
+body.shihab-home-v6 .shihab_svc_grid:not(.is-visible) .shihab_svc_card::after,
+body.shihab-home-v6 .shihab_svc_grid:not(.is-visible) .shihab_svc_icon,
+body.shihab-home-v6 .shihab_svc_grid:not(.is-visible) .shihab_svc_icon_pulse {
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_svc_cta .shihab_pill_btn--primary {
+  position: relative;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 .shihab_svc_cta .shihab_pill_btn--primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.36) 50%, transparent 65%);
+  transform: translateX(-120%);
+  transition: transform 0.7s ease;
+}
+
+body.shihab-home-v6 .shihab_svc_cta .shihab_pill_btn--primary:hover::before {
+  transform: translateX(120%);
+}
+
+
+/* ==========================================================================
+   12. EXPERIENCE CHOREOGRAPHY (#experience)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_exp_rail::before {
+  animation: expSpark 1.8s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_dot {
+  scale: 0;
+}
+
+body.shihab-home-v6 .shihab_exp_dot {
+  transition: scale 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s, background-color 0.5s ease, box-shadow 0.5s ease;
+}
+
+body.shihab-home-v6 .shihab_exp_dot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0;
+  pointer-events: none;
+  animation: expRing 3.2s ease-out calc(var(--i, 0) * -0.9s) infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_item:not(.is-reached) .shihab_exp_dot::after {
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_exp_connector {
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_connector {
+  transform: scaleX(1);
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_card {
+  animation: expIn 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_ring {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 280deg, var(--accent2) 330deg, var(--accent) 350deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 5s linear infinite;
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  body.shihab-home-v6 .shihab_exp_card:hover .shihab_exp_ring {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+body.shihab-home-v6 .shihab_exp_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 28%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-160%) skewX(-20deg);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 12%, transparent), transparent);
+}
+
+body.shihab-home-v6 .shihab_exp_card:hover::after {
+  animation: contactSheen 1.1s ease;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_role {
+  animation: expTitle 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_company {
+  animation: expFade 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_date {
+  animation: expDate 0.7s cubic-bezier(0.34, 1.4, 0.64, 1) 0.36s backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_loc {
+  animation: expFade 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.48s backwards;
+}
+
+/* Spinning dual-meridian globe + live green ping + floating typewriter host */
+body.shihab-home-v6 .shihab_exp_site_ico {
+  animation: expSiteBob 3.2s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_site_ico .exp-globe-m {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: expGlobeSpin 3.4s ease-in-out infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_site_ico .exp-globe-m2 {
+  animation-delay: -1.7s;
+}
+
+body.shihab-home-v6 .shihab_exp_site_chip:hover .exp-globe-m {
+  animation-duration: 1.2s;
+}
+
+body.shihab-home-v6 .shihab_exp_live_dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #22c55e;
+  animation: expLiveDot 2s ease-out infinite;
+}
+
+body.shihab-home-v6 .exp-site-caret {
+  display: inline-block;
+  width: 1.5px;
+  height: 0.95em;
+  margin-left: 2px;
+  vertical-align: -0.12em;
+  background: currentColor;
+  animation: expSiteCaret 0.8s steps(1) infinite;
+}
+
+/* Experience bullets & connectors */
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_bullets li {
+  animation: expLi 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--k, 0) * 110ms + 540ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_bullet_ico {
+  position: relative;
+}
+
+body.shihab-home-v6 .shihab_exp_bullet_ico svg {
+  animation: expNudge 2.2s ease-in-out calc(var(--k, 0) * -0.45s) infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_bullet_ico::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1.5px solid var(--accent2);
+  opacity: 0;
+  pointer-events: none;
+  animation: expPing 3s ease-out calc(var(--k, 0) * -0.7s) infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_bullets li:hover .shihab_exp_bullet_ico {
+  transform: scale(1.18) rotate(90deg);
+  border-radius: 50%;
+}
+
+body.shihab-home-v6 .shihab_exp_bullets li:not(:last-child)::after {
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--k, 0) * 110ms + 820ms);
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_bullets li:not(:last-child)::after {
+  transform: scaleY(1);
+}
+
+/* Experience Tech Stack chips */
+body.shihab-home-v6 .shihab_exp_chip {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+body.shihab-home-v6 .shihab_exp_chip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(105deg, transparent 38%, color-mix(in srgb, var(--chip-c, var(--accent)) 28%, transparent) 50%, transparent 62%);
+  transform: translateX(-130%);
+  animation: expChipShine 6s ease-in-out calc(var(--t, 0) * 0.5s + 2s) infinite;
+}
+
+body.shihab-home-v6 .shihab_exp_item.is-visible .shihab_exp_chip {
+  animation: expTag 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--t, 0) * 65ms + 920ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_site_ico,
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .exp-globe-m,
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_live_dot::after,
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_bullet_ico::before,
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_bullet_ico svg,
+body.shihab-home-v6 .shihab_exp_item:not(.is-visible) .shihab_exp_chip::after {
+  animation-play-state: paused;
+}
+
+
+/* ==========================================================================
+   13. PROJECTS & MODAL CHOREOGRAPHY (#projects)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_project_grid:not(.is-visible) .shihab_project_card {
+  opacity: 0;
+  transform: translateY(44px);
+}
+
+body.shihab-home-v6 .shihab_project_grid.is-visible .shihab_project_card {
+  animation: projIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 85ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_project_card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 270deg, var(--accent2) 320deg, var(--accent) 345deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 4s linear infinite;
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  body.shihab-home-v6 .shihab_project_card:hover::after {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+body.shihab-home-v6 .shihab_proj_media::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+}
+
+body.shihab-home-v6 .shihab_project_card:hover .shihab_proj_media::after {
+  animation: projShine 1s ease;
+}
+
+body.shihab-home-v6 .shihab_project_grid.is-visible .shihab_project_card .shihab_tech_badge {
+  animation: projBadgeIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 85ms + 0.34s + var(--b, 0) * 55ms) backwards;
+}
+
+body.shihab-home-v6 .shihab_proj_title span {
+  background: linear-gradient(90deg, var(--accent), var(--accent2)) no-repeat 0 100% / 0% 2px;
+  padding-bottom: 3px;
+  transition: background-size 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body.shihab-home-v6 .shihab_project_card:hover .shihab_proj_title span {
+  background-size: 100% 2px;
+}
+
+body.shihab-home-v6 .shihab_pill_btn--live {
+  position: relative;
+  overflow: visible;
+}
+
+body.shihab-home-v6 .shihab_pill_btn--live::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  pointer-events: none;
+  background: #10b981;
+  animation: projLivePing 2.6s ease-out infinite;
+}
+
+body.shihab-home-v6 .shihab_project_grid:not(.is-visible) .shihab_pill_btn--live::before {
+  animation-play-state: paused;
+}
+
+/* Modal Circular Clip-Path Reveal + Panel Bounce + Slide Prev/Next */
+.shihab_modal_backdrop {
+  animation: pmReveal 0.8s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+}
+
+.shihab_modal_backdrop.is-closing {
+  animation: pmUnreveal 0.34s cubic-bezier(0.6, 0, 0.4, 1) forwards;
+}
+
+.shihab_pm_panel {
+  animation: pmIn 0.65s cubic-bezier(0.2, 0.9, 0.3, 1.05) 0.1s both;
+}
+
+.shihab_pm_panel.is-closing {
+  animation: pmOut 0.3s forwards;
+}
+
+#shihab_pm_slot.is-dir-next {
+  animation: pmSlideNext 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+#shihab_pm_slot.is-dir-prev {
+  animation: pmSlidePrev 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.shihab_pm_banner_cat {
+  animation: pmRise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.32s backwards;
+}
+
+.shihab_pm_body > * {
+  animation: pmRise 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+.shihab_pm_body > :nth-child(1) { animation-delay: 0.18s; }
+.shihab_pm_body > :nth-child(2) { animation-delay: 0.25s; }
+.shihab_pm_body > :nth-child(3) { animation-delay: 0.32s; }
+.shihab_pm_body > :nth-child(4) { animation-delay: 0.39s; }
+.shihab_pm_body > :nth-child(5) { animation-delay: 0.46s; }
+.shihab_pm_body > :nth-child(6) { animation-delay: 0.53s; }
+.shihab_pm_body > :nth-child(7) { animation-delay: 0.6s; }
+
+.shihab_pm_live_chip i {
+  animation: projLivePing 1.8s ease-out infinite;
+}
+
+.shihab_pm_iconbtn--close:hover {
+  transform: rotate(90deg) scale(1.12);
+  background: #ef4444 !important;
+  color: #ffffff !important;
+}
+
+
+/* ==========================================================================
+   14. LIVE WEB TOOLS CHOREOGRAPHY (#tools — Publications Slot + 3D Helix)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_pub_grid:not(.is-visible) .shihab_pub_card {
+  opacity: 0;
+  transform: translateY(40px) scale(0.97);
+}
+
+body.shihab-home-v6 .shihab_pub_grid.is-visible .shihab_pub_card {
+  animation: pubCardIn 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 0.08s + 0.08s) both;
+}
+
+body.shihab-home-v6 .shihab_pub_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--tc, var(--accent)) 14%, transparent), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+}
+
+body.shihab-home-v6 .shihab_pub_card:hover::after {
+  animation: pubSheen 1s ease;
+}
+
+body.shihab-home-v6 .shihab_pub_idx {
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.shihab-home-v6 .shihab_pub_card:hover .shihab_pub_idx {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+
+/* ==========================================================================
+   15. CERTIFICATIONS CHOREOGRAPHY (#certifications)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_cert_grid {
+  perspective: 1200px;
+}
+
+body.shihab-home-v6 .shihab_cert_grid:not(.is-visible) .shihab_cert_card {
+  opacity: 0;
+}
+
+body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_card {
+  animation: certIn 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 0.11s) backwards;
+}
+
+body.shihab-home-v6 .shihab_cert_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+}
+
+html.dark body.shihab-home-v6 .shihab_cert_card::after {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.09), transparent);
+}
+
+body.shihab-home-v6 .shihab_cert_card:hover::after {
+  opacity: 1;
+  animation: projShine 1.1s ease;
+}
+
+body.shihab-home-v6 .shihab_cert_ring {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 275deg, var(--accent2) 325deg, var(--accent) 348deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 4.5s linear infinite;
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  body.shihab-home-v6 .shihab_cert_card:hover .shihab_cert_ring {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+body.shihab-home-v6 .shihab_cert_seal {
+  transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+}
+
+body.shihab-home-v6 .shihab_cert_card:hover .shihab_cert_seal {
+  transform: rotate(360deg) scale(1.12);
+}
+
+body.shihab-home-v6 .shihab_cert_icon {
+  animation: certFloat 5s ease-in-out calc(var(--i, 0) * -0.8s) infinite;
+}
+
+body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_icon img,
+body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_icon svg {
+  animation: certIconPop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 0.11s + 0.35s) backwards;
+}
+
+body.shihab-home-v6 .shihab_cert_icon_pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1.5px solid var(--cc, var(--accent));
+  opacity: 0;
+  pointer-events: none;
+  animation: certPulse 3.6s ease-out calc(var(--i, 0) * -0.6s) infinite;
+}
+
+body.shihab-home-v6 .shihab_cert_grid:not(.is-visible) .shihab_cert_icon,
+body.shihab-home-v6 .shihab_cert_grid:not(.is-visible) .shihab_cert_icon_pulse,
+body.shihab-home-v6 .shihab_cert_grid:not(.is-visible) .shihab_cert_ring {
+  animation-play-state: paused;
+}
+
+
+/* ==========================================================================
+   16. CONTACT CHOREOGRAPHY (#contact)
+   ========================================================================== */
+body.shihab-home-v6 .shihab_ct_left_title {
+  background: linear-gradient(100deg, var(--text) 0%, var(--text) 35%, var(--accent2) 50%, var(--accent) 60%, var(--text) 75%, var(--text) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: ctGrad 7s linear infinite;
+}
+
+body.shihab-home-v6 .shihab_contact_grid > div:first-child.is-visible .shihab_ct_card {
+  animation: contactInL 0.75s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--i, 0) * 90ms + 0.18s) backwards;
+}
+
+body.shihab-home-v6 .shihab_contact_grid > div:last-child.is-visible .shihab_ct_form_card {
+  animation: contactInR 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.18s backwards;
+}
+
+body.shihab-home-v6 .shihab_contact_grid > div:last-child.is-visible .shihab_cf_field,
+body.shihab-home-v6 .shihab_contact_grid > div:last-child.is-visible #shihab_cf_submit {
+  animation: contactInUp 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--f, 0) * 0.1s + 0.45s) backwards;
+}
+
+body.shihab-home-v6 .shihab_ct_card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--cc, var(--accent)) 18%, transparent), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+}
+
+body.shihab-home-v6 .shihab_ct_card:hover::after {
+  animation: contactSheen 0.9s ease;
+}
+
+body.shihab-home-v6 .shihab_cc_ring {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  padding: 1.5px;
+  pointer-events: none;
+  background: conic-gradient(from var(--sa), transparent 0deg, transparent 285deg, var(--cc, var(--accent)) 340deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: serviceOrbit 4s linear infinite;
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  body.shihab-home-v6 .shihab_ct_card:hover .shihab_cc_ring {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+body.shihab-home-v6 .shihab_ct_icon {
+  position: relative;
+}
+
+body.shihab-home-v6 .shihab_ct_icon::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  border: 2px solid var(--cc, var(--accent));
+  opacity: 0;
+  pointer-events: none;
+  animation: ccPulse 3.4s ease-out calc(var(--i, 0) * -0.8s) infinite;
+}
+
+body.shihab-home-v6 .shihab_contact_grid > div:first-child:not(.is-visible) .shihab_ct_icon::after {
+  animation-play-state: paused;
+}
+
+body.shihab-home-v6 .shihab_cf_progress > span {
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent3));
+  background-size: 200% 100%;
+  animation: ctGrad 3s linear infinite;
+}
+
+body.shihab-home-v6 .shihab_cf_field {
+  position: relative;
+}
+
+body.shihab-home-v6 .shihab_cf_field::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 12px;
+  right: 12px;
+  height: 2px;
+  border-radius: 2px;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent3));
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body.shihab-home-v6 .shihab_cf_field:focus-within::after {
+  transform: scaleX(1);
+}
+
+body.shihab-home-v6 .shihab_cf_field.is-invalid .shihab_input {
+  animation: cfShake 0.45s ease;
+}
+
+body.shihab-home-v6 #shihab_cf_submit {
+  position: relative;
+  overflow: hidden;
+}
+
+body.shihab-home-v6 #shihab_cf_submit::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.38) 50%, transparent 65%);
+  transform: translateX(-130%);
+  animation: cfSheen 4.2s ease-in-out 1.5s infinite;
+}
+
+body.shihab-home-v6 #shihab_cf_submit:hover::before {
+  animation-duration: 1.6s;
+}
+
+body.shihab-home-v6 #shihab_cf_submit svg {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+body.shihab-home-v6 #shihab_cf_submit:hover svg {
+  transform: translate(3px, -3px) rotate(8deg);
+}
+
+body.shihab-home-v6 #shihab_cf_submit.is-sent {
+  background: #15803d !important;
+  box-shadow: 0 8px 30px rgba(21, 128, 61, 0.45);
+}
+
+body.shihab-home-v6 #shihab_cf_submit.is-sent svg {
+  animation: cfPlane 0.9s cubic-bezier(0.5, 0, 0.3, 1);
+}
+
+body.shihab-home-v6 .shihab_cf_burst i {
+  animation: cfConfetti 1.1s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+
+/* ==========================================================================
+   17. STRICT PREFERS-REDUCED-MOTION & TOUCH SAFEGUARDS
+   ========================================================================== */
+@media (hover: none) {
+  body.shihab-home-v6 .shihab_svc_card,
+  body.shihab-home-v6 .shihab_cert_card,
+  body.shihab-home-v6 .shihab_edu_card,
+  body.shihab-home-v6 .shihab_project_card,
+  body.shihab-home-v6 .shihab_exp_card {
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  body.shihab-home-v6 .shihab_hero_name,
+  body.shihab-home-v6 .shihab_ct_left_title {
+    background: none !important;
+    -webkit-text-fill-color: CanvasText !important;
+    color: CanvasText !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.shihab-home-v6,
+  body.shihab-home-v6 *,
+  body.shihab-home-v6 *::before,
+  body.shihab-home-v6 *::after,
+  .anim-picker,
+  .anim-picker *,
+  .anim-dd *,
+  .anim-dd__menu,
+  .anim-dd__menu *,
+  .cyber-xhair__dash,
+  .shihab_modal_backdrop,
+  .shihab_pm_panel,
+  #shihab_pm_slot {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+
+  body.shihab-home-v6 .shihab_reveal,
+  body.shihab-home-v6 .shihab_svc_card,
+  body.shihab-home-v6 .shihab_skill_tile,
+  body.shihab-home-v6 .shihab_project_card,
+  body.shihab-home-v6 .shihab_pub_card,
+  body.shihab-home-v6 .shihab_cert_card,
+  body.shihab-home-v6 .shihab_edu_dot,
+  body.shihab-home-v6 .shihab_exp_dot {
+    opacity: 1 !important;
+    transform: none !important;
+    scale: 1 !important;
+    filter: none !important;
+  }
+
+  body.shihab-home-v6 .shihab_edu_connector,
+  body.shihab-home-v6 .shihab_exp_connector,
+  body.shihab-home-v6 .shihab_exp_bullets li::after {
+    transform: none !important;
+  }
+
+  body.shihab-home-v6 .shihab_ct_left_title {
+    color: var(--text);
+    background: none;
+  }
+
+  html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_inner img {
+    clip-path: none !important;
+  }
+
+  html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_hero_avatar_inner::after {
+    display: none;
+  }
+}

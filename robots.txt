@@ -1,6 +1,12 @@
+# AI & Search Crawler Policy — https://sshihabb007.github.io/
+# LLM Context Summary: https://sshihabb007.github.io/llms.txt
+# LLM Full Context:    https://sshihabb007.github.io/llms-full.txt
+
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes
 Allow: /
 Disallow: /asset/shihabCV.pdf
+Disallow: /components/
 Disallow: /DESIGN.md
 Disallow: /*/README.md
 Disallow: /universal-downloader/cloudflare-worker.js

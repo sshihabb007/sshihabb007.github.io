@@ -84,12 +84,31 @@ body {
   }
 }
 
+/* Reserve navbar & footer space before async component injection to prevent CLS across all pages */
+#site-header {
+  min-height: 73px;
+}
+
+#site-footer {
+  min-height: 192px;
+}
+
+@media (max-width: 768px) {
+  #site-header {
+    min-height: 116px;
+  }
+  body.shihab-home-v6 #site-header {
+    min-height: 120px;
+  }
+}
+
 /* Navbar */
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 16px 32px;
+  min-height: 73px;
   background-color: var(--bg-dark);
   border-bottom: 1px solid var(--border-color);
   position: sticky;
@@ -1174,10 +1193,11 @@ button {
   position: fixed;
   top: 0;
   left: 0;
-  transform: translate(-50%, -50%);
+  transform: translate3d(-100px, -100px, 0) translate(-50%, -50%);
   border-radius: 50%;
   z-index: 99999;
   pointer-events: none;
+  will-change: transform;
   /* Crucial: clicks pass through these divs */
 }
 
@@ -1192,8 +1212,8 @@ button {
   width: 34px;
   height: 34px;
   border: 2px solid var(--cursor-color);
-  /* Add left and top to transition for the lag effect when using left/top in JS */
-  transition: transform 0.15s ease-out, left 0.15s ease-out, top 0.15s ease-out, background-color 0.15s ease-out;
+  /* Compositor-only transform & background transition (zero left/top layout thrash) */
+  transition: background-color 0.15s ease-out;
 }
 
 .back-to-top {

@@ -8,6 +8,7 @@
     <meta name="description"
         content="Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units. Free private tool by Mehedi Hasan Shihab.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/bmi-calculator/">
     <meta property="og:type" content="website">
@@ -59,6 +60,34 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab",
+          "publisher": {
+            "@id": "https://sshihabb007.github.io/#person"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sshihabb007.github.io/bmi-calculator/#webpage",
+          "url": "https://sshihabb007.github.io/bmi-calculator/",
+          "name": "BMI Calculator Online | Body Mass Index & Ideal Weight",
+          "description": "Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units.",
+          "inLanguage": "en",
+          "dateModified": "2026-12-11",
+          "isPartOf": {
+            "@id": "https://sshihabb007.github.io/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://sshihabb007.github.io/bmi-calculator/#app"
+          },
+          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+        },
+        {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/bmi-calculator/#app",
           "name": "BMI Calculator Pro",
@@ -68,30 +97,67 @@
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
-          "author": { "@id": "https://sshihabb007.github.io/#person" },
-          "creator": { "@id": "https://sshihabb007.github.io/#person" }
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/OnlineOnly"
+          },
+          "isPartOf": {
+            "@id": "https://sshihabb007.github.io/#website"
+          },
+          "author": {
+            "@id": "https://sshihabb007.github.io/#person"
+          },
+          "image": "https://sshihabb007.github.io/asset/og-card.jpg",
+          "inLanguage": "en",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": {
+            "@id": "https://sshihabb007.github.io/bmi-calculator/#webpage"
+          }
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
-            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
-            { "@type": "ListItem", "position": 3, "name": "BMI Calculator Pro", "item": "https://sshihabb007.github.io/bmi-calculator/" }
-          ]
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sshihabb007.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Tools",
+              "item": "https://sshihabb007.github.io/tools/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "BMI Calculator Pro",
+              "item": "https://sshihabb007.github.io/bmi-calculator/"
+            }
+          ],
+          "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb"
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
-          "url": "https://sshihabb007.github.io/"
+          "url": "https://sshihabb007.github.io/",
+          "sameAs": [
+            "https://www.linkedin.com/in/mehedi-hasan-shihab",
+            "https://github.com/sshihabb007",
+            "https://www.facebook.com/sshihabb007/",
+            "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+          ]
         }
       ]
     }
     </script>
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css?v=2.9">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -181,7 +247,19 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Navbar -->
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <noscript>
+            <nav class="navbar" aria-label="Primary navigation">
+                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
+                <div class="nav-links">
+                    <a href="../">Home</a>
+                    <a href="../front/projects">Notable Projects</a>
+                    <a href="../tools/">Tools</a>
+                    <a href="../front/contact">Contact Me</a>
+                </div>
+            </nav>
+        </noscript>
+    </div>
 
     <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-12">
         <div class="text-center mb-12">
@@ -353,14 +431,21 @@
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <noscript>
+            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
+                <p><a href="../">Home</a> · <a href="../tools/">All Tools (15)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/contact">Contact Me</a></p>
+                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
+            </footer>
+        </noscript>
+    </div>
 
     <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
 
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
+    <script src="../js/load-components.js?v=2.9"></script>
+    <script src="../js/theme.js?v=2.9"></script>
     <script src="../js/shihab-security.js"></script>
 
     <script>

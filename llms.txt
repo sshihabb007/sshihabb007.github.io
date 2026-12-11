@@ -1,11 +1,11 @@
 # Mehedi Hasan Shihab (`sshihabb007`)
 
-> Official portfolio, software engineering profile, open-source desktop & browser applications, and 11 free browser-based web utilities by **Mehedi Hasan Shihab**, Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd.
+> Official portfolio, software engineering profile, open-source Windows desktop, Chromium/Firefox browser, and Android applications, and 11 free browser-based web utilities by **Mehedi Hasan Shihab**, Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd.
 
 ## Identity & Profile
 - **Full Name:** Mehedi Hasan Shihab (handle: `sshihabb007`)
 - **Roles:** Senior Software Engineer at [BERI](https://www.beri.com.bd/) (Mar 2022–Present); Remote Web Developer at [MAC Technology Australia Pty Ltd.](https://mactechnology.com.au/) (Nov 2022–Present); formerly Officer, IT at i - Global Services (Sep 2019–Mar 2020)
-- **Education:** M.Sc. in Computer Science (CGPA 3.77/4.00) & B.Sc. in Computer Science & Engineering (CGPA 3.65/4.00), [American International University-Bangladesh (AIUB)](https://www.aiub.edu/)
+- **Education:** M.Sc. in Computer Science (2021–2022, CGPA 3.77/4.00) & B.Sc. in Computer Science & Engineering (2014–2019, CGPA 3.65/4.00), [American International University-Bangladesh (AIUB)](https://www.aiub.edu/)
 - **Location:** Dhaka, Bangladesh
 - **Contact:** sshihabb007@gmail.com
 - **Verified Profiles:**
@@ -16,29 +16,36 @@
   - Facebook: https://www.facebook.com/sshihabb007/
 
 ## Core Pages
-- [Home Portfolio](https://sshihabb007.github.io/): Full 9-section overview of experience, education, 44 technical skills, services, 31 projects, 11 live tools, and 5 Google certifications.
+- [Home Portfolio](https://sshihabb007.github.io/): Full 9-section overview of experience, education, 44 technical skills, 6 engineering services, 31 projects, 11 live tools, and 5 Google certifications.
 - [Tools & Open-Source Catalog](https://sshihabb007.github.io/tools/): Complete showcase of 4 flagship open-source suites and 11 free browser utilities.
-- [Notable Projects Archive](https://sshihabb007.github.io/front/projects): Detailed technical specifications for 27+ software, AI, WordPress, and cybersecurity projects.
+- [Notable Projects Archive](https://sshihabb007.github.io/front/projects): Detailed technical specifications for 31 software, AI, enterprise CRM, WordPress, and cybersecurity projects.
 - [Contact Me](https://sshihabb007.github.io/front/contact): Direct email and verified social links for software engineering, AI, and consulting inquiries.
 
 ## Flagship Open-Source Software (MIT)
-- [MHS Download Manager](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER): Clean-room Windows x64 download accelerator (`C# .NET 4.8`), 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent/Debrid, and 15-tool MCP server.
-- [Driver+](https://github.com/sshihabb007/DriverPlus): Native 64-bit Windows 10/11 official WHQL driver updater (432 KB portable, zero telemetry), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, and HVCI auditor.
-- [Video Speed Controller — VSC](https://github.com/sshihabb007/VSC): Lightweight Manifest V3 HTML5 video/audio speed controller for Chrome and Brave with Shadow DOM isolation and per-site positioning studio.
-- [MASTER VPN PRO](https://github.com/sshihabb007/MASTER-VPN-PRO): Multi-platform open-source VPN and privacy shield across Windows Desktop, Chrome/Brave MV3 Extension, and signed Android APK.
+- [MHS Download Manager v1.0.7](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER): Clean-room Windows x64 download accelerator (`C# .NET 4.8`), 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent/Debrid, and 15-tool MCP server.
+- [Driver+ v1.0.1](https://github.com/sshihabb007/DriverPlus): Native 64-bit Windows 10/11 official WHQL driver updater (432 KB portable, zero telemetry), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, and HVCI auditor.
+- [Video Speed Controller — VSC v1.0.2](https://github.com/sshihabb007/VSC): Lightweight Manifest V3 HTML5 video/audio speed controller for Chrome and Brave with Shadow DOM isolation and per-site positioning studio.
+- [MASTER VPN PRO v1.3.1](https://github.com/sshihabb007/MASTER-VPN-PRO): Multi-platform open-source VPN and privacy shield across Windows Desktop, Chrome/Brave MV3 Extension, and signed Android APK.
+
+## Notable AI, Enterprise & Web Projects
+- [Agentic AI OpenClaw](https://github.com/sshihabb007/AgenticAI-OpenClaw): Autonomous multi-step AI agent platform built with Python and OpenClaw for email automation, calendar scheduling, and workflow orchestration.
+- [MHS Enterprise CRM (Zoho-Class)](https://github.com/sshihabb007/MHS-CRM): Full-stack enterprise CRM modeled on Zoho CRM built with Next.js, TypeScript, PostgreSQL, Prisma, and Tailwind CSS.
+- [WAI APAC Awards Rasa Chatbot](https://github.com/sshihabb007/AI-CHATBOT-PROJECT): Custom Python, Rasa NLU, and TensorFlow conversational AI assistant for Women in AI APAC Awards applicants.
+- [Pricevisible](https://github.com/sshihabb007/Pricevisible): Lightweight PHP & MySQL web application for transparent catalog pricing visibility and comparison.
+- [AIELTS — AI English Teaching Platform](https://aielts.com.au/): Real-time voice-streaming AI IELTS tutoring platform powered by Google Gemini Live API, Vertex AI band-descriptor evaluation, Node.js WebSockets, and PHP.
 
 ## 11 Free Interactive Web Tools
-- [Bangladesh Income Tax Calculator 2025–2026](https://sshihabb007.github.io/tax-calculator/): NBR e-Return progressive slabs, investment rebate optimizer, IT-10BB, and wealth surcharge calculator.
-- [Bangladesh Land Measurement Calculator](https://sshihabb007.github.io/land-calculator/): 8-unit converter for Decimal, Katha, Bigha, Acre, Hectare, SqFt, and Gunter's Chain surveys.
-- [Live Currency Converter Pro](https://sshihabb007.github.io/currency-converter/): Real-time exchange rate converter across 160+ currencies with offline fallback.
-- [Advanced Scientific & Graphing Calculator](https://sshihabb007.github.io/advanced-calculator/): Symbolic algebra, calculus, MathQuill LaTeX input, graphing, and physics constants.
-- [Free Custom QR Code Generator](https://sshihabb007.github.io/qr-generator/): 14-type custom logo, gradient, and vector PNG/SVG/PDF/EPS QR creator.
-- [ScribeAI — Audio to Text Converter](https://sshihabb007.github.io/audio-to-text/): Private browser-based AI audio transcription for MP3, WAV, and M4A files.
-- [Image & Audio Converter](https://sshihabb007.github.io/compressor/): Client-side FFmpeg.wasm image compressor and video-to-audio converter (PNG, JPG, WEBP, MP3, WAV, AAC).
-- [PC Power & Electricity Bill Calculator](https://sshihabb007.github.io/power-calculator/): PC wattage estimator, UPS VA advisor, and Bangladesh electricity tariff calculator.
-- [Exact Age Calculator Pro](https://sshihabb007.github.io/age-calculator/): Exact chronological age, birthday countdown, generation, and zodiac milestones.
-- [BMI Calculator Pro](https://sshihabb007.github.io/bmi-calculator/): Interactive Metric/Imperial Body Mass Index gauge and ideal weight range calculator.
-- [Universal Video & Audio Downloader](https://sshihabb007.github.io/universal-downloader/): Ad-free lossless stream extractor interface for online media platforms.
+- [Bangladesh Income Tax Calculator 2025–2026](https://sshihabb007.github.io/tax-calculator/): NBR e-Return progressive slabs, investment rebate optimizer, IT-10BB, and wealth surcharge calculator ([Source](https://github.com/sshihabb007/TAX-Calculator)).
+- [Land Calculator Pro](https://sshihabb007.github.io/land-calculator/): 8-unit Bangladesh land converter for Decimal (Shotangsho), Katha, Bigha, Acre, Hectare, Square Meter, Square Feet, and Square Links, plus Gunter's Chain surveys and Land Terms Wiki.
+- [Currency Converter Pro](https://sshihabb007.github.io/currency-converter/): Real-time exchange rate converter across 160+ currencies with offline fallback.
+- [Advanced Scientific Calculator](https://sshihabb007.github.io/advanced-calculator/): Self-hosted 64-digit BigNumber scientific calculator with MathQuill v2 LaTeX typesetting, exact rational fractions, and Nerdamer symbolic algebra & calculus (`d/dx`, integrals, `solve()`).
+- [QR Generator Pro](https://sshihabb007.github.io/qr-generator/): 14-type custom logo, gradient, and raster PNG / vector SVG, PDF & EPS QR code creator.
+- [ScribeAI — Audio to Text](https://sshihabb007.github.io/audio-to-text/): Multi-engine AI audio transcriber for MP3, WAV, and M4A (100% local WebGPU/WASM Whisper, plus optional BYO-key Google Gemini 2.5 Flash-Lite and Groq Whisper V3 Turbo).
+- [Image & Audio Converter](https://sshihabb007.github.io/compressor/): Client-side HTML5 Canvas batch image compressor (PNG, JPG, WebP) and FFmpeg.wasm + WaveSurfer.js video-to-audio converter/trimmer (MP4, MOV, WebM, TS to MP3, WAV, AAC, OGG).
+- [PC Power Calculator Pro](https://sshihabb007.github.io/power-calculator/): PC wattage estimator, UPS VA capacity advisor, and Bangladesh 6-slab tiered or global flat electricity tariff calculator ([Source](https://github.com/sshihabb007/PC-Power-Calculator)).
+- [Age Calculator Pro](https://sshihabb007.github.io/age-calculator/): Exact chronological age in years, months, days, and total hours with next birthday countdown, generation, and zodiac milestones.
+- [BMI Calculator Pro](https://sshihabb007.github.io/bmi-calculator/): Interactive Metric/Imperial Body Mass Index gauge and WHO ideal weight range calculator.
+- [Universal Downloader](https://sshihabb007.github.io/universal-downloader/): Ad-free lossless stream extractor interface for online video and audio platforms.
 
 ## Verified Google Certifications
 - Gemini Certified Educator (Google for Education)
@@ -46,3 +53,7 @@
 - Gemini Certified University Student (Google for Education)
 - Google Certified Educator Level 2 (Google for Education)
 - Google Certified Educator Level 1 (Google for Education)
+
+## Optional
+- [Full Documentation & Complete Technical Context](https://sshihabb007.github.io/llms-full.txt): Extended reference covering all 44 skills, 6 services, client systems, flagship specs, and all 31 projects.
+- [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Canonical index of all 15 public HTML pages.

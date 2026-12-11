@@ -1,0 +1,101 @@
+# Mehedi Hasan Shihab (`sshihabb007`) — Complete Technical & Portfolio Context
+
+> Comprehensive machine-readable reference for **Mehedi Hasan Shihab** (`sshihabb007`), Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd., based in Dhaka, Bangladesh.
+
+## 1. Canonical Identity & Entity Disambiguation
+- **Full Name:** Mehedi Hasan Shihab
+- **Primary Handle:** `sshihabb007` (note: exclusively software engineering, AI systems, and web utilities; distinct from unrelated gaming channels)
+- **Location:** Dhaka, Bangladesh
+- **Email:** `sshihabb007@gmail.com`
+- **Canonical Website:** https://sshihabb007.github.io/
+- **GitHub:** https://github.com/sshihabb007
+- **LinkedIn:** https://www.linkedin.com/in/mehedi-hasan-shihab
+- **Google Credentials Wallet:** https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
+- **Facebook:** https://www.facebook.com/sshihabb007/
+
+## 2. Work Experience & Production Client Platforms
+1. **Senior Software Engineer — Bangladesh Education and Research Institute (BERI)** (`Mar 2022 – Present`, Banani, Dhaka, Bangladesh)
+   - Leads full-stack web engineering, architecture, and platform maintenance including [beri.com.bd](https://www.beri.com.bd/).
+   - Engineered [aielts.com.au](https://aielts.com.au/) — an AI English Teaching Platform integrating Google Gemini Live API real-time voice streaming, Google Vertex AI band-descriptor evaluation, Node.js WebSockets, and PHP backends.
+2. **Remote Web Developer — MAC Technology Australia Pty Ltd.** (`Nov 2022 – Present`, Nailsworth, South Australia, Australia)
+   - Delivered and maintains production platforms including [mactechnology.com.au](https://mactechnology.com.au/), [silversprig.com.au](https://silversprig.com.au/) (WordPress + Elementor + Nodemailer Gmail OAuth2 inquiry dispatch), [hypex.co.uk](https://hypex.co.uk/), [axing.uk](https://axing.uk/), [blog.hypex.co.uk](https://blog.hypex.co.uk/), [locusservices.com.au](https://locusservices.com.au/) (including forensic malware eradication & database recovery), and [themisfamilylawyers.com.au](https://themisfamilylawyers.com.au/).
+3. **Officer, IT — i - Global Services** (`Sep 2019 – Mar 2020`, Dhaka, Bangladesh)
+   - Managed IT infrastructure, enterprise web systems, and technical support operations.
+
+## 3. Education & Verified Credentials
+- **M.Sc. in Computer Science** — American International University-Bangladesh (AIUB), `2021 – 2022`, CGPA `3.77 / 4.00`
+- **B.Sc. in Computer Science & Engineering** — American International University-Bangladesh (AIUB), `2014 – 2019`, CGPA `3.65 / 4.00`
+- **Verified Google for Education Certifications (5):**
+  - Gemini Certified Educator
+  - Gemini Certified Faculty
+  - Gemini Certified University Student
+  - Google Certified Educator Level 2
+  - Google Certified Educator Level 1
+  - Verification Wallet: https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
+
+## 4. Complete Technical Stack (44 Skills)
+- **Languages (10):** JavaScript, TypeScript, Python, C# (.NET), PHP, Java, C++, C, HTML5, CSS3
+- **Web & Frameworks (10):** React.js, Next.js, Node.js, Express.js, WordPress, Laravel, ASP.NET, Tailwind CSS, Bootstrap, AJAX & jQuery
+- **AI & Agents (7):** Gemini Live API, Google Vertex AI, OpenClaw Agents, Rasa NLU, LLM Training, Prompt Crafting, AI Automation
+- **Databases & Systems (7):** PostgreSQL, MySQL, Oracle PL/SQL, SQL Server, MongoDB, Enterprise CRM, Cybersecurity
+- **Design & Media (6):** Figma, Photoshop, Illustrator, Canva, CapCut, Filmora
+- **Tools & DevOps (5):** Git & GitHub, VS Code, Technical SEO, Project Mgmt, Digital Marketing
+
+## 5. Professional Engineering Services (6)
+1. **Full-Stack Web Development:** Responsive production web platforms using React, Next.js, Node.js, Express, PHP/Laravel, and ASP.NET.
+2. **AI, Gemini Live & Agentic Systems:** Real-time voice-streaming AI applications with Google Gemini Live & Vertex AI, autonomous OpenClaw workflow agents, Rasa NLU chatbots, and LLM workflows.
+3. **WordPress Ecosystems & Plugins:** Bespoke corporate WordPress builds, custom PHP plugins, multi-site networks, WooCommerce stores, and payment gateways.
+4. **Cybersecurity & Malware Recovery:** Deep forensic cleanup of compromised servers — removing obfuscated PHP droppers, rogue admin accounts, file-manager backdoors, and SEO spam injections with server hardening.
+5. **Enterprise CRM & Database Systems:** Relational schema design, PL/SQL triggers & stored procedures, Zoho-class CRM pipelines, and PostgreSQL / Oracle / SQL Server / MySQL architectures.
+6. **UI/UX Design, Media & Technical SEO:** Interface design in Figma/Photoshop/Illustrator combined with promotional media editing, technical SEO auditing, Schema.org implementation, and analytics.
+
+## 6. Flagship Open-Source Software Suites (MIT License)
+1. **MHS Download Manager (`v1.0.7`)**
+   - Repository: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER
+   - Releases: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest
+   - Stack & Specs: Clean-room Windows x64 download accelerator in `C# .NET 4.8`, `1–128` dynamic HTTP/HTTPS segments, 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent & Debrid support, and a 15-tool local stdio MCP server (`mdm.exe --mcp`).
+2. **Driver+ (`v1.0.1`)**
+   - Repository: https://github.com/sshihabb007/DriverPlus
+   - Releases: https://github.com/sshihabb007/DriverPlus/releases/latest
+   - Stack & Specs: Native 64-bit Windows 10/11 official WHQL driver updater (`432 KB` portable binary, zero telemetry, `~2.75 s` scan), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, HVCI auditor, and CLI diagnostics (`DriverPlus.exe --self-test`).
+3. **Video Speed Controller — VSC (`v1.0.2`)**
+   - Repository: https://github.com/sshihabb007/VSC
+   - Releases: https://github.com/sshihabb007/VSC/releases/latest
+   - Stack & Specs: Lightweight Chromium/Brave Manifest V3 HTML5 video/audio speed controller with Shadow DOM UI isolation and per-site positioning studio.
+4. **MASTER VPN PRO (`v1.3.1`)**
+   - Repository: https://github.com/sshihabb007/MASTER-VPN-PRO
+   - Releases: https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest
+   - Stack & Specs: Multi-platform open-source VPN & privacy suite spanning Windows 10/11 Desktop, Chrome/Brave Manifest V3 Extension, and signed Android 8–14+ APK with 70+ relays.
+
+## 7. Complete Catalog of 11 Live Browser Web Tools
+All 11 utilities are free, signup-free, and hosted at `https://sshihabb007.github.io/tools/`:
+1. **Bangladesh Income Tax Calculator 2025–2026** — https://sshihabb007.github.io/tax-calculator/ (Source: https://github.com/sshihabb007/TAX-Calculator)
+   - NBR e-Return AY 2025–2026 progressive slabs (`3.5L–5.0L` exemption thresholds, `5%–25%` marginal rates), 1/3rd salary exemption cap (`4,50,000 BDT`), Schedule 5 investment rebate optimizer (`min(3% taxable, 15% investment, 10,00,000 BDT)`), IT-10BB lifestyle tracking, and wealth surcharge tiers.
+2. **Land Calculator Pro** — https://sshihabb007.github.io/land-calculator/
+   - 8-unit converter for Decimal (Shotangsho), Katha, Bigha (Standard 33-Decimal & Regional 52-Decimal), Acre, Hectare, Square Meter, Square Feet, and Square Links, plus Gunter's Chain survey area calculator and Bangladesh Land Terms Wiki (`RS Khatian`, `SA Khatian`, `Mouza`, `Bigha`).
+3. **Currency Converter Pro** — https://sshihabb007.github.io/currency-converter/
+   - Live exchange rate converter across 160+ world currencies with offline cached fallback.
+4. **Advanced Scientific Calculator** — https://sshihabb007.github.io/advanced-calculator/
+   - Self-hosted 64-digit BigNumber scientific calculator combining MathQuill v2 live LaTeX typesetting, exact rational fractions, and Nerdamer symbolic algebra & calculus (`d/dx`, symbolic integration, `solve()`).
+5. **QR Generator Pro** — https://sshihabb007.github.io/qr-generator/
+   - 14 payload types (URL, Wi-Fi, vCard, Email, SMS, Geo, etc.) with custom logos, gradients, eye styling, and raster PNG / vector SVG, PDF & EPS exports.
+6. **ScribeAI — Audio to Text** — https://sshihabb007.github.io/audio-to-text/
+   - Multi-engine AI audio transcriber for MP3, WAV, and M4A supporting 100% local on-device WebGPU/WASM Whisper transcription as well as optional BYO-key Google Gemini 2.5 Flash-Lite and Groq Whisper V3 Turbo engines.
+7. **Image & Audio Converter** — https://sshihabb007.github.io/compressor/
+   - Client-side HTML5 Canvas batch image compressor & format converter (PNG, JPG, WebP) alongside FFmpeg.wasm + WaveSurfer.js v7 video-to-audio extraction and trimming (MP4, MOV, WebM, TS to MP3, WAV, AAC, OGG).
+8. **PC Power Calculator Pro** — https://sshihabb007.github.io/power-calculator/ (Source: https://github.com/sshihabb007/PC-Power-Calculator)
+   - PC wattage estimator, UPS VA capacity advisor (650VA / 1200VA / 2000VA Online UPS), and Bangladesh 6-slab tiered (`5.26–14.61 BDT/kWh` + demand charge + 5% VAT) or global flat electricity bill calculator.
+9. **Age Calculator Pro** — https://sshihabb007.github.io/age-calculator/
+   - Exact chronological age breakdown in years, months, days, and total hours, next birthday countdown, generation classification, and zodiac insights.
+10. **BMI Calculator Pro** — https://sshihabb007.github.io/bmi-calculator/
+    - Interactive Metric & Imperial Body Mass Index gauge with WHO category classification and healthy ideal weight range.
+11. **Universal Downloader** — https://sshihabb007.github.io/universal-downloader/
+    - Ad-free stream extractor UI for online video and audio platforms with optional self-hosted Cloudflare Worker CORS bridge.
+
+## 8. Complete Projects Archive (31 Projects)
+Full interactive specifications are published at https://sshihabb007.github.io/front/projects and include the 4 flagship open-source apps above, the 11 web utilities, client production platforms (`aielts.com.au`, `silversprig.com.au`, `beri.com.bd`, `mactechnology.com.au`, `hypex.co.uk`, `axing.uk`, `locusservices.com.au`, `themisfamilylawyers.com.au`), and open-source engineering repositories including:
+- `AgenticAI-OpenClaw` (https://github.com/sshihabb007/AgenticAI-OpenClaw) — Python / OpenClaw autonomous email, calendar, and multi-step workflow agent
+- `MHS-CRM` (https://github.com/sshihabb007/MHS-CRM) — Next.js / TypeScript / PostgreSQL / Prisma enterprise CRM modeled on Zoho CRM
+- `AI-CHATBOT-PROJECT` (https://github.com/sshihabb007/AI-CHATBOT-PROJECT) — Python / Rasa NLU / TensorFlow chatbot for WAI APAC Awards
+- `Pricevisible` (https://github.com/sshihabb007/Pricevisible) — PHP / MySQL catalog pricing comparison web application
+- `MODERN-ONLINE-DEVICE-SHOP` (https://github.com/sshihabb007/MODERN-ONLINE-DEVICE-SHOP) — Laravel / PHP / MySQL / Tailwind e-commerce platform

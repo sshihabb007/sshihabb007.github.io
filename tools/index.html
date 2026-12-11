@@ -10,8 +10,10 @@
     <meta name="description"
         content="Browse 15 free tools by Mehedi Hasan Shihab: 4 open-source apps (MHS Download Manager, Driver+, VSC, MASTER VPN PRO) and 11 private browser web utilities.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/tools/">
+    <link rel="alternate" type="text/markdown" title="LLMs Context" href="https://sshihabb007.github.io/llms.txt">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
@@ -41,10 +43,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
+    <link rel="stylesheet" href="../css/style.css?v=2.9">
     <link rel="stylesheet" href="./tools.css?v=1.2">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
 
     <!-- Google Tag Manager -->
     <script>(function (w, d, s, l, i) {
@@ -71,38 +77,49 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab",
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
+        },
+        {
           "@type": "CollectionPage",
           "@id": "https://sshihabb007.github.io/tools/#webpage",
           "name": "Free Web Tools & Open-Source Apps — Mehedi Hasan Shihab",
           "url": "https://sshihabb007.github.io/tools/",
           "description": "Comprehensive catalog of 4 flagship open-source software projects and 11 interactive online web tools developed by Mehedi Hasan Shihab.",
+          "dateModified": "2026-12-11",
           "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/tools/#breadcrumb" },
+          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg",
           "author": { "@id": "https://sshihabb007.github.io/#person" },
           "inLanguage": "en",
           "mainEntity": {
             "@type": "ItemList",
             "numberOfItems": 15,
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "MHS Download Manager", "url": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER" },
-              { "@type": "ListItem", "position": 2, "name": "Driver+", "url": "https://github.com/sshihabb007/DriverPlus" },
-              { "@type": "ListItem", "position": 3, "name": "Video Speed Controller (VSC)", "url": "https://github.com/sshihabb007/VSC" },
-              { "@type": "ListItem", "position": 4, "name": "MASTER VPN PRO", "url": "https://github.com/sshihabb007/MASTER-VPN-PRO" },
-              { "@type": "ListItem", "position": 5, "name": "NBR Bangladesh e-Return Tax Tool", "url": "https://sshihabb007.github.io/tax-calculator/" },
-              { "@type": "ListItem", "position": 6, "name": "Land Calculator Pro", "url": "https://sshihabb007.github.io/land-calculator/" },
-              { "@type": "ListItem", "position": 7, "name": "Currency Converter Pro", "url": "https://sshihabb007.github.io/currency-converter/" },
-              { "@type": "ListItem", "position": 8, "name": "ScribeAI — Audio to Text", "url": "https://sshihabb007.github.io/audio-to-text/" },
-              { "@type": "ListItem", "position": 9, "name": "Image & Audio Converter", "url": "https://sshihabb007.github.io/compressor/" },
-              { "@type": "ListItem", "position": 10, "name": "Universal Downloader", "url": "https://sshihabb007.github.io/universal-downloader/" },
-              { "@type": "ListItem", "position": 11, "name": "Advanced Scientific Calculator", "url": "https://sshihabb007.github.io/advanced-calculator/" },
-              { "@type": "ListItem", "position": 12, "name": "PC Power Calculator Pro", "url": "https://sshihabb007.github.io/power-calculator/" },
-              { "@type": "ListItem", "position": 13, "name": "Age Calculator Pro", "url": "https://sshihabb007.github.io/age-calculator/" },
-              { "@type": "ListItem", "position": 14, "name": "BMI Calculator Pro", "url": "https://sshihabb007.github.io/bmi-calculator/" },
-              { "@type": "ListItem", "position": 15, "name": "QR Generator Pro", "url": "https://sshihabb007.github.io/qr-generator/" }
+              { "@type": "ListItem", "position": 1, "item": { "@type": ["SoftwareApplication", "SoftwareSourceCode"], "name": "MHS Download Manager", "softwareVersion": "1.0.7", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER", "codeRepository": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER", "downloadUrl": "https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest", "author": { "@id": "https://sshihabb007.github.io/#person" }, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": ["SoftwareApplication", "SoftwareSourceCode"], "name": "Driver+", "softwareVersion": "1.0.1", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "DriverApplication", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/sshihabb007/DriverPlus", "codeRepository": "https://github.com/sshihabb007/DriverPlus", "downloadUrl": "https://github.com/sshihabb007/DriverPlus/releases/latest", "author": { "@id": "https://sshihabb007.github.io/#person" }, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": ["SoftwareApplication", "SoftwareSourceCode"], "name": "Video Speed Controller (VSC)", "softwareVersion": "1.0.2", "operatingSystem": "Chrome, Brave", "applicationCategory": "BrowserApplication", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/sshihabb007/VSC", "codeRepository": "https://github.com/sshihabb007/VSC", "downloadUrl": "https://github.com/sshihabb007/VSC/releases/latest", "author": { "@id": "https://sshihabb007.github.io/#person" }, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 4, "item": { "@type": ["SoftwareApplication", "SoftwareSourceCode"], "name": "MASTER VPN PRO", "softwareVersion": "1.3.1", "operatingSystem": "Windows 10, Windows 11, Chrome, Brave, Android 8.0+", "applicationCategory": "SecurityApplication", "license": "https://opensource.org/licenses/MIT", "url": "https://github.com/sshihabb007/MASTER-VPN-PRO", "codeRepository": "https://github.com/sshihabb007/MASTER-VPN-PRO", "downloadUrl": "https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest", "author": { "@id": "https://sshihabb007.github.io/#person" }, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 5, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/tax-calculator/#app", "name": "Bangladesh Income Tax Calculator 2025-26", "url": "https://sshihabb007.github.io/tax-calculator/", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BDT" } } },
+              { "@type": "ListItem", "position": 6, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/land-calculator/#app", "name": "Land Calculator Pro", "url": "https://sshihabb007.github.io/land-calculator/", "applicationCategory": "UtilitiesApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 7, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/currency-converter/#app", "name": "Currency Converter Pro", "url": "https://sshihabb007.github.io/currency-converter/", "applicationCategory": "FinanceApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 8, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/audio-to-text/#app", "name": "ScribeAI — Audio to Text", "url": "https://sshihabb007.github.io/audio-to-text/", "applicationCategory": "MultimediaApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 9, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/compressor/#app", "name": "Image & Audio Converter", "url": "https://sshihabb007.github.io/compressor/", "applicationCategory": "MultimediaApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 10, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/universal-downloader/#app", "name": "Universal Downloader", "url": "https://sshihabb007.github.io/universal-downloader/", "applicationCategory": "MultimediaApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 11, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/advanced-calculator/#app", "name": "Advanced Scientific Calculator", "url": "https://sshihabb007.github.io/advanced-calculator/", "applicationCategory": "EducationalApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 12, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/power-calculator/#app", "name": "PC Power Calculator Pro", "url": "https://sshihabb007.github.io/power-calculator/", "applicationCategory": "UtilitiesApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 13, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/age-calculator/#app", "name": "Age Calculator Pro", "url": "https://sshihabb007.github.io/age-calculator/", "applicationCategory": "UtilitiesApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 14, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/bmi-calculator/#app", "name": "BMI Calculator Pro", "url": "https://sshihabb007.github.io/bmi-calculator/", "applicationCategory": "HealthApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+              { "@type": "ListItem", "position": 15, "item": { "@type": "WebApplication", "@id": "https://sshihabb007.github.io/qr-generator/#app", "name": "QR Generator Pro", "url": "https://sshihabb007.github.io/qr-generator/", "applicationCategory": "UtilitiesApplication", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } }
             ]
           }
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/tools/#breadcrumb",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
             { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" }
@@ -112,7 +129,13 @@
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
-          "url": "https://sshihabb007.github.io/"
+          "url": "https://sshihabb007.github.io/",
+          "sameAs": [
+            "https://www.linkedin.com/in/mehedi-hasan-shihab",
+            "https://github.com/sshihabb007",
+            "https://www.facebook.com/sshihabb007/",
+            "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+          ]
         }
       ]
     }
@@ -128,7 +151,19 @@
     <a href="#shihab_tools_main" class="shihab_skip_link">Skip to tools catalog</a>
 
     <!-- Shared Navbar -->
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <noscript>
+            <nav class="navbar" aria-label="Primary navigation">
+                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
+                <div class="nav-links">
+                    <a href="../">Home</a>
+                    <a href="../front/projects">Notable Projects</a>
+                    <a href="../tools/" aria-current="page">Tools</a>
+                    <a href="../front/contact">Contact Me</a>
+                </div>
+            </nav>
+        </noscript>
+    </div>
 
     <!-- Page Header -->
     <header class="page-header shihab_tools_hero">
@@ -1100,16 +1135,23 @@
     </dialog>
 
     <!-- Shared Footer -->
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <noscript>
+            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
+                <p><a href="../">Home</a> · <a href="../tools/">All Tools (15)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/contact">Contact Me</a></p>
+                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
+            </footer>
+        </noscript>
+    </div>
 
     <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
 
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
-    <script src="../js/shihab-security.js"></script>
-    <script src="./tools.js?v=1.1"></script>
+    <script src="../js/load-components.js?v=2.9" defer></script>
+    <script src="../js/theme.js?v=2.9" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
+    <script src="./tools.js?v=1.2" defer></script>
 
     <script>
         if ('serviceWorker' in navigator) {

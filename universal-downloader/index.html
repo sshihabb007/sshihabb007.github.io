@@ -8,6 +8,7 @@
     <meta name="description"
           content="Extract original lossless video and audio streams from YouTube, Instagram Reels, TikTok, and X with zero ads. Free browser utility by Mehedi Hasan Shihab.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/universal-downloader/">
 
@@ -34,7 +35,7 @@
     <meta name="twitter:image:alt" content="Universal Video and Audio Downloader by Mehedi Hasan Shihab">
 
     <!-- Apple Web App Metas for PWA stand-alone compatibility -->
-    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Downloader Pro">
 
@@ -69,9 +70,37 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab",
+          "publisher": {
+            "@id": "https://sshihabb007.github.io/#person"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sshihabb007.github.io/universal-downloader/#webpage",
+          "url": "https://sshihabb007.github.io/universal-downloader/",
+          "name": "Universal Video & Audio Downloader | Lossless Extractor",
+          "description": "High-fidelity lossless video and audio stream extractor supporting YouTube, Instagram Reels, TikTok, Twitter/X, and Facebook streams.",
+          "inLanguage": "en",
+          "dateModified": "2026-12-11",
+          "isPartOf": {
+            "@id": "https://sshihabb007.github.io/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://sshihabb007.github.io/universal-downloader/#app"
+          },
+          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+        },
+        {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/universal-downloader/#app",
-          "name": "Universal Downloader Pro",
+          "name": "Universal Downloader",
           "alternateName": "Universal Lossless Media Extractor",
           "description": "High-fidelity lossless video and audio stream extractor supporting YouTube, Instagram Reels, TikTok, Twitter/X, and Facebook streams.",
           "url": "https://sshihabb007.github.io/universal-downloader/",
@@ -79,35 +108,72 @@
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
-          "author": { "@id": "https://sshihabb007.github.io/#person" },
-          "creator": { "@id": "https://sshihabb007.github.io/#person" }
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/OnlineOnly"
+          },
+          "isPartOf": {
+            "@id": "https://sshihabb007.github.io/#website"
+          },
+          "author": {
+            "@id": "https://sshihabb007.github.io/#person"
+          },
+          "image": "https://sshihabb007.github.io/asset/og-card.jpg",
+          "inLanguage": "en",
+          "dateModified": "2026-12-11",
+          "mainEntityOfPage": {
+            "@id": "https://sshihabb007.github.io/universal-downloader/#webpage"
+          }
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
-            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
-            { "@type": "ListItem", "position": 3, "name": "Universal Downloader Pro", "item": "https://sshihabb007.github.io/universal-downloader/" }
-          ]
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sshihabb007.github.io/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Tools",
+              "item": "https://sshihabb007.github.io/tools/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Universal Downloader",
+              "item": "https://sshihabb007.github.io/universal-downloader/"
+            }
+          ],
+          "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb"
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
-          "url": "https://sshihabb007.github.io/"
+          "url": "https://sshihabb007.github.io/",
+          "sameAs": [
+            "https://www.linkedin.com/in/mehedi-hasan-shihab",
+            "https://github.com/sshihabb007",
+            "https://www.facebook.com/sshihabb007/",
+            "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet"
+          ]
         }
       ]
     }
     </script>
 
     <!-- Global CSS -->
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
+    <link rel="stylesheet" href="../css/style.css?v=2.9">
     <!-- Local CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -133,7 +199,19 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Navbar -->
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <noscript>
+            <nav class="navbar" aria-label="Primary navigation">
+                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
+                <div class="nav-links">
+                    <a href="../">Home</a>
+                    <a href="../front/projects">Notable Projects</a>
+                    <a href="../tools/">Tools</a>
+                    <a href="../front/contact">Contact Me</a>
+                </div>
+            </nav>
+        </noscript>
+    </div>
 
     <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-8 items-center justify-center relative overflow-hidden">
         <!-- Glowing Hero Backgrounds complying with DESIGN.md section 3 -->
@@ -233,7 +311,7 @@
                 <!-- Cloudflare Worker Setup Hint (shown only on persistent failure) -->
                 <div id="mehedi_workerHint" class="hidden mt-4 rounded-2xl border p-4 text-xs" style="border-color: #f59e0b33; background-color: rgba(245,158,11,0.05);">
                     <p class="font-bold mb-2" style="color:#f59e0b;">⚠️ Why does this happen?</p>
-                    <p style="color: var(--text-muted); line-height: 1.6;">All public Cobalt servers block direct browser requests (CORS policy) and Instagram requires login. For a permanent fix, <a href="https://github.com/sshihabb007" target="_blank" style="color:var(--primary-color);">deploy a free Cloudflare Worker</a> as a personal CORS bridge — takes 2 minutes and is 100% free.</p>
+                    <p style="color: var(--text-muted); line-height: 1.6;">All public Cobalt servers block direct browser requests (CORS policy) and Instagram requires login. For a permanent fix, <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" style="color:var(--primary-color);">deploy a free Cloudflare Worker</a> as a personal CORS bridge — takes 2 minutes and is 100% free.</p>
                 </div>
 
             </div>
@@ -241,18 +319,25 @@
     </main>
 
     <!-- Footer -->
-    <div id="site-footer"></div>
+    <div id="site-footer" data-basepath="../">
+        <noscript>
+            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
+                <p><a href="../">Home</a> · <a href="../tools/">All Tools (15)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/contact">Contact Me</a></p>
+                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
+            </footer>
+        </noscript>
+    </div>
 
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
+    <script src="../js/load-components.js?v=2.9"></script>
+    <script src="../js/theme.js?v=2.9"></script>
     <script src="../js/shihab-security.js"></script>
 
     <!-- Local Downloader Script -->
     <script src="script.js"></script>
 
     <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
 
     <script>
         if ('serviceWorker' in navigator) {

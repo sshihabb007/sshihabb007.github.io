@@ -401,7 +401,11 @@
     if (!reduced) {
       window.addEventListener('scroll', schedule, { passive: true });
     }
-    window.addEventListener('resize', () => updateRail(true));
+    let eduResizeTimer = 0;
+    window.addEventListener('resize', () => {
+      clearTimeout(eduResizeTimer);
+      eduResizeTimer = setTimeout(() => updateRail(true), 120);
+    }, { passive: true });
   }
 
   /* ------------------------------------------------------------------------
@@ -453,11 +457,12 @@
       const list = currentCat === 'all' ? skills : skills.filter((s) => s.cat === currentCat);
       const frag = document.createDocumentFragment();
 
-      list.forEach((sk) => {
+      list.forEach((sk, idx) => {
         const tile = document.createElement('div');
         tile.className = 'shihab_skill_tile';
         tile.setAttribute('data-k', sk.id);
         tile.style.setProperty('--cat', sk.c || 'var(--primary-color)');
+        tile.style.setProperty('--d', String(Math.min(idx * 28, 700)));
 
         const iconCls = sk.invertDark ? 'shihab_skill_icon shihab_skill_icon--invert_dark' : 'shihab_skill_icon';
         const iconHtml =
@@ -618,7 +623,11 @@
     if (!reduced) {
       window.addEventListener('scroll', schedule, { passive: true });
     }
-    window.addEventListener('resize', () => updateRail(true));
+    let expResizeTimer = 0;
+    window.addEventListener('resize', () => {
+      clearTimeout(expResizeTimer);
+      expResizeTimer = setTimeout(() => updateRail(true), 120);
+    }, { passive: true });
   }
 
   /* ------------------------------------------------------------------------
@@ -784,6 +793,7 @@
                 </div>
               </div>
             </div>
+            <span id="shihab_pm_live" class="shihab_sr_only" aria-live="polite"></span>
             <div id="shihab_pm_slot">${renderModalBody(proj)}</div>
           </div>
         </div>
@@ -831,7 +841,16 @@
       const progress = document.getElementById('shihab_pm_progress_bar');
 
       if (counter) counter.textContent = `${shihab_pad2(nextIdx + 1)} / ${shihab_pad2(pool.length)}`;
-      if (slot) slot.innerHTML = renderModalBody(selectedProj);
+      const liveEl = document.getElementById('shihab_pm_live');
+      if (liveEl) liveEl.textContent = `${selectedProj.title}, project ${nextIdx + 1} of ${pool.length}`;
+      if (slot) {
+        slot.classList.remove('is-dir-next', 'is-dir-prev');
+        slot.innerHTML = renderModalBody(selectedProj);
+        if (!shihab_prefersReduced()) {
+          void slot.offsetWidth;
+          slot.classList.add(delta >= 0 ? 'is-dir-next' : 'is-dir-prev');
+        }
+      }
       if (panel) {
         panel.scrollTo({ top: 0 });
         if (!panel.contains(document.activeElement)) {
@@ -850,7 +869,9 @@
         unbindTrap = null;
       }
       const backdrop = document.getElementById('shihab_pm_backdrop');
+      const panel = document.getElementById('shihab_pm_panel');
       if (backdrop) backdrop.classList.add('is-closing');
+      if (panel) panel.classList.add('is-closing');
       const delay = shihab_prefersReduced() ? 0 : 340;
       closeTimer = window.setTimeout(() => {
         selectedProj = null;
@@ -873,11 +894,11 @@
     function renderGrid() {
       const list = getFiltered();
       gridEl.innerHTML = list
-        .map((proj) => {
+        .map((proj, pIdx) => {
           const shownTags = proj.tech.slice(0, 5);
           const extraCount = proj.tech.length - shownTags.length;
           return `
-            <article class="shihab_project_card" data-proj-id="${shihab_esc(proj.id)}">
+            <article class="shihab_project_card" data-proj-id="${shihab_esc(proj.id)}" style="--i:${pIdx};">
               <button type="button" class="shihab_proj_media" data-open-proj="${shihab_esc(proj.id)}" aria-label="View details for ${shihab_esc(proj.title)}" style="--pc:${shihab_esc(proj.c)};">
                 <div class="shihab_proj_dots" aria-hidden="true"></div>
                 <div class="shihab_proj_icon_box" style="--pc:${shihab_esc(proj.c)};">
@@ -894,8 +915,8 @@
                 <h3 class="shihab_proj_title"><span>${shihab_esc(proj.title)}</span></h3>
                 <p class="shihab_proj_desc">${shihab_esc(proj.desc)}</p>
                 <div class="shihab_proj_tags">
-                  ${shownTags.map((t) => `<span class="shihab_tech_badge">${shihab_esc(t)}</span>`).join('')}
-                  ${extraCount > 0 ? `<span class="shihab_tech_badge">+${extraCount}</span>` : ''}
+                  ${shownTags.map((t, bIdx) => `<span class="shihab_tech_badge" style="--b:${bIdx};">${shihab_esc(t)}</span>`).join('')}
+                  ${extraCount > 0 ? `<span class="shihab_tech_badge" style="--b:${shownTags.length};">+${extraCount}</span>` : ''}
                 </div>
                 <div class="shihab_proj_actions">
                   ${
@@ -1079,7 +1100,7 @@
       gridEl.innerHTML = list
         .map(
           (tool, idx) => `
-            <article class="shihab_card shihab_pub_card" style="--tc:${shihab_esc(tool.accent)};">
+            <article class="shihab_card shihab_pub_card" style="--tc:${shihab_esc(tool.accent)};--i:${idx};">
               <div class="shihab_pub_top">
                 <div class="shihab_pub_idx">${shihab_pad2(idx + 1)}</div>
                 <span class="shihab_pub_cat">${shihab_esc(tool.categoryLabel)}</span>
@@ -1205,10 +1226,17 @@
     function showAlert(kind, text) {
       if (!alertSlot) return;
       alertSlot.innerHTML = '';
+      [nameIn, emailIn, msgIn].forEach((inp) => {
+        if (!inp) return;
+        const base = inp === msgIn ? 'shihab_cf_char_count' : '';
+        if (base) inp.setAttribute('aria-describedby', base);
+        else inp.removeAttribute('aria-describedby');
+      });
       if (!kind) return;
       const box = document.createElement('div');
+      box.id = 'shihab_cf_alert_msg';
       box.className = `shihab_cf_alert ${kind === 'ok' ? 'shihab_cf_alert--ok' : 'shihab_cf_alert--warn'}`;
-      box.setAttribute('role', 'status');
+      box.setAttribute('role', kind === 'ok' ? 'status' : 'alert');
       box.textContent = text;
       alertSlot.appendChild(box);
     }
@@ -1288,9 +1316,16 @@
         } else {
           showAlert('warn', 'Please complete your name (2+ chars), a valid email, and a message (10+ characters).');
         }
-        if (!v.validName && nameIn) nameIn.focus();
-        else if (!v.validEmail && emailIn) emailIn.focus();
-        else if (!v.validMsg && msgIn) msgIn.focus();
+        if (!v.validName && nameIn) {
+          nameIn.setAttribute('aria-describedby', 'shihab_cf_alert_msg');
+          nameIn.focus();
+        } else if (!v.validEmail && emailIn) {
+          emailIn.setAttribute('aria-describedby', 'shihab_cf_alert_msg');
+          emailIn.focus();
+        } else if (!v.validMsg && msgIn) {
+          msgIn.setAttribute('aria-describedby', 'shihab_cf_char_count shihab_cf_alert_msg');
+          msgIn.focus();
+        }
         return;
       }
 
@@ -1298,9 +1333,19 @@
       const body = encodeURIComponent(`Name: ${v.nameVal}\nEmail: ${v.emailVal}\n\nMessage:\n${v.msgVal}`);
 
       status = 'sent';
-      if (submitBtn) submitBtn.disabled = true;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('is-sent');
+      }
       showAlert('ok', 'Opening email draft for sshihabb007@gmail.com — thank you for reaching out!');
       spawnBurst();
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'generate_lead', {
+          method: 'contact_form_mailto',
+          event_category: 'contact',
+          subject_provided: Boolean(v.subjVal)
+        });
+      }
 
       window.setTimeout(() => {
         window.location.href = `mailto:sshihabb007@gmail.com?subject=${subject}&body=${body}`;
@@ -1309,9 +1354,37 @@
         syncUI();
         if (submitBtn) submitBtn.disabled = false;
       }, 320);
+
+      window.setTimeout(() => {
+        if (submitBtn) submitBtn.classList.remove('is-sent');
+      }, 1150);
     });
 
     syncUI();
+  }
+
+  function shihab_initAnalyticsEvents() {
+    document.addEventListener('click', (e) => {
+      if (typeof window.gtag !== 'function') return;
+      const target = e.target && e.target.closest ? e.target.closest('a, button') : null;
+      if (!target) return;
+      const href = target.getAttribute('href') || '';
+      if (href.includes('shihabCV.pdf')) {
+        window.gtag('event', 'cv_download', { source_page: 'home', file_name: 'shihabCV.pdf' });
+      } else if (target.classList.contains('shihab_svc_link')) {
+        const card = target.closest('.shihab_svc_card');
+        const svcTitle = card ? (card.querySelector('h3')?.textContent?.trim() || 'Service') : 'Service';
+        window.gtag('event', 'service_inquiry_click', { service_name: svcTitle });
+      } else if (target.matches('[data-open-proj]')) {
+        const card = target.closest('.shihab_project_card');
+        const title = card ? (card.querySelector('h3')?.textContent?.trim() || '') : '';
+        if (title) window.gtag('event', 'project_detail_open', { project_title: title });
+      } else if (target.matches('[data-preview-tool]')) {
+        const card = target.closest('.shihab_pub_card');
+        const title = card ? (card.querySelector('h3')?.textContent?.trim() || '') : '';
+        if (title) window.gtag('event', 'tool_preview_open', { tool_title: title });
+      }
+    }, { passive: true });
   }
 
   /* ------------------------------------------------------------------------
@@ -1328,6 +1401,7 @@
     shihab_initTools();
     shihab_initCertifications();
     shihab_initContact();
+    shihab_initAnalyticsEvents();
   }
 
   if (document.readyState === 'loading') {

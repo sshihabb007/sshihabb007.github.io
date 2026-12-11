@@ -8,8 +8,11 @@
     <meta name="description"
         content="Connect with Mehedi Hasan Shihab in Dhaka, Bangladesh via email, LinkedIn, or GitHub for full-stack web engineering, Gemini AI platforms, and consulting.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
+    <meta name="theme-color" content="#070B14">
     <link rel="canonical" href="https://sshihabb007.github.io/front/contact">
+    <link rel="manifest" href="../manifest.json">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
@@ -31,10 +34,17 @@
 
     <link rel="icon" type="image/png" href="../asset/fav.png">
     <link rel="apple-touch-icon" href="../asset/fav.png">
-    <link rel="stylesheet" href="../css/style.css?v=2.8">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preload" as="image" href="../asset/Shihab-640.jpg" imagesrcset="../asset/Shihab-640.jpg 640w, ../asset/Shihab.jpg 2000w" imagesizes="(max-width: 768px) 200px, 280px" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="../css/style.css?v=2.9">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
 
     <!-- Google Tag Manager -->
     <script>(function (w, d, s, l, i) {
@@ -61,17 +71,28 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://sshihabb007.github.io/#website",
+          "url": "https://sshihabb007.github.io/",
+          "name": "Mehedi Hasan Shihab",
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
+        },
+        {
           "@type": "ContactPage",
           "@id": "https://sshihabb007.github.io/front/contact#webpage",
           "url": "https://sshihabb007.github.io/front/contact",
           "name": "Contact Mehedi Hasan Shihab",
           "description": "Connect with Mehedi Hasan Shihab via email, LinkedIn, or GitHub for full-stack web development, AI platforms, and consulting.",
+          "dateModified": "2026-12-11",
           "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/front/contact#breadcrumb" },
+          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg",
           "mainEntity": { "@id": "https://sshihabb007.github.io/#person" },
           "inLanguage": "en"
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/front/contact#breadcrumb",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
             { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://sshihabb007.github.io/front/contact" }
@@ -108,14 +129,26 @@
 
 
     <!-- Navbar -->
-    <div id="site-header" data-basepath="../"></div>
+    <div id="site-header" data-basepath="../">
+        <noscript>
+            <nav class="navbar" aria-label="Primary navigation">
+                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
+                <div class="nav-links">
+                    <a href="../">Home</a>
+                    <a href="../front/projects">Notable Projects</a>
+                    <a href="../tools/">Tools</a>
+                    <a href="../front/contact" aria-current="page">Contact Me</a>
+                </div>
+            </nav>
+        </noscript>
+    </div>
 
     <!-- Page Header & Content -->
     <main style="display: flex; align-items: flex-start; justify-content: center; padding: 20px 20px 60px;">
-        <div class="contact-card" data-aos="fade-up"
+        <div class="contact-card"
             style="text-align: center; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 50px; max-width: 600px; width: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
 
-            <img src="../asset/Shihab.jpg" alt="Mehedi Hasan Shihab" width="280" height="280" class="contact-avatar"
+            <img src="../asset/Shihab-640.jpg" srcset="../asset/Shihab-640.jpg 640w, ../asset/Shihab.jpg 2000w" sizes="(max-width: 768px) 200px, 280px" alt="Mehedi Hasan Shihab" width="280" height="280" fetchpriority="high" class="contact-avatar"
                 style="width: 280px; height: 280px; border-radius: 50%; object-fit: cover; border: 4px solid var(--border-color); margin-bottom: 24px; box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);">
 
             <h1 style="font-size: 2.8rem; margin-bottom: 10px;">Get In Touch</h1>
@@ -147,30 +180,37 @@
             </div>
 
             <div>
-                <a href="../asset/shihabCV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline"
-                    style="border: 1px solid white;"><i class="fas fa-download"></i> Download Resume</a>
+                <a href="../asset/shihabCV.pdf" target="_blank" rel="nofollow noopener noreferrer" class="btn btn-outline"
+                    style="border: 1px solid white;" onclick="if(typeof gtag==='function')gtag('event','cv_download',{source_page:'contact',file_name:'shihabCV.pdf'});"><i class="fas fa-download"></i> Download Resume</a>
             </div>
 
         </div>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../"></div>
+    <div id="site-footer" data-basepath="../">
+        <noscript>
+            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
+                <p><a href="../">Home</a> · <a href="../tools/">All Tools (15)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/contact">Contact Me</a></p>
+                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
+            </footer>
+        </noscript>
+    </div>
 
     <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-outline" aria-hidden="true"></div>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/load-components.js?v=2.9" defer></script>
+    <script src="../js/theme.js?v=2.9" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
     <script>
-        AOS.init({
-            duration: 800,
-            once: true
-        });
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
+            });
+        }
     </script>
-    <script src="../js/load-components.js?v=2.8"></script>
-    <script src="../js/theme.js"></script>
-    <script src="../js/shihab-security.js"></script>
 </body>
 
 </html>

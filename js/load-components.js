@@ -33,21 +33,19 @@ async function loadSiteComponents() {
 
     try {
         const cacheBuster = '?v=2.8';
-        if (headerPlaceholder) {
-            const res = await fetch(basePath + 'components/header.html' + cacheBuster);
-            if (res.ok) {
-                let html = await res.text();
-                html = html.replace(/\{\{basePath\}\}/g, basePath);
-                headerPlaceholder.outerHTML = html;
-            }
+        const [headerHtml, footerHtml] = await Promise.all([
+            headerPlaceholder
+                ? fetch(basePath + 'components/header.html' + cacheBuster).then((r) => (r.ok ? r.text() : null)).catch(() => null)
+                : Promise.resolve(null),
+            footerPlaceholder
+                ? fetch(basePath + 'components/footer.html' + cacheBuster).then((r) => (r.ok ? r.text() : null)).catch(() => null)
+                : Promise.resolve(null)
+        ]);
+        if (headerPlaceholder && headerHtml) {
+            headerPlaceholder.outerHTML = headerHtml.replace(/\{\{basePath\}\}/g, basePath);
         }
-        if (footerPlaceholder) {
-            const res = await fetch(basePath + 'components/footer.html' + cacheBuster);
-            if (res.ok) {
-                let html = await res.text();
-                html = html.replace(/\{\{basePath\}\}/g, basePath);
-                footerPlaceholder.outerHTML = html;
-            }
+        if (footerPlaceholder && footerHtml) {
+            footerPlaceholder.outerHTML = footerHtml.replace(/\{\{basePath\}\}/g, basePath);
         }
     } catch (e) {
         console.error('Failed to load site components', e);
