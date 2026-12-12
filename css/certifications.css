@@ -1,0 +1,585 @@
+/* ==========================================================================
+   Dedicated Google Certifications & Badges Showcase (front/certifications)
+   ========================================================================== */
+
+.shihab_certs_page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 76px;
+}
+
+/* Hero Banner */
+.shihab_certs_hero {
+  position: relative;
+  text-align: center;
+  padding: 44px 28px 36px;
+  border-radius: 24px;
+  background:
+    radial-gradient(640px circle at 18% 0%, rgba(66, 133, 244, 0.14), transparent 58%),
+    radial-gradient(560px circle at 84% 10%, rgba(52, 168, 83, 0.12), transparent 58%),
+    var(--bg-card);
+  border: 1px solid var(--border-color);
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+
+.shihab_certs_hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4285F4 0%, #EA4335 33%, #FBBC05 66%, #34A853 100%);
+}
+
+.shihab_certs_eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(66, 133, 244, 0.12);
+  color: var(--primary-color);
+  border: 1px solid rgba(66, 133, 244, 0.3);
+  margin-bottom: 14px;
+}
+
+.shihab_certs_hero h1 {
+  font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-main);
+  margin: 0 0 12px;
+}
+
+.shihab_certs_hero_sub {
+  max-width: 680px;
+  margin: 0 auto 24px;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+/* Metrics Row */
+.shihab_certs_stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.shihab_certs_stat {
+  min-width: 156px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border-color);
+}
+
+.shihab_certs_stat strong {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.shihab_certs_stat span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.shihab_certs_hero_actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Filter Bar */
+.shihab_certs_filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.shihab_certs_filter_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_certs_filter_btn:hover {
+  border-color: var(--primary-color);
+  color: var(--text-main);
+  transform: translateY(-1px);
+}
+
+.shihab_certs_filter_btn[aria-pressed="true"] {
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+  color: #ffffff;
+}
+
+.shihab_certs_filter_count {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  background: rgba(15, 23, 42, 0.16);
+}
+
+.shihab_certs_filter_btn[aria-pressed="true"] .shihab_certs_filter_count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+/* Symmetrical 3 + 2 Showcase Grid */
+.shihab_badges_grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.shihab_badges_grid.is-filtered {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+}
+
+.shihab_badge_card {
+  --bc: var(--primary-color);
+  grid-column: span 2;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 22px 22px;
+  border-radius: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: 0 12px 28px -18px rgba(0, 0, 0, 0.45);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.35s ease;
+}
+
+.shihab_badges_grid:not(.is-filtered) .shihab_badge_card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.shihab_badges_grid:not(.is-filtered) .shihab_badge_card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.shihab_badges_grid.is-filtered .shihab_badge_card {
+  grid-column: auto;
+}
+
+.shihab_badge_card[hidden] {
+  display: none !important;
+}
+
+.shihab_badge_card:hover {
+  transform: translateY(-5px);
+  border-color: var(--bc);
+  box-shadow: 0 22px 42px -20px color-mix(in srgb, var(--bc) 55%, rgba(0, 0, 0, 0.55));
+}
+
+/* Luminous Pure-White Official Badge Stage */
+.shihab_badge_plaque {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 24 / 11;
+  padding: 0;
+  margin: 0 0 18px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.shihab_badge_plaque::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4285F4 0%, #EA4335 33%, #FBBC05 66%, #34A853 100%);
+  z-index: 2;
+}
+
+.shihab_badge_plaque img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.shihab_badge_card:hover .shihab_badge_plaque img {
+  transform: scale(1.045);
+}
+
+.shihab_badge_verified_chip {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.94);
+  color: #15803d;
+  border: 1px solid rgba(22, 163, 74, 0.28);
+  box-shadow: 0 4px 10px -4px rgba(15, 23, 42, 0.22);
+}
+
+.shihab_badge_zoom_hint {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 3;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  pointer-events: none;
+}
+
+.shihab_badge_card:hover .shihab_badge_zoom_hint,
+.shihab_badge_plaque:focus-visible .shihab_badge_zoom_hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.shihab_badge_track {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bc);
+  margin-bottom: 6px;
+}
+
+.shihab_badge_card h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 0 0 8px;
+  line-height: 1.3;
+}
+
+.shihab_badge_desc {
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: var(--text-muted);
+  margin: 0 0 14px;
+  flex: 1;
+}
+
+.shihab_badge_tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.shihab_badge_tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  background: var(--bg-hover);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+}
+
+.shihab_badge_footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+}
+
+.shihab_badge_btn_inspect {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_badge_btn_inspect:hover {
+  border-color: var(--bc);
+  transform: translateY(-1px);
+}
+
+.shihab_badge_verify_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.shihab_badge_verify_link:hover {
+  text-decoration: underline;
+}
+
+/* Verification Matrix Table */
+.shihab_certs_matrix_section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 36px;
+}
+
+.shihab_certs_matrix_section h2 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 6px;
+}
+
+.shihab_certs_matrix_section p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.shihab_certs_table_wrap {
+  overflow-x: auto;
+}
+
+.shihab_certs_table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  min-width: 640px;
+}
+
+.shihab_certs_table th,
+.shihab_certs_table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.shihab_certs_table th {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: var(--bg-dark);
+}
+
+.shihab_certs_table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.shihab_certs_status_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: rgba(16, 185, 129, 0.14);
+  color: #10b981;
+}
+
+body.light-mode .shihab_certs_status_badge {
+  color: #047857;
+}
+
+/* Native <dialog> Badge Lightbox */
+dialog.shihab_badge_dialog {
+  max-width: 620px;
+  width: calc(100% - 24px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  background: var(--bg-card);
+  color: var(--text-main);
+  box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+}
+
+dialog.shihab_badge_dialog::backdrop {
+  background: rgba(2, 6, 23, 0.76);
+  backdrop-filter: blur(6px);
+}
+
+.shihab_dialog_stage {
+  position: relative;
+  background: #ffffff;
+  padding: 28px 28px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.shihab_dialog_stage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #4285F4 0%, #EA4335 33%, #FBBC05 66%, #34A853 100%);
+}
+
+.shihab_dialog_stage img {
+  width: min(100%, 460px);
+  height: auto;
+  aspect-ratio: 24 / 11;
+  object-fit: contain;
+  display: block;
+}
+
+.shihab_dialog_close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(15, 23, 42, 0.82);
+  color: #ffffff;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shihab_dialog_body {
+  padding: 22px 26px 26px;
+}
+
+.shihab_dialog_meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.shihab_dialog_body h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 10px;
+}
+
+.shihab_dialog_body p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+}
+
+.shihab_dialog_actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.shihab_dialog_nav {
+  display: flex;
+  gap: 8px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .shihab_badges_grid,
+  .shihab_badges_grid.is-filtered {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .shihab_badge_card,
+  .shihab_badges_grid:not(.is-filtered) .shihab_badge_card:nth-child(4),
+  .shihab_badges_grid:not(.is-filtered) .shihab_badge_card:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .shihab_certs_page {
+    padding: 18px 14px 56px;
+  }
+  .shihab_certs_hero {
+    padding: 28px 16px 24px;
+    border-radius: 18px;
+  }
+  .shihab_badges_grid,
+  .shihab_badges_grid.is-filtered {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .shihab_certs_matrix_section {
+    padding: 18px 16px;
+  }
+  .shihab_dialog_body {
+    padding: 18px;
+  }
+}

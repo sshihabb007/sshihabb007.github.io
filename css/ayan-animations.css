@@ -1377,6 +1377,12 @@ html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_card {
   filter: none !important;
 }
 
+html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_badge_stage {
+  border: 2px solid #8c8174 !important;
+  border-radius: 11px 14px 12px 13px !important;
+  box-shadow: 2px 3px rgba(35, 31, 25, 0.16) !important;
+}
+
 html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_orbit,
 html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_edu_pulse,
 html[data-animation-mode="sketch"] body.shihab-home-v6 .shihab_cert_ring,
@@ -2370,8 +2376,9 @@ body.shihab-home-v6 .shihab_cert_icon {
 }
 
 body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_icon img,
-body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_icon svg {
-  animation: certIconPop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 0.11s + 0.35s) backwards;
+body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_icon svg,
+body.shihab-home-v6 .shihab_cert_grid.is-visible .shihab_cert_badge_stage img {
+  animation: certIconPop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i, 0) * 0.11s + 0.25s) backwards;
 }
 
 body.shihab-home-v6 .shihab_cert_icon_pulse {

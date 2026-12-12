@@ -26,11 +26,12 @@
 - **M.Sc. in Computer Science** — American International University-Bangladesh (AIUB), `2021 – 2022`, CGPA `3.77 / 4.00`
 - **B.Sc. in Computer Science & Engineering** — American International University-Bangladesh (AIUB), `2014 – 2019`, CGPA `3.65 / 4.00`
 - **Verified Google for Education Certifications (5):**
-  - Gemini Certified Educator
-  - Gemini Certified Faculty
-  - Gemini Certified University Student
-  - Google Certified Educator Level 2
-  - Google Certified Educator Level 1
+  - Showcase Page: https://sshihabb007.github.io/front/certifications
+  - Gemini Certified Educator (`https://sshihabb007.github.io/asset/badges/gemini-certified-educator.png`)
+  - Gemini Certified Faculty (`https://sshihabb007.github.io/asset/badges/gemini-certified-faculty.png`)
+  - Gemini Certified University Student (`https://sshihabb007.github.io/asset/badges/gemini-certified-university-student.png`)
+  - Google Certified Educator Level 2 (`https://sshihabb007.github.io/asset/badges/google-certified-educator-level-2.png`)
+  - Google Certified Educator Level 1 (`https://sshihabb007.github.io/asset/badges/google-certified-educator-level-1.png`)
   - Verification Wallet: https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
 
 ## 4. Complete Technical Stack (44 Skills)

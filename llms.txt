@@ -19,6 +19,7 @@
 - [Home Portfolio](https://sshihabb007.github.io/): Full 9-section overview of experience, education, 44 technical skills, 6 engineering services, 31 projects, 11 live tools, and 5 Google certifications.
 - [Tools & Open-Source Catalog](https://sshihabb007.github.io/tools/): Complete showcase of 4 flagship open-source suites and 11 free browser utilities.
 - [Notable Projects Archive](https://sshihabb007.github.io/front/projects): Detailed technical specifications for 31 software, AI, enterprise CRM, WordPress, and cybersecurity projects.
+- [Google Certifications & Badges](https://sshihabb007.github.io/front/certifications): Dedicated showcase of 5 official verified Google for Education & Gemini AI digital badges with interactive preview and Accredible verification links.
 - [Contact Me](https://sshihabb007.github.io/front/contact): Direct email and verified social links for software engineering, AI, and consulting inquiries.
 
 ## Flagship Open-Source Software (MIT)
@@ -56,4 +57,4 @@
 
 ## Optional
 - [Full Documentation & Complete Technical Context](https://sshihabb007.github.io/llms-full.txt): Extended reference covering all 44 skills, 6 services, client systems, flagship specs, and all 31 projects.
-- [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Canonical index of all 15 public HTML pages.
+- [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Canonical index of all 16 public HTML pages.

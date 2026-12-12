@@ -32,7 +32,7 @@ async function loadSiteComponents() {
     }
 
     try {
-        const cacheBuster = '?v=2.8';
+        const cacheBuster = '?v=3.0';
         const [headerHtml, footerHtml] = await Promise.all([
             headerPlaceholder
                 ? fetch(basePath + 'components/header.html' + cacheBuster).then((r) => (r.ok ? r.text() : null)).catch(() => null)
@@ -96,6 +96,12 @@ async function loadSiteComponents() {
         if (shihab_projLink) {
             shihab_projLink.classList.add('active');
             shihab_projLink.setAttribute('aria-current', 'page');
+        }
+    } else if (shihab_normPath.includes('/front/certifications')) {
+        const shihab_certLink = document.querySelector('.nav-links a[href*="front/certifications"]');
+        if (shihab_certLink) {
+            shihab_certLink.classList.add('active');
+            shihab_certLink.setAttribute('aria-current', 'page');
         }
     } else if (shihab_normPath === shihab_homeResolvedPath) {
         const shihab_homeLink = document.querySelector('.nav-links > a:first-child');

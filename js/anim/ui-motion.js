@@ -413,7 +413,7 @@ function enhanceNavbar(navEl) {
         return anchors[0] || null;
       }
       if (sectionId === 'experience') return anchors.find((a) => (a.getAttribute('href') || '').includes('#experience')) || null;
-      if (sectionId === 'certifications') return anchors.find((a) => (a.getAttribute('href') || '').includes('#certifications')) || null;
+      if (sectionId === 'certifications') return anchors.find((a) => (a.getAttribute('href') || '').includes('certifications')) || null;
       if (sectionId === 'projects') return anchors.find((a) => (a.getAttribute('href') || '').includes('projects')) || null;
       if (sectionId === 'tools') return navLinks.querySelector('.shihab_nav_tools_link') || null;
       return anchors[0] || null;

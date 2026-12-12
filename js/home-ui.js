@@ -1177,7 +1177,138 @@
   function shihab_initCertifications() {
     const sec = document.getElementById('certifications');
     if (!sec) return;
-    shihab_bindTilt(sec.querySelectorAll('.shihab_cert_card'), 6, 7);
+    const cards = Array.from(sec.querySelectorAll('.shihab_cert_card'));
+    shihab_bindTilt(cards, 5, 6);
+
+    const modalRoot = document.getElementById('shihab_cert_modal_root');
+    if (!modalRoot || !cards.length) return;
+
+    const certs = cards.map((card, idx) => {
+      const img = card.querySelector('.shihab_cert_badge_stage img');
+      const metaSpans = Array.from(card.querySelectorAll('.shihab_cert_meta span:not(.shihab_cert_dot)'));
+      return {
+        idx,
+        title: card.querySelector('.shihab_cert_title')?.textContent?.trim() || '',
+        issuer: metaSpans[0]?.textContent?.trim() || 'Google for Education',
+        track: metaSpans[1]?.textContent?.trim() || 'Verified Credential',
+        desc: card.querySelector('.shihab_cert_desc')?.textContent?.trim() || '',
+        tags: Array.from(card.querySelectorAll('.shihab_cert_tag')).map((t) => t.textContent.trim()),
+        imgSrc: img?.getAttribute('src') || '',
+        imgAlt: img?.getAttribute('alt') || '',
+        verifyUrl: card.querySelector('.shihab_cert_link')?.getAttribute('href') || 'https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet',
+      };
+    });
+
+    let activeIdx = -1;
+    let lastTrigger = null;
+    let unbindTrap = null;
+
+    function closeCertModal() {
+      if (activeIdx === -1) return;
+      if (unbindTrap) {
+        unbindTrap();
+        unbindTrap = null;
+      }
+      const backdrop = modalRoot.querySelector('.shihab_modal_backdrop');
+      const panel = modalRoot.querySelector('.shihab_pm_panel');
+      const finish = () => {
+        activeIdx = -1;
+        modalRoot.innerHTML = '';
+        document.body.style.overflow = '';
+        shihab_setBackgroundInert(false);
+        if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+      };
+      if (backdrop && !shihab_prefersReduced()) {
+        backdrop.classList.add('is-closing');
+        if (panel) panel.classList.add('is-closing');
+        window.setTimeout(finish, 200);
+      } else {
+        finish();
+      }
+    }
+
+    function renderCertModal(idx, dir) {
+      const c = certs[idx];
+      if (!c) return;
+      activeIdx = idx;
+      if (unbindTrap) {
+        unbindTrap();
+        unbindTrap = null;
+      }
+      const dirCls = dir > 0 ? ' is-dir-next' : dir < 0 ? ' is-dir-prev' : '';
+      modalRoot.innerHTML = `
+        <div class="shihab_modal_backdrop" role="dialog" aria-modal="true" aria-labelledby="shihab_cm_title">
+          <div class="shihab_pm_panel${dirCls}">
+            <div class="shihab_cm_stage">
+              <img src="${shihab_esc(c.imgSrc)}" alt="${shihab_esc(c.imgAlt)}" width="480" height="220">
+              <button type="button" class="shihab_pm_close" id="shihab_cm_close" aria-label="Close badge preview">&times;</button>
+            </div>
+            <div class="shihab_pm_body">
+              <div class="shihab_pm_kicker_row" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-size:0.78rem;color:var(--shihab-muted);">
+                <span>${shihab_esc(c.issuer)} &middot; ${shihab_esc(c.track)}</span>
+                <span id="shihab_cm_counter">${idx + 1} / ${certs.length}</span>
+              </div>
+              <h3 id="shihab_cm_title" class="shihab_pm_title">${shihab_esc(c.title)}</h3>
+              <p class="shihab_pm_desc">${shihab_esc(c.desc)}</p>
+              <div class="shihab_cert_tags" style="margin-bottom:18px;">
+                ${c.tags.map((t) => `<span class="shihab_cert_tag">${shihab_esc(t)}</span>`).join('')}
+              </div>
+              <div class="shihab_pm_actions" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
+                <div style="display:flex;gap:8px;">
+                  <button type="button" id="shihab_cm_prev" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm" aria-label="Previous badge">&larr; Prev</button>
+                  <button type="button" id="shihab_cm_next" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm" aria-label="Next badge">Next &rarr;</button>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                  <a href="front/certifications" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm">All Certifications</a>
+                  <a href="${shihab_esc(c.verifyUrl)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm">Verify on Google Accredible</a>
+                </div>
+              </div>
+              <span id="shihab_cm_live" class="shihab_sr_only" aria-live="polite">${shihab_esc(c.title)}, credential ${idx + 1} of ${certs.length}</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.body.style.overflow = 'hidden';
+      shihab_setBackgroundInert(true);
+
+      const backdrop = modalRoot.querySelector('.shihab_modal_backdrop');
+      const panel = modalRoot.querySelector('.shihab_pm_panel');
+      backdrop.addEventListener('click', (e) => {
+        if (e.target === backdrop) closeCertModal();
+      });
+      document.getElementById('shihab_cm_close')?.addEventListener('click', closeCertModal);
+      document.getElementById('shihab_cm_prev')?.addEventListener('click', () => renderCertModal((activeIdx - 1 + certs.length) % certs.length, -1));
+      document.getElementById('shihab_cm_next')?.addEventListener('click', () => renderCertModal((activeIdx + 1) % certs.length, 1));
+      unbindTrap = shihab_bindFocusTrap(panel, closeCertModal);
+      document.getElementById('shihab_cm_close')?.focus();
+
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'cert_badge_inspect', { cert_title: c.title, source_page: 'home' });
+      }
+    }
+
+    sec.addEventListener('click', (e) => {
+      const btn = e.target && e.target.closest ? e.target.closest('[data-inspect-cert]') : null;
+      if (!btn) return;
+      const idx = parseInt(btn.getAttribute('data-inspect-cert') || '0', 10);
+      if (!Number.isNaN(idx) && certs[idx]) {
+        lastTrigger = btn;
+        renderCertModal(idx, 0);
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (activeIdx === -1) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeCertModal();
+      } else if (e.key === 'ArrowRight') {
+        renderCertModal((activeIdx + 1) % certs.length, 1);
+      } else if (e.key === 'ArrowLeft') {
+        renderCertModal((activeIdx - 1 + certs.length) % certs.length, -1);
+      }
+    });
   }
 
   /* ------------------------------------------------------------------------
