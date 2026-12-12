@@ -127,23 +127,23 @@
         extraLinks: [{ label: 'Download v1.0.1', url: 'https://github.com/sshihabb007/DriverPlus/releases/latest' }]
       },
       {
-        id: 'prj-vsc',
-        title: 'Video Speed Controller — VSC (v1.0.2)',
+        id: 'prj-mediaman',
+        title: 'MediaMan (v2.4.0)',
         cat: 'desktop',
         flagship: true,
-        desc: 'Lightweight Chrome & Brave Manifest V3 HTML5 video/audio speed controller (0.07×–16.00×) with a visual per-site Controller Positioning Studio, 16:9 Live Preview, playback-rate conflict arbiter, Shadow DOM isolation, and minimal storage-only privacy permission.',
+        desc: 'All-in-one Manifest V3 Chrome & Brave extension uniting a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download button, 4K/4096px max-res recovery, PNG/JPG/WebP conversion, zero-dependency ZIP) with a zero-overhead HTML5 video/audio speed controller and RSA-4096 CRX3 auto-updates.',
         highlights: [
-          'Per-Site Positioning Studio (No Custom CSS): Independent placement rules for Global, YouTube, Facebook, Instagram, X, or custom /regex/ patterns using 8 perimeter anchors, pixel nudges, and 16:9 Live Preview.',
-          '0.07× to 16.00× Precision Control: Smart 1.00× snapping, hover inline controls, mouse-wheel stepping, double-click preferred speed toggle, and GPU translate3d drag repositioning.',
-          'Speed Arbiter & Intent Classifier: Dedicated YouTube, Facebook, Netflix, and generic player handlers defeat hostile site rate-resets without breaking legitimate user seeks.',
-          'Custom Key Chords & Bookmarks: Customizable shortcuts (X/C/S/D/Z/G/V/M/J + Ctrl/Alt/Shift/Meta chords) and timestamp markers backed by automated unit and live Chrome/Brave E2E tests.'
+          'On-Page Quick Download & 4K Max-Res Recovery: Hover any image on Instagram, Facebook, X, Reddit, or galleries for 1-click download or format dropdown (Original/PNG/JPG/WebP/New Tab) with automatic 4096px+ rendition discovery.',
+          'Dual-Mode Side Panel, Popup & Image Studio: Responsive 2→N column gallery with resolution/type/layout/regex filtering, lightbox Studio, Color Palette extraction, Deep Scan, Area Capture, and zero-dependency ZIP export.',
+          'Embedded HTML5 Video Speed Controller (0.07×–16.00×): Zero-overhead idle sentinel, Shadow DOM overlay, per-site Positioning Studio, rate-fight arbitration (YouTube/Facebook/Netflix), and customizable key chords.',
+          'Hardened MV3 Security & Signed CRX3 Auto-Updates: Strict zero-innerHTML UI, per-hop SSRF validation, SVG XSS sanitization, RSA-4096 CRX3 signing, updates.xml feed, and in-extension GitHub update notifier.'
         ],
-        tech: ['JavaScript', 'Manifest V3', 'Shadow DOM', 'esbuild', 'Privacy-First', 'HTML5 Media'],
+        tech: ['JavaScript', 'Manifest V3', 'Side Panel', 'CRX3 Auto-Update', 'Shadow DOM', 'esbuild'],
         c: '#EC4899',
         iconKey: 'speed',
         live: null,
-        github: 'https://github.com/sshihabb007/VSC',
-        extraLinks: [{ label: 'Download v1.0.2', url: 'https://github.com/sshihabb007/VSC/releases/latest' }]
+        github: 'https://github.com/sshihabb007/MediaMan',
+        extraLinks: [{ label: 'Download v2.4.0', url: 'https://github.com/sshihabb007/MediaMan/releases/latest' }]
       },
       {
         id: 'prj-master-vpn',

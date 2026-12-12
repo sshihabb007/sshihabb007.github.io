@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sshihabb007-pwa-v28';
+const CACHE_NAME = 'sshihabb007-pwa-v29';
 // Lean core app shell (runtime SWR & Network-First fetch handler caches pages, tools, and Three.js modes lazily on visit)
 const STATIC_ASSETS = [
     './',
@@ -8,7 +8,7 @@ const STATIC_ASSETS = [
     './css/ayan-animations.css?v=1.2',
     './js/theme.js?v=2.9',
     './js/load-components.js?v=2.9',
-    './js/home-data.js?v=1.1',
+    './js/home-data.js?v=1.2',
     './js/home-ui.js?v=1.4',
     './components/header.html?v=2.8',
     './components/footer.html?v=2.8',

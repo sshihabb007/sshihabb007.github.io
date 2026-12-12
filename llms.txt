@@ -24,7 +24,7 @@
 ## Flagship Open-Source Software (MIT)
 - [MHS Download Manager v1.0.7](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER): Clean-room Windows x64 download accelerator (`C# .NET 4.8`), 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent/Debrid, and 15-tool MCP server.
 - [Driver+ v1.0.1](https://github.com/sshihabb007/DriverPlus): Native 64-bit Windows 10/11 official WHQL driver updater (432 KB portable, zero telemetry), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, and HVCI auditor.
-- [Video Speed Controller — VSC v1.0.2](https://github.com/sshihabb007/VSC): Lightweight Manifest V3 HTML5 video/audio speed controller for Chrome and Brave with Shadow DOM isolation and per-site positioning studio.
+- [MediaMan v2.4.0](https://github.com/sshihabb007/MediaMan): All-in-one Manifest V3 Chrome & Brave Image Downloader & Studio (Side Panel / Popup, on-page quick download button, 4K max-resolution recovery, PNG/JPG/WebP conversion, zero-dependency ZIP, RSA-4096 signed CRX3 + `updates.xml` auto-updates) paired with a zero-overhead HTML5 video & audio speed controller.
 - [MASTER VPN PRO v1.3.1](https://github.com/sshihabb007/MASTER-VPN-PRO): Multi-platform open-source VPN and privacy shield across Windows Desktop, Chrome/Brave MV3 Extension, and signed Android APK.
 
 ## Notable AI, Enterprise & Web Projects

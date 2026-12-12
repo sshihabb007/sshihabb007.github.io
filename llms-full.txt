@@ -58,10 +58,11 @@
    - Repository: https://github.com/sshihabb007/DriverPlus
    - Releases: https://github.com/sshihabb007/DriverPlus/releases/latest
    - Stack & Specs: Native 64-bit Windows 10/11 official WHQL driver updater (`432 KB` portable binary, zero telemetry, `~2.75 s` scan), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, HVCI auditor, and CLI diagnostics (`DriverPlus.exe --self-test`).
-3. **Video Speed Controller — VSC (`v1.0.2`)**
-   - Repository: https://github.com/sshihabb007/VSC
-   - Releases: https://github.com/sshihabb007/VSC/releases/latest
-   - Stack & Specs: Lightweight Chromium/Brave Manifest V3 HTML5 video/audio speed controller with Shadow DOM UI isolation and per-site positioning studio.
+3. **MediaMan (`v2.4.0`)**
+   - Repository: https://github.com/sshihabb007/MediaMan
+   - Releases: https://github.com/sshihabb007/MediaMan/releases/latest
+   - Auto-Update Feed: https://github.com/sshihabb007/MediaMan/releases/latest/download/updates.xml
+   - Stack & Specs: All-in-one Manifest V3 Chrome & Brave extension (Chromium 116+, zero runtime dependencies) uniting a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download hover button, automatic 4K/4096px max-resolution recovery, responsive 2→N gallery, PNG/JPG/WebP conversion, zero-dependency ZIP export, Color Palette extraction, Deep Scan, Area Capture) with a zero-overhead HTML5 `<video>` & `<audio>` speed controller (`0.07×–16.00×`, Shadow DOM overlay, per-site Positioning Studio, YouTube/Facebook/Netflix rate arbiter), RSA-4096 signed `.crx` packaging, `updates.xml` feed, and in-extension GitHub update notifier.
 4. **MASTER VPN PRO (`v1.3.1`)**
    - Repository: https://github.com/sshihabb007/MASTER-VPN-PRO
    - Releases: https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest

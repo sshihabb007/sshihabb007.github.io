@@ -163,72 +163,77 @@
       }
     },
 
-    'vsc': {
-      id: 'vsc',
-      title: 'Video Speed Controller (VSC)',
-      subtitle: 'Lightweight Manifest V3 HTML5 Video & Audio Speed Controller for Chrome & Brave',
+    'mediaman': {
+      id: 'mediaman',
+      title: 'MediaMan',
+      subtitle: 'All-in-One Manifest V3 Image Downloader, Studio & HTML5 Video Speed Controller for Chrome & Brave',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Extension',
-      icon: 'fas fa-tachometer-alt',
+      icon: 'fas fa-photo-film',
       accent: 'pink',
-      version: 'v1.0.2',
+      version: 'v2.4.0',
       license: 'MIT License',
-      runtime: 'Chrome & Brave (Chromium 111+) · Manifest V3',
+      runtime: 'Chrome & Brave (Chromium 116+) · Manifest V3',
       overview:
-        'Precision HTML5 <video> and <audio> playback speed controller engineered for minimal runtime overhead, Shadow DOM isolation, SPA navigation resilience, intelligent playback-rate arbitration, and live per-platform / site-wise controller positioning — with zero custom CSS required and strictly minimal “storage” permission.',
+        'All-in-one Manifest V3 Chrome & Brave extension combining a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download hover button, automatic 4K/4096px max-resolution recovery, PNG/JPG/WebP conversion, zero-dependency ZIP export, lightbox Studio & color palette extraction) with a zero-overhead HTML5 <video> & <audio> speed controller and RSA-4096 signed CRX3 auto-updates.',
       specs: [
-        { label: 'Browsers & Standard', value: 'Google Chrome & Brave Browser (Chromium 111+) · Manifest V3' },
-        { label: 'Permissions & Privacy', value: '“storage” only · Zero analytics · Zero external network calls' },
-        { label: 'Speed Range & Precision', value: '0.07× to 16.00× continuous control with smart 1.00× snapping' },
-        { label: 'Rendering Architecture', value: 'Shadow DOM + shared constructable CSSStyleSheet · GPU translate3d drag' }
+        { label: 'Browsers & Standard', value: 'Google Chrome & Brave Browser (Chromium 116+) · Manifest V3' },
+        { label: 'Packaging & Updates', value: 'RSA-4096 Signed .crx + .zip + Chromium updates.xml & GitHub Update Notifier' },
+        { label: 'Image Engine', value: 'Side Panel / Popup / Full Tab · 4K Max-Res Upgrade · PNG/JPG/WebP & Zero-Dep ZIP' },
+        { label: 'Video Speed Engine', value: '0.07×–16.00× · Zero-Overhead Idle Sentinel · Shadow DOM & Per-Site Positioning' }
       ],
       capabilities: [
         {
-          lead: 'Per-Platform & Site-Wise Positioning Studio (No Custom CSS)',
-          detail: 'Configure independent overlay positions for Global Default, YouTube, Facebook, Instagram, X (Twitter), or any custom domain / regex rule. Anchor to 8 corners/edges, nudge in 1px/5px/10px/25px increments, or enter exact Offset X/Y pixels with a real-time 16:9 Live Preview Stage.'
+          lead: 'On-Page Quick Download Hover Button & 4K Max-Res Recovery',
+          detail: 'Hover any image on Instagram, Facebook, X, Reddit, or galleries to trigger 1-click preferred-quality downloads or open the format dropdown (Original, PNG, JPEG, WEBP, New Tab). Automatically discovers signed 4096px+ original renditions with parallel Range verification and 6-gate security checks.'
         },
         {
-          lead: 'Popup Quick Site Positioning & Live Tab Sync',
-          detail: 'Switch anchor points or nudge offsets directly from the toolbar popup and watch open video tabs update live without reloading, or drag the badge temporarily over any video during playback.'
+          lead: 'Dual-Mode Side Panel, Popup & Responsive 2→N Multi-Column Gallery',
+          detail: 'Opens directly in Chrome’s native Side Panel (live tab auto-sync), Compact/Bigger Popup (500×600 / 800×600), or Full Tab with 2-to-6+ column scaling, faceted resolution/type/layout/regex filters, Lightbox Studio, Color Palette extraction, Deep Scan, Area Capture, and zero-dependency ZIP export.'
         },
         {
-          lead: 'Speed Arbiter & Intent Classifier',
-          detail: 'Dedicated site handlers (YouTube, Facebook, Netflix, and generic HTML5 players) detect hostile player playback-rate resets without interfering with legitimate seeks and suppress false feedback loops.'
+          lead: 'Embedded HTML5 Video & Audio Speed Controller (0.07×–16.00×)',
+          detail: 'Zero-overhead document_idle sentinel stays completely dormant on video-less pages, injecting a Shadow DOM overlay on demand with 1.00× snapping, GPU translate3d drag, per-site Positioning Studio (Global/YouTube/Facebook/Instagram/X/regex), and rate-fight arbitration.'
         },
         {
-          lead: 'Shadow DOM Isolation & Fullscreen-Aware Anchoring',
-          detail: 'Backed by a single shared constructable CSSStyleSheet, ResizeObserver, and MutationObserver so overlays remain cleanly anchored inside responsive and fullscreen players without mutating host layout.'
+          lead: 'Hardened MV3 Security & Privacy-First Architecture',
+          detail: 'Zero-innerHTML UI, hardened CSP (frame-src/form-action none), document-bound runtime injection, per-hop SSRF validation, ReDoS-safe regex checks, SVG XSS sanitization, HTTPS-only DNR referer rules, and fail-closed Incognito split isolation.'
         },
         {
-          lead: 'Full Keyboard Shortcuts, Mouse Wheel & Timestamp Markers',
-          detail: 'Default keys X (-0.1×), C (+0.1×), S/D (rewind/advance 5s), Z (reset 1.0×), G (toggle 1.6×), V (hide/show), and M/J (bookmark/jump timestamps) — all customizable with Ctrl/Alt/Shift/Meta chords plus Pause, Mute, and Volume controls.'
+          lead: 'Zero-Dependency RSA-4096 CRX3 Signing & Automatic Updates',
+          detail: 'Ships verified MediaMan-v2.4.0.crx, MediaMan-v2.4.0.zip, SHA-256 checksums, and a Chromium updates.xml auto-update feed alongside an optional 24h in-extension GitHub update notifier.'
         }
       ],
       downloads: [
         {
-          label: 'Pre-Built Extension Release (v1.0.2)',
-          meta: 'VideoSpeedController-v1.0.2.zip (Load Unpacked)',
-          url: 'https://github.com/sshihabb007/VSC/releases/latest'
+          label: 'Signed CRX3 & ZIP Release (v2.4.0)',
+          meta: 'MediaMan-v2.4.0.crx (drag-and-drop) & MediaMan-v2.4.0.zip (Load Unpacked)',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/latest'
         },
         {
-          label: 'Source Code & Build Pipeline',
-          meta: 'esbuild bundler + unit & live Chrome/Brave E2E tests',
-          url: 'https://github.com/sshihabb007/VSC'
+          label: 'Chromium Auto-Update Feed (updates.xml)',
+          meta: 'Zero-dependency RSA-4096 signed CRX3 update manifest',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/latest/download/updates.xml'
+        },
+        {
+          label: 'Source Code, CRX3 Tooling & Tests',
+          meta: 'esbuild bundler + CRX3 signer/verifier + unit & Chrome/Brave E2E suite',
+          url: 'https://github.com/sshihabb007/MediaMan'
         }
       ],
       snippetLabel: 'Default Keyboard Shortcuts',
-      snippet: 'X / C  → Decrease / Increase speed (±0.1×)\nS / D  → Rewind / Advance (5s)\nZ / G  → Reset to 1.0× / Toggle preferred 1.6×\nV      → Show / Hide controller overlay\nM / J  → Set / Jump to timestamp marker',
+      snippet: 'Ctrl+Shift+Y → Open MediaMan Image Downloader (Side Panel / Popup)\nX / C        → Decrease / Increase video speed (±0.1×)\nS / D        → Rewind / Advance video (5s)\nZ / G        → Reset to 1.0× / Toggle preferred 1.6×\nV / M / J    → Show-Hide overlay / Set & Jump timestamp marker',
       primaryAction: {
-        label: 'Download v1.0.2',
+        label: 'Download v2.4.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/VSC/releases/latest',
+        url: 'https://github.com/sshihabb007/MediaMan/releases/latest',
         external: true
       },
       secondaryAction: {
         label: 'GitHub Repository',
         icon: 'fab fa-github',
-        url: 'https://github.com/sshihabb007/VSC',
+        url: 'https://github.com/sshihabb007/MediaMan',
         external: true
       }
     },
@@ -807,10 +812,11 @@
   let shihab_backdropPointerDown = false;
 
   function mehedi_getCatalogItem(itemId) {
-    if (!itemId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, itemId)) {
+    const resolvedId = itemId === 'vsc' ? 'mediaman' : itemId;
+    if (!resolvedId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, resolvedId)) {
       return null;
     }
-    return mehedi_toolsCatalog[itemId];
+    return mehedi_toolsCatalog[resolvedId];
   }
 
   // Build search index combining card text + full catalog specifications
