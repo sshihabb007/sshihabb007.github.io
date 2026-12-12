@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preload" href="components/header.html?v=3.2" as="fetch" crossorigin>
+    <link rel="preload" href="components/header.html?v=3.4" as="fetch" crossorigin>
 
     <!-- Pre-paint theme & accent sync (prevents Light Mode FOUC) -->
     <script>
@@ -87,7 +87,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css?v=3.2">
+    <link rel="stylesheet" href="css/style.css?v=3.4">
 
     <script type="application/ld+json">
     {
@@ -119,7 +119,7 @@
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab | Senior Software & AI Engineer",
           "description": "Mehedi Hasan Shihab, Senior Software Engineer at BERI & MAC Technology AU. Explore 29+ projects & 17 tools in Rust, Next.js 15, PostgreSQL, MCP & Gemini AI.",
-          "dateModified": "2026-12-10",
+          "dateModified": "2026-12-12",
           "inLanguage": "en",
           "isPartOf": {
             "@id": "https://sshihabb007.github.io/#website"
@@ -205,14 +205,16 @@
             {
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certification",
-              "name": "Google Certified Educator Level 1",
+              "name": "Google for Education Certified Educator Level 1",
+              "image": "https://sshihabb007.github.io/asset/badges/google-certified-educator-level-1.png",
               "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
               "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
             },
             {
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certification",
-              "name": "Google Certified Educator Level 2",
+              "name": "Google for Education Certified Educator Level 2",
+              "image": "https://sshihabb007.github.io/asset/badges/google-certified-educator-level-2.png",
               "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
               "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
             },
@@ -220,6 +222,7 @@
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certification",
               "name": "Gemini Certified Educator",
+              "image": "https://sshihabb007.github.io/asset/badges/gemini-certified-educator.png",
               "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
               "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
             },
@@ -227,6 +230,7 @@
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certification",
               "name": "Gemini Certified Faculty",
+              "image": "https://sshihabb007.github.io/asset/badges/gemini-certified-faculty.png",
               "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
               "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
             },
@@ -234,6 +238,7 @@
               "@type": "EducationalOccupationalCredential",
               "credentialCategory": "certification",
               "name": "Gemini Certified University Student",
+              "image": "https://sshihabb007.github.io/asset/badges/gemini-certified-university-student.png",
               "url": "https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet",
               "recognizedBy": { "@type": "Organization", "name": "Google for Education", "url": "https://edu.google.com/" }
             }
@@ -393,6 +398,7 @@
             <a href="./">Home</a>
             <a href="tools/">Tools &amp; Software Suites (17)</a>
             <a href="front/projects">Notable Projects Archive (29)</a>
+            <a href="front/certifications">Certifications (5)</a>
             <a href="front/contact">Contact Me</a>
         </nav>
     </div>
@@ -479,6 +485,61 @@
                     </a>
                 </div>
 
+                <!-- Compact Official Google Badges Strip -->
+                <div class="shihab_hero_badges_bar" role="region" aria-label="Official Google Certifications">
+                    <span class="shihab_hero_badges_label">
+                        <i class="fab fa-google" aria-hidden="true"></i>
+                        5 Verified Google &amp; Gemini Badges
+                    </span>
+                    <div class="shihab_hero_badges_row">
+                        <button type="button" class="shihab_hero_badge_chip" data-shihab-cert="gemini-certified-educator">
+                            <span class="shihab_hero_badge_thumb">
+                                <picture>
+                                    <source srcset="asset/badges/gemini-certified-educator.webp" type="image/webp">
+                                    <img src="asset/badges/gemini-certified-educator.png" alt="" width="44" height="20" decoding="async">
+                                </picture>
+                            </span>
+                            <span>Gemini Educator<span class="sr-only"> — inspect official Gemini Certified Educator badge</span></span>
+                        </button>
+                        <button type="button" class="shihab_hero_badge_chip" data-shihab-cert="gemini-certified-faculty">
+                            <span class="shihab_hero_badge_thumb">
+                                <picture>
+                                    <source srcset="asset/badges/gemini-certified-faculty.webp" type="image/webp">
+                                    <img src="asset/badges/gemini-certified-faculty.png" alt="" width="44" height="20" decoding="async">
+                                </picture>
+                            </span>
+                            <span>Gemini Faculty<span class="sr-only"> — inspect official Gemini Certified Faculty badge</span></span>
+                        </button>
+                        <button type="button" class="shihab_hero_badge_chip" data-shihab-cert="gemini-certified-university-student">
+                            <span class="shihab_hero_badge_thumb">
+                                <picture>
+                                    <source srcset="asset/badges/gemini-certified-university-student.webp" type="image/webp">
+                                    <img src="asset/badges/gemini-certified-university-student.png" alt="" width="44" height="20" decoding="async">
+                                </picture>
+                            </span>
+                            <span>Gemini Student<span class="sr-only"> — inspect official Gemini Certified University Student badge</span></span>
+                        </button>
+                        <button type="button" class="shihab_hero_badge_chip" data-shihab-cert="google-certified-educator-level-2">
+                            <span class="shihab_hero_badge_thumb">
+                                <picture>
+                                    <source srcset="asset/badges/google-certified-educator-level-2.webp" type="image/webp">
+                                    <img src="asset/badges/google-certified-educator-level-2.png" alt="" width="44" height="20" decoding="async">
+                                </picture>
+                            </span>
+                            <span>Educator L2<span class="sr-only"> — inspect official Google for Education Certified Educator Level 2 badge</span></span>
+                        </button>
+                        <button type="button" class="shihab_hero_badge_chip" data-shihab-cert="google-certified-educator-level-1">
+                            <span class="shihab_hero_badge_thumb">
+                                <picture>
+                                    <source srcset="asset/badges/google-certified-educator-level-1.webp" type="image/webp">
+                                    <img src="asset/badges/google-certified-educator-level-1.png" alt="" width="44" height="20" decoding="async">
+                                </picture>
+                            </span>
+                            <span>Educator L1<span class="sr-only"> — inspect official Google for Education Certified Educator Level 1 badge</span></span>
+                        </button>
+                    </div>
+                </div>
+
                 <!-- 6-Column KPI Glass Cards -->
                 <div class="shihab_stats_grid">
                     <div class="glass-card-hover shihab_stat_card">
@@ -496,11 +557,11 @@
                         <div class="shihab_stat_value">17</div>
                         <div class="shihab_stat_label">Tools &amp; Suites</div>
                     </div>
-                    <div class="glass-card-hover shihab_stat_card">
+                    <a href="front/certifications" class="glass-card-hover shihab_stat_card">
                         <i class="fab fa-google shihab_stat_icon" aria-hidden="true"></i>
                         <div class="shihab_stat_value">5</div>
                         <div class="shihab_stat_label">Google Certs</div>
-                    </div>
+                    </a>
                     <div class="glass-card-hover shihab_stat_card">
                         <i class="fas fa-graduation-cap shihab_stat_icon" aria-hidden="true"></i>
                         <div class="shihab_stat_value">3.77</div>
@@ -1077,92 +1138,209 @@
                     <span class="shihab_eyebrow"><i class="fab fa-google" aria-hidden="true"></i> Google for Education &amp; Gemini</span>
                     <h2 class="shihab_section_title">Verified <span class="gradient-text">Credentials</span></h2>
                     <p class="shihab_section_sub">
-                        5 official Google for Education &amp; Gemini AI certifications verified on Accredible, backed by university faculty endorsements.
+                        5 official Google for Education &amp; Gemini AI digital badges authenticated on Accredible, backed by university faculty endorsements. Click any badge to inspect up close or verify live.
                     </p>
                 </div>
 
-                <div class="shihab_grid_3">
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
-                        <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:rgba(66,133,244,0.16); color:#4285F4;"><i class="fab fa-google" aria-hidden="true"></i></span>
-                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Verified</span>
-                        </div>
-                        <h3>Google Certified Educator Level 1<span class="sr-only"> (opens in new tab)</span></h3>
-                        <p>Demonstrates pedagogical proficiency leveraging Google Workspace for Education and collaborative digital learning workflows.</p>
-                        <div class="shihab_chip_row">
-                            <span class="shihab_chip">Google Workspace</span>
-                            <span class="shihab_chip">EdTech</span>
-                        </div>
-                    </a>
+                <!-- Quick-Inspect Official Badge Strip -->
+                <div class="shihab_cert_strip" role="group" aria-label="Quick inspect Google badges">
+                    <button type="button" class="shihab_cert_strip_btn" data-shihab-cert="gemini-certified-educator">
+                        <span class="shihab_cert_strip_thumb">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-educator.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-educator.png" alt="" width="48" height="22" loading="lazy" decoding="async">
+                            </picture>
+                        </span>
+                        <span>Gemini Educator</span>
+                    </button>
+                    <button type="button" class="shihab_cert_strip_btn" data-shihab-cert="gemini-certified-faculty">
+                        <span class="shihab_cert_strip_thumb">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-faculty.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-faculty.png" alt="" width="48" height="22" loading="lazy" decoding="async">
+                            </picture>
+                        </span>
+                        <span>Gemini Faculty</span>
+                    </button>
+                    <button type="button" class="shihab_cert_strip_btn" data-shihab-cert="gemini-certified-university-student">
+                        <span class="shihab_cert_strip_thumb">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-university-student.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-university-student.png" alt="" width="48" height="22" loading="lazy" decoding="async">
+                            </picture>
+                        </span>
+                        <span>Gemini Student</span>
+                    </button>
+                    <button type="button" class="shihab_cert_strip_btn" data-shihab-cert="google-certified-educator-level-2">
+                        <span class="shihab_cert_strip_thumb">
+                            <picture>
+                                <source srcset="asset/badges/google-certified-educator-level-2.webp" type="image/webp">
+                                <img src="asset/badges/google-certified-educator-level-2.png" alt="" width="48" height="22" loading="lazy" decoding="async">
+                            </picture>
+                        </span>
+                        <span>Educator Level 2</span>
+                    </button>
+                    <button type="button" class="shihab_cert_strip_btn" data-shihab-cert="google-certified-educator-level-1">
+                        <span class="shihab_cert_strip_thumb">
+                            <picture>
+                                <source srcset="asset/badges/google-certified-educator-level-1.webp" type="image/webp">
+                                <img src="asset/badges/google-certified-educator-level-1.png" alt="" width="48" height="22" loading="lazy" decoding="async">
+                            </picture>
+                        </span>
+                        <span>Educator Level 1</span>
+                    </button>
+                </div>
 
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                <!-- Symmetrical 3 + 2 Official Google Badge Showcase -->
+                <div class="shihab_cert_showcase_grid">
+                    <article class="glass-card-hover shihab_cert_card">
+                        <button type="button" class="shihab_cert_plaque" data-shihab-cert="gemini-certified-educator" aria-label="Inspect Gemini Certified Educator official badge">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-educator.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-educator.png" alt="" width="480" height="220" loading="lazy" decoding="async">
+                            </picture>
+                            <span class="shihab_cert_seal" aria-hidden="true"><i class="fas fa-check"></i></span>
+                            <span class="shihab_cert_zoom_hint" aria-hidden="true"><i class="fas fa-search-plus"></i> Inspect badge</span>
+                        </button>
                         <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:rgba(66,133,244,0.16); color:#4285F4;"><i class="fab fa-google" aria-hidden="true"></i></span>
-                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Advanced</span>
-                        </div>
-                        <h3>Google Certified Educator Level 2<span class="sr-only"> (opens in new tab)</span></h3>
-                        <p>Certifies advanced mastery integrating transformative educational technologies and custom digital curricula across institutions.</p>
-                        <div class="shihab_chip_row">
-                            <span class="shihab_chip">Curriculum Design</span>
-                            <span class="shihab_chip">Collaboration</span>
-                        </div>
-                    </a>
-
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
-                        <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:rgba(234,67,53,0.16); color:#EA4335;"><i class="fas fa-brain" aria-hidden="true"></i></span>
+                            <span class="shihab_cert_issuer"><i class="fab fa-google" aria-hidden="true"></i> Google for Education</span>
                             <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Gemini AI</span>
                         </div>
-                        <h3>Gemini Certified Educator<span class="sr-only"> (opens in new tab)</span></h3>
-                        <p>Validates expertise integrating Google Gemini generative AI for instructional design, content generation, and ethical pedagogy.</p>
+                        <h3>Gemini Certified Educator</h3>
+                        <p>Validates expertise integrating Google Gemini generative AI for instructional design, content generation, and ethical AI-assisted pedagogy.</p>
                         <div class="shihab_chip_row">
                             <span class="shihab_chip">Gemini AI</span>
                             <span class="shihab_chip">Prompt Crafting</span>
                         </div>
-                    </a>
+                        <div class="shihab_cert_card_foot">
+                            <button type="button" class="shihab_cert_inspect_btn" data-shihab-cert="gemini-certified-educator">
+                                <i class="fas fa-expand" aria-hidden="true"></i> Inspect Badge<span class="sr-only">: Gemini Certified Educator</span>
+                            </button>
+                            <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_cert_verify_link">
+                                Verify <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> Gemini Certified Educator on Accredible (opens in new tab)</span>
+                            </a>
+                        </div>
+                    </article>
 
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                    <article class="glass-card-hover shihab_cert_card">
+                        <button type="button" class="shihab_cert_plaque" data-shihab-cert="gemini-certified-faculty" aria-label="Inspect Gemini Certified Faculty official badge">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-faculty.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-faculty.png" alt="" width="480" height="220" loading="lazy" decoding="async">
+                            </picture>
+                            <span class="shihab_cert_seal" aria-hidden="true"><i class="fas fa-check"></i></span>
+                            <span class="shihab_cert_zoom_hint" aria-hidden="true"><i class="fas fa-search-plus"></i> Inspect badge</span>
+                        </button>
                         <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:rgba(251,188,5,0.16); color:#D97706;"><i class="fas fa-chalkboard-teacher" aria-hidden="true"></i></span>
+                            <span class="shihab_cert_issuer"><i class="fab fa-google" aria-hidden="true"></i> Google for Education</span>
                             <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Higher Ed</span>
                         </div>
-                        <h3>Gemini Certified Faculty<span class="sr-only"> (opens in new tab)</span></h3>
-                        <p>Recognizes competency applying Gemini AI to higher-education curriculum planning, academic research acceleration, and responsible AI.</p>
+                        <h3>Gemini Certified Faculty</h3>
+                        <p>Recognizes competency applying Gemini AI to higher-education curriculum planning, academic research acceleration, and responsible AI adoption.</p>
                         <div class="shihab_chip_row">
                             <span class="shihab_chip">Academic Research</span>
                             <span class="shihab_chip">Ethical AI</span>
                         </div>
-                    </a>
+                        <div class="shihab_cert_card_foot">
+                            <button type="button" class="shihab_cert_inspect_btn" data-shihab-cert="gemini-certified-faculty">
+                                <i class="fas fa-expand" aria-hidden="true"></i> Inspect Badge<span class="sr-only">: Gemini Certified Faculty</span>
+                            </button>
+                            <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_cert_verify_link">
+                                Verify <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> Gemini Certified Faculty on Accredible (opens in new tab)</span>
+                            </a>
+                        </div>
+                    </article>
 
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="glass-card-hover shihab_cert_card">
+                    <article class="glass-card-hover shihab_cert_card">
+                        <button type="button" class="shihab_cert_plaque" data-shihab-cert="gemini-certified-university-student" aria-label="Inspect Gemini Certified University Student official badge">
+                            <picture>
+                                <source srcset="asset/badges/gemini-certified-university-student.webp" type="image/webp">
+                                <img src="asset/badges/gemini-certified-university-student.png" alt="" width="480" height="220" loading="lazy" decoding="async">
+                            </picture>
+                            <span class="shihab_cert_seal" aria-hidden="true"><i class="fas fa-check"></i></span>
+                            <span class="shihab_cert_zoom_hint" aria-hidden="true"><i class="fas fa-search-plus"></i> Inspect badge</span>
+                        </button>
                         <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:rgba(52,168,83,0.16); color:#059669;"><i class="fas fa-user-graduate" aria-hidden="true"></i></span>
+                            <span class="shihab_cert_issuer"><i class="fab fa-google" aria-hidden="true"></i> Google for Education</span>
                             <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Multimodal</span>
                         </div>
-                        <h3>Gemini Certified University Student<span class="sr-only"> (opens in new tab)</span></h3>
-                        <p>Validates mastery of Gemini multimodal reasoning, AI-augmented study workflows, analytical synthesis, and research methodology.</p>
+                        <h3>Gemini Certified University Student</h3>
+                        <p>Validates mastery of Gemini multimodal reasoning, AI-augmented study workflows, analytical synthesis, and technical research methodology.</p>
                         <div class="shihab_chip_row">
                             <span class="shihab_chip">Multimodal AI</span>
                             <span class="shihab_chip">AI Research</span>
                         </div>
-                    </a>
+                        <div class="shihab_cert_card_foot">
+                            <button type="button" class="shihab_cert_inspect_btn" data-shihab-cert="gemini-certified-university-student">
+                                <i class="fas fa-expand" aria-hidden="true"></i> Inspect Badge<span class="sr-only">: Gemini Certified University Student</span>
+                            </button>
+                            <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_cert_verify_link">
+                                Verify <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> Gemini Certified University Student on Accredible (opens in new tab)</span>
+                            </a>
+                        </div>
+                    </article>
 
-                    <div class="glass-card shihab_cert_card" style="justify-content:center;">
+                    <article class="glass-card-hover shihab_cert_card">
+                        <button type="button" class="shihab_cert_plaque" data-shihab-cert="google-certified-educator-level-2" aria-label="Inspect Google for Education Certified Educator Level 2 official badge">
+                            <picture>
+                                <source srcset="asset/badges/google-certified-educator-level-2.webp" type="image/webp">
+                                <img src="asset/badges/google-certified-educator-level-2.png" alt="" width="480" height="220" loading="lazy" decoding="async">
+                            </picture>
+                            <span class="shihab_cert_seal" aria-hidden="true"><i class="fas fa-check"></i></span>
+                            <span class="shihab_cert_zoom_hint" aria-hidden="true"><i class="fas fa-search-plus"></i> Inspect badge</span>
+                        </button>
                         <div class="shihab_cert_top">
-                            <span class="shihab_cert_icon" style="background:var(--tag-blue-bg); color:var(--primary-text);"><i class="fas fa-language" aria-hidden="true"></i></span>
-                            <span class="shihab_verified_pill">Bilingual</span>
+                            <span class="shihab_cert_issuer"><i class="fab fa-google" aria-hidden="true"></i> Google for Education</span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Advanced</span>
                         </div>
-                        <h3>Languages &amp; Global Readiness</h3>
-                        <p>Excellent written and oral fluency in both <strong>English</strong> and <strong>Bengali</strong>, supporting international remote teams across Australia, the UK, and Bangladesh.</p>
+                        <h3>Google for Education Certified Educator Level 2</h3>
+                        <p>Certifies advanced mastery integrating transformative educational technologies and custom digital curricula across institutional teams.</p>
                         <div class="shihab_chip_row">
-                            <span class="shihab_chip">English (Fluent)</span>
-                            <span class="shihab_chip">Bengali (Native)</span>
+                            <span class="shihab_chip">Curriculum Design</span>
+                            <span class="shihab_chip">Collaboration</span>
                         </div>
-                    </div>
+                        <div class="shihab_cert_card_foot">
+                            <button type="button" class="shihab_cert_inspect_btn" data-shihab-cert="google-certified-educator-level-2">
+                                <i class="fas fa-expand" aria-hidden="true"></i> Inspect Badge<span class="sr-only">: Google for Education Certified Educator Level 2</span>
+                            </button>
+                            <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_cert_verify_link">
+                                Verify <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> Google for Education Certified Educator Level 2 on Accredible (opens in new tab)</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="glass-card-hover shihab_cert_card">
+                        <button type="button" class="shihab_cert_plaque" data-shihab-cert="google-certified-educator-level-1" aria-label="Inspect Google for Education Certified Educator Level 1 official badge">
+                            <picture>
+                                <source srcset="asset/badges/google-certified-educator-level-1.webp" type="image/webp">
+                                <img src="asset/badges/google-certified-educator-level-1.png" alt="" width="480" height="220" loading="lazy" decoding="async">
+                            </picture>
+                            <span class="shihab_cert_seal" aria-hidden="true"><i class="fas fa-check"></i></span>
+                            <span class="shihab_cert_zoom_hint" aria-hidden="true"><i class="fas fa-search-plus"></i> Inspect badge</span>
+                        </button>
+                        <div class="shihab_cert_top">
+                            <span class="shihab_cert_issuer"><i class="fab fa-google" aria-hidden="true"></i> Google for Education</span>
+                            <span class="shihab_verified_pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Verified</span>
+                        </div>
+                        <h3>Google for Education Certified Educator Level 1</h3>
+                        <p>Demonstrates pedagogical proficiency leveraging Google Workspace for Education and collaborative cloud-native learning workflows.</p>
+                        <div class="shihab_chip_row">
+                            <span class="shihab_chip">Google Workspace</span>
+                            <span class="shihab_chip">EdTech</span>
+                        </div>
+                        <div class="shihab_cert_card_foot">
+                            <button type="button" class="shihab_cert_inspect_btn" data-shihab-cert="google-certified-educator-level-1">
+                                <i class="fas fa-expand" aria-hidden="true"></i> Inspect Badge<span class="sr-only">: Google for Education Certified Educator Level 1</span>
+                            </button>
+                            <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_cert_verify_link">
+                                Verify <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> Google for Education Certified Educator Level 1 on Accredible (opens in new tab)</span>
+                            </a>
+                        </div>
+                    </article>
                 </div>
 
-                <!-- Academic References (proper h3 heading level under h2) -->
-                <div class="shihab_refs_grid">
+                <!-- Academic References & Bilingual Readiness (Balanced 3-Column Row) -->
+                <div class="shihab_endorse_grid">
                     <div class="glass-card shihab_ref_card">
                         <div class="shihab_ref_badge" aria-hidden="true">TH</div>
                         <div>
@@ -1185,18 +1363,32 @@
                             </p>
                         </div>
                     </div>
+                    <div class="glass-card shihab_ref_card">
+                        <div class="shihab_ref_badge" style="background:var(--tag-blue-bg); color:var(--primary-text);" aria-hidden="true"><i class="fas fa-language"></i></div>
+                        <div>
+                            <h3>LANGUAGES &amp; GLOBAL READINESS</h3>
+                            <p>
+                                Fluent in <strong>English</strong> &amp; native <strong>Bengali</strong>, supporting international remote teams across Australia, the UK, and Bangladesh.
+                            </p>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Horizontal Featured Credential Wallet Banner -->
                 <div class="shihab_featured_banner">
                     <div>
                         <span class="shihab_verified_pill"><i class="fas fa-shield-alt" aria-hidden="true"></i> Official Accredible Digital Wallet</span>
-                        <h3>Verify All 5 Google &amp; Gemini Credentials</h3>
-                        <p>Inspect live cryptographic verification badges issued directly by Google for Education on Accredible.</p>
+                        <h3>Explore &amp; Verify All 5 Google &amp; Gemini Badges</h3>
+                        <p>Browse the dedicated Certifications gallery with competency breakdowns or inspect live cryptographic credentials directly on Google Accredible.</p>
                     </div>
-                    <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                        Open Accredible Wallet <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in new tab)</span>
-                    </a>
+                    <div class="shihab_featured_banner_actions">
+                        <a href="front/certifications" class="btn-secondary">
+                            <i class="fas fa-award" aria-hidden="true"></i> Full Certifications Page
+                        </a>
+                        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                            Open Accredible Wallet <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="sr-only"> (opens in new tab)</span>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1229,7 +1421,7 @@
                 <div class="shihab_trust_row">
                     <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> 7+ Years Engineering</span>
                     <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> Remote &amp; Global Ready</span>
-                    <span class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> 5 Google Certifications</span>
+                    <a href="front/certifications" class="shihab_trust_item"><i class="fas fa-check" aria-hidden="true"></i> 5 Google Certifications</a>
                 </div>
             </div>
         </section>
@@ -1254,13 +1446,15 @@
             <a href="./">Mehedi Hasan Shihab</a>
             <a href="tools/">All 17 Tools &amp; Software Suites</a>
             <a href="front/projects">Notable Projects Archive</a>
+            <a href="front/certifications">Verified Google Certifications (5)</a>
             <a href="front/contact">Contact</a>
         </footer>
     </div>
 
-    <script src="js/load-components.js?v=3.2" defer></script>
+    <script src="js/load-components.js?v=3.4" defer></script>
     <script src="js/theme.js?v=3.2" defer></script>
     <script src="js/portfolio-uupm.js?v=3.3" defer></script>
+    <script src="js/certifications.js?v=3.4" defer></script>
     <script src="js/shihab-security.js" defer></script>
     <script>
         if ('serviceWorker' in navigator) {

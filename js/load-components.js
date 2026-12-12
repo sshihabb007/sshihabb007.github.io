@@ -158,7 +158,7 @@
 
         // Fetch header and footer in parallel for lowest latency
         try {
-            const cacheBuster = '?v=3.2';
+            const cacheBuster = '?v=3.4';
             const [headerRes, footerRes] = await Promise.all([
                 headerPlaceholder ? fetch(basePath + 'components/header.html' + cacheBuster) : Promise.resolve(null),
                 footerPlaceholder ? fetch(basePath + 'components/footer.html' + cacheBuster) : Promise.resolve(null)
@@ -209,6 +209,12 @@
             if (shihab_projLink) {
                 shihab_projLink.classList.add('active');
                 shihab_projLink.setAttribute('aria-current', 'page');
+            }
+        } else if (shihab_normPath.includes('/front/certifications')) {
+            const shihab_certLink = document.querySelector('.nav-links a[href*="front/certifications"]');
+            if (shihab_certLink) {
+                shihab_certLink.classList.add('active');
+                shihab_certLink.setAttribute('aria-current', 'page');
             }
         } else if (shihab_normPath.includes('/front/contact')) {
             const shihab_contactBtn = document.querySelector('.shihab_nav_cta');

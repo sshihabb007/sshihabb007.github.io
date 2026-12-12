@@ -7,6 +7,7 @@
 - [Portfolio Home](https://sshihabb007.github.io/): Full engineering profile covering career timeline, core tech stacks (Rust 2024, Next.js 15, React 19, TypeScript, Node.js, PostgreSQL, C#/.NET/WPF, PHP/Laravel, Python/Vertex AI, Oracle PL/SQL, WordPress security), 29+ projects, 17 tools & suites, and 5 verified Google certifications.
 - [17 Software Suites & Web Tools Hub](https://sshihabb007.github.io/tools/): Complete searchable catalog of 5 flagship open-source software suites and 12 interactive web platforms & browser utilities with full technical specs and direct GitHub release downloads.
 - [Notable Software & AI Projects Archive (29 Projects)](https://sshihabb007.github.io/front/projects): Technical breakdowns of flagship systems, open-source repositories, and production client platforms across Australia, the UK, and Bangladesh.
+- [Verified Google Certifications & Badges (5 Badges)](https://sshihabb007.github.io/front/certifications): Official badge gallery, competency breakdown, and Accredible verification links for Gemini Certified Educator, Gemini Certified Faculty, Gemini Certified University Student, Google for Education Certified Educator Level 2, and Level 1.
 - [Contact & Resume](https://sshihabb007.github.io/front/contact): Direct channels (`sshihabb007@gmail.com`), LinkedIn, GitHub, Google Credentials Wallet, and downloadable CV.
 
 ## Flagship Open-Source Software Suites (5)
@@ -38,10 +39,10 @@
 - **Web Developer (Remote) — MAC Technology Australia Pty Ltd** (Nov 2022–Present, Nailsworth, SA): Remote production delivery across Australia including AIELTS (`https://aielts.com.au/`), SilverSprig Aged Care (`https://silversprig.com.au/`), Locus Services (`https://locusservices.com.au/`), Themis Family Lawyers (`https://themisfamilylawyers.com.au/`), and MAC Technology (`https://mactechnology.com.au/`).
 - **Officer, IT — i-Global Services** (Sep 2019–Mar 2020, Dhaka, BD): Web development, enterprise IT support, and graphic design.
 - **Education — American International University-Bangladesh (AIUB)**: M.Sc. in Computer Science (CGPA 3.77/4.00; AI, Machine Learning & Agentic Systems) and B.Sc. in Computer Science & Engineering (CGPA 3.65/4.00).
-- [5 Verified Google for Education & Gemini Certifications (Accredible Wallet)](https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet): Google Certified Educator Level 1, Google Certified Educator Level 2, Gemini Certified Educator, Gemini Certified Faculty, and Gemini Certified University Student.
+- [5 Verified Google for Education & Gemini Certifications (Accredible Wallet)](https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet): Google for Education Certified Educator Level 1, Google for Education Certified Educator Level 2, Gemini Certified Educator, Gemini Certified Faculty, and Gemini Certified University Student.
 
 ## Optional
 
 - [GitHub Profile (@sshihabb007)](https://github.com/sshihabb007): 22+ public open-source repositories across Rust, TypeScript/Next.js, C#/.NET, JavaScript MV3, PHP/Laravel, Oracle PL/SQL, Java, and C++.
 - [LinkedIn Profile](https://www.linkedin.com/in/mehedi-hasan-shihab): Professional engineering profile and work history.
-- [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Machine-readable index of all 15 canonical site URLs.
+- [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Machine-readable index of all 16 canonical site URLs.

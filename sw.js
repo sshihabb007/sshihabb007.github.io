@@ -1,18 +1,25 @@
-const CACHE_NAME = 'sshihabb007-pwa-v28';
+const CACHE_NAME = 'sshihabb007-pwa-v30';
 const CORE_SHELL_ASSETS = [
     './',
     './manifest.json',
-    './css/style.css?v=3.2',
+    './css/style.css?v=3.4',
     './js/theme.js?v=3.2',
-    './js/load-components.js?v=3.2',
+    './js/load-components.js?v=3.4',
     './js/portfolio-uupm.js?v=3.3',
+    './js/certifications.js?v=3.4',
     './js/shihab-security.js',
     './asset/fav.png',
     './asset/og-card.jpg',
-    './components/header.html?v=3.2',
-    './components/footer.html?v=3.2',
+    './asset/badges/gemini-certified-educator.webp',
+    './asset/badges/gemini-certified-faculty.webp',
+    './asset/badges/gemini-certified-university-student.webp',
+    './asset/badges/google-certified-educator-level-2.webp',
+    './asset/badges/google-certified-educator-level-1.webp',
+    './components/header.html?v=3.4',
+    './components/footer.html?v=3.4',
     './tools/',
     './front/projects',
+    './front/certifications',
     './front/contact'
 ];
 
