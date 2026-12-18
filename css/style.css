@@ -227,7 +227,8 @@ body {
   color: var(--tag-orange-text) !important;
 }
 
-body.light-mode .nav-dropdown-content a.shihab_nav_dropdown_games {
+body.light-mode .nav-dropdown-content a.shihab_nav_dropdown_games,
+html[data-animation-mode="sketch"] .nav-dropdown-content a.shihab_nav_dropdown_games {
   color: #B45309 !important;
 }
 

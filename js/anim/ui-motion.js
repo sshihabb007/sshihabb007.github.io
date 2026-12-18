@@ -138,10 +138,11 @@ function initSmoothAnchors() {
 /* ---------- 2. Desktop Floating Animation Picker (.anim-picker in #home) ---------- */
 
 function mountDesktopPicker(homeEl) {
-  if (!homeEl || !supportsWebGL() || homeEl.querySelector('.anim-picker')) return;
+  const host = homeEl || document.body;
+  if (!host || !supportsWebGL() || document.querySelector('.anim-picker')) return;
 
   const picker = document.createElement('div');
-  picker.className = 'anim-picker';
+  picker.className = homeEl ? 'anim-picker' : 'anim-picker anim-picker--fixed';
   picker.dataset.open = 'false';
 
   const curMode = getAnimationMode();
@@ -172,7 +173,7 @@ function mountDesktopPicker(homeEl) {
     </div>
   `;
 
-  homeEl.appendChild(picker);
+  host.appendChild(picker);
 
   const headBtn = picker.querySelector('.anim-picker__head');
   const curIconSlot = picker.querySelector('.anim-picker__cur');
@@ -361,7 +362,7 @@ function enhanceNavbar(navEl) {
 
     menu.addEventListener('keydown', (e) => {
       if (e.key === 'Tab') {
-        setDdOpen(false, false);
+        setDdOpen(false, true);
         return;
       }
       if (!['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'Home', 'End'].includes(e.key)) return;
@@ -421,10 +422,22 @@ function enhanceNavbar(navEl) {
 
     const sectionIds = ['home', 'education', 'skills', 'services', 'experience', 'projects', 'tools', 'certifications', 'contact'];
     let cachedSections = [];
-    let currentSec = 'home';
+    const resolveInnerRoute = () => {
+      const p = window.location.pathname.toLowerCase();
+      if (p.includes('/front/projects')) return 'projects';
+      if (p.includes('/front/certifications')) return 'certifications';
+      if (p.includes('/tools')) return 'tools';
+      if (p.includes('/front/contact')) return 'contact';
+      return 'home';
+    };
+    let currentSec = document.getElementById('home') ? 'home' : resolveInnerRoute();
     let scrollRaf = 0;
 
     const measureSections = () => {
+      if (!document.getElementById('home')) {
+        cachedSections = [];
+        return;
+      }
       cachedSections = sectionIds
         .map((id) => {
           const el = document.getElementById(id);
@@ -464,7 +477,7 @@ function enhanceNavbar(navEl) {
       scrollRaf = 0;
       const sy = window.scrollY;
       navEl.classList.toggle('is-scrolled', sy > 56);
-      if (isProgrammaticScroll) return;
+      if (isProgrammaticScroll || !cachedSections.length) return;
       const cutoff = sy + window.innerHeight / 3;
       let active = 'home';
       for (const s of cachedSections) {
@@ -492,7 +505,7 @@ function enhanceNavbar(navEl) {
     window.addEventListener('scroll', scheduleScroll, { passive: true });
     window.addEventListener('resize', debouncedMeasure, { passive: true });
     window.addEventListener('shihab:nav-target', (e) => {
-      if (e.detail) {
+      if (e.detail && document.getElementById('home')) {
         currentSec = e.detail;
         syncIndicator();
       }
@@ -501,7 +514,7 @@ function enhanceNavbar(navEl) {
     if (typeof ResizeObserver !== 'undefined') {
       const ro = new ResizeObserver(debouncedMeasure);
       ro.observe(navLinks);
-      if (document.body) ro.observe(document.body);
+      if (document.body && document.getElementById('home')) ro.observe(document.body);
     }
     document.fonts?.ready.then(() => {
       measureSections();

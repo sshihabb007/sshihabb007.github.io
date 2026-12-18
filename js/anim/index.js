@@ -6,9 +6,10 @@ import {
   onAnimationModeChange,
   syncThemeClass,
   supportsWebGL,
+  prefersReducedMotion,
   requestIdle
 } from './core.js';
-import { initUiMotion } from './ui-motion.js';
+import { initUiMotion } from './ui-motion.js?v=1.5';
 
 function bootAnimationSystem() {
   if (!document.body || !document.body.classList.contains('shihab-home-v6')) return;
@@ -62,7 +63,7 @@ function bootAnimationSystem() {
   let bgDispose = null;
   let cancelBgIdle = null;
   let bgGen = 0;
-  let bgDemandReached = window.scrollY > 120;
+  let bgDemandReached = !homeEl || window.scrollY > 120;
 
   const syncBackgroundLayer = (modeId) => {
     const gen = ++bgGen;
@@ -81,6 +82,8 @@ function bootAnimationSystem() {
 
     if (bgDispose || !bgDemandReached) return;
 
+    if (!homeEl && prefersReducedMotion()) return;
+
     const mountFallback2D = () => {
       import('./network-fallback-2d.js')
         .then(({ createNetworkFallback2D }) => {
@@ -98,7 +101,7 @@ function bootAnimationSystem() {
 
     cancelBgIdle = requestIdle(() => {
       if (gen !== bgGen || getAnimationMode() === 'sketch' || bgDispose) return;
-      import('./network-scene.js')
+      import('./network-scene.js?v=1.5')
         .then(({ createNetworkScene }) => {
           if (gen !== bgGen || getAnimationMode() === 'sketch' || bgDispose) return;
           try {
@@ -112,7 +115,7 @@ function bootAnimationSystem() {
           console.warn('[NetworkScene] import failed, falling back to 2D:', err);
           if (gen === bgGen) mountFallback2D();
         });
-    }, 350);
+    }, homeEl ? 350 : 900);
   };
 
   // Defer second WebGL context until user scrolls near below-the-fold sections (saves initial TBT/VRAM)

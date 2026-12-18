@@ -38,7 +38,7 @@ export function createNetworkScene(container) {
     width: Math.max(1, window.innerWidth),
     height: Math.max(1, window.innerHeight)
   };
-  const maxDpr = Math.min(window.devicePixelRatio || 1, coarse ? 1.5 : 2);
+  const maxDpr = Math.min(window.devicePixelRatio || 1, coarse ? 1 : 1.5);
 
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: 'default' });
   renderer.setPixelRatio(maxDpr);
@@ -80,7 +80,8 @@ export function createNetworkScene(container) {
     camZ
   };
 
-  let curSection = DEFAULT_SECTION;
+  const bodySection = document.body?.dataset?.bgSection;
+  let curSection = bodySection && SECTION_TINTS[bodySection] ? bodySection : DEFAULT_SECTION;
   const curTint = new THREE.Color();
   const tgtTint = new THREE.Color();
   const getSectionColor = () => (SECTION_TINTS[curSection] || SECTION_TINTS[DEFAULT_SECTION])[dark ? 0 : 1];
@@ -94,25 +95,27 @@ export function createNetworkScene(container) {
   let navH = 72;
   let maxScroll = 1;
   let sectionOffsets = [];
-  let homeCovers = true;
+  let homeCovers = Boolean(homeEl);
   let scrollProgress = 0;
   let lastScrollY = window.scrollY;
   let smoothedSpeed = 0;
 
   const measureLayout = () => {
-    const nav = document.querySelector('nav.navbar');
-    navH = nav ? nav.offsetHeight : 72;
     maxScroll = Math.max(1, document.documentElement.scrollHeight - size.height);
     if (homeEl) {
+      const nav = document.querySelector('nav.navbar');
+      navH = nav ? nav.offsetHeight : 72;
       const hr = homeEl.getBoundingClientRect();
       homeDocTop = hr.top + window.scrollY;
       homeDocBottom = hr.bottom + window.scrollY;
+      sectionOffsets = SECTION_IDS.map((id) => {
+        const el = document.getElementById(id);
+        if (!el) return null;
+        return { id, top: el.getBoundingClientRect().top + window.scrollY };
+      }).filter(Boolean);
+    } else {
+      sectionOffsets = [];
     }
-    sectionOffsets = SECTION_IDS.map((id) => {
-      const el = document.getElementById(id);
-      if (!el) return null;
-      return { id, top: el.getBoundingClientRect().top + window.scrollY };
-    }).filter(Boolean);
     syncFromScroll();
   };
 
@@ -141,7 +144,7 @@ export function createNetworkScene(container) {
   let disposed = false;
 
   const startLoop = () => {
-    if (running || reduced || document.hidden || ctxLost || homeCovers) return;
+    if (running || !activeMode || reduced || document.hidden || ctxLost || homeCovers) return;
     running = true;
     lastTs = performance.now();
     lastScrollY = window.scrollY;
@@ -154,7 +157,7 @@ export function createNetworkScene(container) {
   };
 
   const syncPlayState = () => {
-    if (!document.hidden && !ctxLost && !homeCovers && !reduced) startLoop();
+    if (activeMode && !document.hidden && !ctxLost && !homeCovers && !reduced) startLoop();
     else stopLoop();
   };
 
@@ -170,10 +173,15 @@ export function createNetworkScene(container) {
         syncPlayState();
       }
     } else {
+      const prevCovers = homeCovers;
       homeCovers = false;
+      if (homeCovers !== prevCovers) {
+        syncPlayState();
+      }
     }
 
-    let active = DEFAULT_SECTION;
+    if (!sectionOffsets.length) return;
+    let active = bodySection && SECTION_TINTS[bodySection] ? bodySection : DEFAULT_SECTION;
     const threshold = sy + size.height * 0.45;
     for (const s of sectionOffsets) {
       if (s.top <= threshold) active = s.id;
@@ -328,7 +336,7 @@ export function createNetworkScene(container) {
     if (e.button !== 0 && e.pointerType === 'mouse') return;
     if (
       e.target?.closest?.(
-        'a,button,input,textarea,select,[role="radio"],.anim-picker,.anim-dd,.shihab_modal_backdrop,.color-switcher-container'
+        'a,button,input,textarea,select,[role="button"],[role="radio"],dialog,.anim-picker,.anim-dd,.shihab_modal_backdrop,.color-switcher-container'
       )
     ) {
       return;
@@ -337,9 +345,15 @@ export function createNetworkScene(container) {
   };
   window.addEventListener('pointerdown', onPointerDown, { passive: true });
 
-  const onResize = () => {
-    size.width = Math.max(1, window.innerWidth);
-    size.height = Math.max(1, window.innerHeight);
+  let resizeTimer = 0;
+  const applyResize = () => {
+    const nextW = Math.max(1, window.innerWidth);
+    const nextH = Math.max(1, window.innerHeight);
+    if (coarse && nextW === size.width && Math.abs(nextH - size.height) < 120) {
+      return;
+    }
+    size.width = nextW;
+    size.height = nextH;
     ctx.compact = coarse || window.innerWidth < 768;
     renderer.setSize(size.width, size.height, false);
     camera.aspect = size.width / size.height;
@@ -349,6 +363,10 @@ export function createNetworkScene(container) {
     activeMode?.resize?.();
     if (reduced && activeMode) renderStatic();
   };
+  const onResize = () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(applyResize, 150);
+  };
   window.addEventListener('resize', onResize, { passive: true });
   window.addEventListener('scroll', syncFromScroll, { passive: true });
 
@@ -357,7 +375,7 @@ export function createNetworkScene(container) {
     window.clearTimeout(roTimer);
     roTimer = window.setTimeout(measureLayout, 150);
   });
-  if (document.body) ro.observe(document.body);
+  if (document.body && homeEl && !reduced) ro.observe(document.body);
 
   const onVis = () => syncPlayState();
   document.addEventListener('visibilitychange', onVis);
@@ -369,19 +387,19 @@ export function createNetworkScene(container) {
   };
   const onContextRestored = () => {
     ctxLost = false;
-    syncPlayState();
+    switchMode(getAnimationMode());
   };
   canvas.addEventListener('webglcontextlost', onContextLost);
   canvas.addEventListener('webglcontextrestored', onContextRestored);
 
   measureLayout();
   switchMode(getAnimationMode());
-  syncPlayState();
 
   return () => {
     disposed = true;
     window.clearTimeout(swapTimer);
     window.clearTimeout(roTimer);
+    window.clearTimeout(resizeTimer);
     stopLoop();
     unsubMode();
     unsubTheme();

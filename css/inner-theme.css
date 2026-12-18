@@ -1,0 +1,801 @@
+/* ==========================================================================
+   Mehedi Hasan Shihab — Unified Inner Page Theme Bridge (shihab-inner-page)
+   Brings 1:1 Homepage theme parity (Dark/Light palette, Syne + Inter type,
+   10 animation modes including Code / Wild Fire / Sketch, glass navbar,
+   floating animation picker, and ambient WebGL layering) to Notable Projects
+   and Certifications pages.
+   ========================================================================== */
+
+html:has(body.shihab-inner-page) {
+  scroll-padding-bottom: 104px;
+}
+
+/* 1. Layering above fixed #shihab_bg_scene & .sketch-backdrop */
+body.shihab-home-v6.shihab-inner-page > header,
+body.shihab-home-v6.shihab-inner-page > main,
+body.shihab-home-v6.shihab-inner-page #site-footer,
+body.shihab-home-v6.shihab-inner-page > footer {
+  position: relative;
+  z-index: 2;
+}
+
+body.shihab-home-v6.shihab-inner-page > footer {
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-top-color: var(--border);
+}
+
+/* Restore native cursor & hide custom cursors whenever a Top-Layer <dialog> is open */
+html:has(dialog.shihab_badge_dialog[open]),
+html:has(dialog.shihab_badge_dialog[open]) body,
+dialog.shihab_badge_dialog[open] {
+  cursor: auto !important;
+}
+
+dialog.shihab_badge_dialog[open] a,
+dialog.shihab_badge_dialog[open] button {
+  cursor: pointer !important;
+}
+
+html:has(dialog.shihab_badge_dialog[open]) .cursor-dot,
+html:has(dialog.shihab_badge_dialog[open]) .cursor-outline,
+html:has(dialog.shihab_badge_dialog[open]) .cyber-xhair {
+  display: none !important;
+}
+
+/* Ensure span children inside Syne / Code / Sketch controls inherit parent display font */
+body.shihab-home-v6.shihab-inner-page :is(
+  .shihab_proj_pill,
+  .shihab_proj_expand_btn,
+  .shihab_certs_filter_btn,
+  .shihab_pill_btn,
+  .shihab_section_label,
+  .shihab_badge_btn_inspect,
+  .shihab_badge_verify_link,
+  .shihab_badge_tag,
+  .col-link a
+) span {
+  font-family: inherit;
+}
+
+/* Accessible Focus Rings Across All Inner-Page Landmarks & Top-Layer Dialogs */
+body.shihab-home-v6.shihab-inner-page :is(a, button, input, textarea, [tabindex="0"]):focus-visible,
+dialog.shihab_badge_dialog :is(a, button):focus-visible {
+  outline: 2px solid var(--shihab-accent, var(--accent));
+  outline-offset: 2px;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-summary:focus-visible {
+  outline: 2px solid var(--shihab-accent, var(--accent));
+  outline-offset: -3px;
+  border-radius: 16px;
+}
+
+/* 2. Fixed Desktop Animation Picker (positioned cleanly above bottom edge) */
+.anim-picker--fixed {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 950;
+  animation: fadeUp 0.55s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Switch inner-page picker to navbar dropdown on narrow desktop/tablet so it never collides with bottom-left Color Switcher */
+@media (max-width: 1024px) {
+  body.shihab-home-v6.shihab-inner-page .anim-picker--fixed {
+    display: none !important;
+  }
+  body.shihab-home-v6.shihab-inner-page .anim-dd {
+    display: block;
+  }
+}
+
+.anim-dd__menu {
+  max-height: calc(100dvh - 88px);
+  overflow-y: auto;
+}
+
+/* Lift Back-to-Top cleanly above fixed desktop Animation Picker */
+body.shihab-home-v6.shihab-inner-page .back-to-top {
+  bottom: 84px;
+  right: 28px;
+  background-color: var(--surface);
+  color: var(--shihab-text, var(--text));
+  border: 1px solid var(--border);
+  box-shadow: var(--card-glow-default);
+}
+
+body.shihab-home-v6.shihab-inner-page .back-to-top:hover {
+  border-color: var(--shihab-accent, var(--accent));
+  color: var(--shihab-accent-text, var(--accent));
+}
+
+@media (max-width: 1024px) {
+  body.shihab-home-v6.shihab-inner-page .back-to-top {
+    bottom: 24px;
+    right: 20px;
+  }
+}
+
+/* 3. Unified Inner Page Hero (Matches Homepage Section Header & Aura) */
+body.shihab-home-v6.shihab-inner-page .shihab_inner_hero {
+  position: relative;
+  text-align: center;
+  max-width: 1200px;
+  margin: 24px auto 28px;
+  padding: 46px 28px 38px;
+  border-radius: 24px;
+  background:
+    var(--mode-card-wash),
+    radial-gradient(640px circle at 16% 0%, color-mix(in srgb, var(--shihab-accent, var(--accent)) 16%, transparent), transparent 60%),
+    radial-gradient(560px circle at 84% 12%, color-mix(in srgb, var(--accent2) 13%, transparent), transparent 60%),
+    color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  box-shadow: var(--card-glow-default);
+  overflow: hidden;
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--shihab-accent, var(--accent)), var(--accent2), var(--accent3));
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title {
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+  background: linear-gradient(110deg, var(--text) 0%, var(--shihab-accent, var(--accent)) 52%, var(--accent2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Light Mode WCAG AA Large-Text Contrast (>= 5.9:1) for Gradient Hero H1s */
+html:not(.dark) body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+html:not(.dark) body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+  background: linear-gradient(110deg, #1e293b 0%, #1d4ed8 52%, #0369a1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_sub {
+  max-width: 680px;
+  margin: 16px auto 26px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_stat {
+  min-width: 152px;
+  padding: 12px 18px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--surface2) 88%, transparent);
+  border: 1px solid var(--border);
+  transition: transform 0.24s ease, border-color 0.24s ease;
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_stat:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--shihab-accent, var(--accent)) 55%, var(--border));
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_stat strong {
+  display: block;
+  font-family: 'Syne', 'Inter', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--shihab-accent-text);
+  line-height: 1.2;
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_stat span {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+body.shihab-home-v6.shihab-inner-page .shihab_inner_actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* 4. Notable Projects Interactive Filter Toolbar & Elevated Accordion Cards */
+body.shihab-home-v6.shihab-inner-page .projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4px 24px 84px;
+}
+
+.shihab_proj_toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  border-radius: 20px;
+  background: var(--mode-card-wash), color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  box-shadow: var(--card-glow-default);
+}
+
+.shihab_proj_toolbar_top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.shihab_proj_search_wrap {
+  position: relative;
+  flex: 1 1 300px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.shihab_proj_search_icon {
+  position: absolute;
+  left: 14px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  pointer-events: none;
+}
+
+.shihab_proj_search_input {
+  width: 100%;
+  padding: 10px 42px 10px 38px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--muted) 52%, var(--border));
+  background: color-mix(in srgb, var(--bg) 78%, var(--surface2));
+  color: var(--shihab-text, var(--text));
+  font-size: 0.92rem;
+  line-height: 1.4;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shihab_proj_search_input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.shihab_proj_search_input::placeholder {
+  color: var(--muted);
+}
+
+body.shihab-home-v6.shihab-inner-page main .shihab_proj_search_input:focus-visible {
+  outline: 2px solid var(--shihab-accent, var(--accent));
+  outline-offset: 2px;
+  border-color: var(--shihab-accent, var(--accent));
+  box-shadow: none;
+}
+
+.shihab_proj_search_clear {
+  position: absolute;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--muted) 52%, var(--border));
+  background: var(--surface);
+  color: var(--shihab-text, var(--text));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.shihab_proj_search_clear[hidden] {
+  display: none;
+}
+
+.shihab_proj_toolbar_meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.shihab_proj_count_text {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.shihab_proj_expand_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--muted) 52%, var(--border));
+  background: var(--surface2);
+  color: var(--shihab-text, var(--text));
+  font-family: 'Syne', 'Inter', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_proj_expand_btn:hover:not(:disabled) {
+  border-color: var(--shihab-accent, var(--accent));
+  color: var(--shihab-accent-text);
+  transform: translateY(-1px);
+}
+
+.shihab_proj_expand_btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.shihab_proj_pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.shihab_proj_pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--muted) 45%, var(--border));
+  background: color-mix(in srgb, var(--surface2) 86%, transparent);
+  color: var(--muted);
+  font-family: 'Syne', 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_proj_pill:hover {
+  border-color: var(--shihab-accent, var(--accent));
+  color: var(--shihab-text, var(--text));
+  transform: translateY(-1px);
+}
+
+.shihab_proj_pill[aria-pressed="true"] {
+  background: var(--shihab-accent-fill);
+  border-color: var(--shihab-accent-fill);
+  color: #ffffff;
+  box-shadow: 0 6px 18px -6px color-mix(in srgb, var(--shihab-accent, var(--accent)) 70%, transparent);
+}
+
+.shihab_proj_pill_num {
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  background: color-mix(in srgb, var(--text) 9%, transparent);
+  color: inherit;
+}
+
+.shihab_proj_pill[aria-pressed="true"] .shihab_proj_pill_num {
+  background: rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+}
+
+.shihab_proj_empty {
+  text-align: center;
+  padding: 44px 20px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--muted) 55%, var(--border));
+  color: var(--muted);
+}
+
+.shihab_proj_empty[hidden] {
+  display: none;
+}
+
+/* Elevated Homepage-Matched Accordion Table (Zero Per-Row backdrop-filter, CSS Grid 0fr->1fr) */
+body.shihab-home-v6.shihab-inner-page .projects-header-row {
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-family: 'Syne', 'Inter', sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row {
+  position: relative;
+  contain: layout style;
+  background: var(--mode-card-wash), color-mix(in srgb, var(--surface) 95%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--card-glow-default);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row[hidden] {
+  display: none !important;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--shihab-accent, var(--accent)) 58%, var(--border));
+  background: var(--mode-card-wash), color-mix(in srgb, var(--surface2) 96%, transparent);
+  box-shadow: var(--card-glow-hover);
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row.active {
+  border-color: var(--shihab-accent, var(--accent));
+  background: var(--mode-card-wash), color-mix(in srgb, var(--surface) 97%, transparent);
+  box-shadow: var(--card-glow-hover);
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row.active::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--shihab-accent, var(--accent)), var(--accent2));
+}
+
+body.shihab-home-v6.shihab-inner-page .project-summary {
+  padding: 18px 22px;
+}
+
+body.shihab-home-v6.shihab-inner-page .col-title h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--shihab-text, var(--text));
+}
+
+body.shihab-home-v6.shihab-inner-page .col-title .tech-stack {
+  color: var(--shihab-accent-text);
+  font-size: 0.8rem;
+}
+
+body.shihab-home-v6.shihab-inner-page .col-type {
+  color: var(--muted);
+}
+
+body.shihab-home-v6.shihab-inner-page .col-link a {
+  background: color-mix(in srgb, #10b981 14%, transparent);
+  color: #34d399;
+  border: 1px solid color-mix(in srgb, #10b981 34%, transparent);
+  font-family: 'Syne', 'Inter', sans-serif;
+  letter-spacing: 0.03em;
+  min-height: 28px;
+}
+
+body.shihab-home-v6.shihab-inner-page.light-mode .col-link a {
+  background: rgba(4, 120, 87, 0.1);
+  color: #047857;
+  border-color: rgba(4, 120, 87, 0.3);
+}
+
+body.shihab-home-v6.shihab-inner-page .col-link a:hover {
+  background: #047857;
+  border-color: #047857;
+  color: #ffffff;
+}
+
+/* Zero-Reflow CSS Grid Accordion Expansion (eliminates scrollHeight reads & zoom clipping) */
+body.shihab-home-v6.shihab-inner-page .project-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  max-height: none !important;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--bg) 56%, var(--surface2));
+  transition: grid-template-rows 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row.active .project-details {
+  grid-template-rows: 1fr;
+  border-top: 1px solid var(--border);
+}
+
+body.shihab-home-v6.shihab-inner-page .project-details-content {
+  overflow: hidden;
+  min-height: 0;
+  padding: 0 24px;
+  color: var(--muted);
+  transition: padding 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body.shihab-home-v6.shihab-inner-page .project-row.active .project-details-content {
+  padding: 24px 24px 26px;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-details-content h4 {
+  color: var(--shihab-text, var(--text));
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-details-content strong {
+  color: var(--shihab-text, var(--text));
+}
+
+body.shihab-home-v6.shihab-inner-page .project-details-content a {
+  color: var(--shihab-accent-text) !important;
+}
+
+body.shihab-home-v6.shihab-inner-page .project-details-content code {
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: 0.84em;
+  background: color-mix(in srgb, var(--shihab-accent, var(--accent)) 12%, var(--surface2));
+  color: var(--shihab-accent-text);
+  border: 1px solid color-mix(in srgb, var(--shihab-accent, var(--accent)) 22%, var(--border));
+}
+
+/* WCAG AA Tag Contrast Hardening Across Dark, Light & Sketch Modes */
+body.shihab-home-v6.shihab-inner-page:not(.light-mode) .tag-blue { color: #60a5fa; background: rgba(59, 130, 246, 0.14); }
+body.shihab-home-v6.shihab-inner-page:not(.light-mode) .tag-purple { color: #c084fc; background: rgba(168, 85, 247, 0.14); }
+body.shihab-home-v6.shihab-inner-page:not(.light-mode) .tag-green { color: #34d399; background: rgba(16, 185, 129, 0.14); }
+body.shihab-home-v6.shihab-inner-page:not(.light-mode) .tag-orange { color: #fbbf24; background: rgba(245, 158, 11, 0.14); }
+body.shihab-home-v6.shihab-inner-page:not(.light-mode) .tag-pink { color: #f472b6; background: rgba(236, 72, 153, 0.14); }
+
+body.shihab-home-v6.shihab-inner-page.light-mode .tag-blue { color: #1d4ed8; background: rgba(37, 99, 235, 0.1); }
+body.shihab-home-v6.shihab-inner-page.light-mode .tag-purple { color: #7e22ce; background: rgba(126, 34, 206, 0.1); }
+body.shihab-home-v6.shihab-inner-page.light-mode .tag-green { color: #047857; background: rgba(4, 120, 87, 0.1); }
+body.shihab-home-v6.shihab-inner-page.light-mode .tag-orange { color: #b45309; background: rgba(180, 83, 9, 0.1); }
+body.shihab-home-v6.shihab-inner-page.light-mode .tag-pink { color: #be185d; background: rgba(190, 24, 93, 0.1); }
+
+/* 5. Special Mode Theme Overhauls for Inner Pages (Code, Wild Fire, Sketch) */
+
+/* ---- CODE MODE ---- */
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page h4 {
+  font-family: var(--mode-font) !important;
+}
+
+:where(html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page) :is(
+  .shihab_inner_hero,
+  .shihab_proj_toolbar,
+  .project-row,
+  .shihab_certs_hero,
+  .shihab_badge_card,
+  .shihab_certs_matrix_section,
+  dialog.shihab_badge_dialog
+) {
+  border-radius: 8px;
+  border-color: color-mix(in srgb, var(--accent) 44%, var(--border));
+  box-shadow: inset 3px 0 color-mix(in srgb, var(--accent) 55%, transparent), var(--card-glow-default);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .project-row:hover,
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .project-row.active,
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .shihab_badge_card:hover {
+  border-color: var(--accent);
+  box-shadow: inset 3px 0 var(--accent), var(--card-glow-hover);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .project-row.active::before {
+  display: none;
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--accent);
+  text-shadow: 0 0 18px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .shihab_proj_pill[aria-pressed="true"],
+html[data-animation-mode="code"] body.shihab-home-v6.shihab-inner-page .shihab_certs_filter_btn[aria-pressed="true"] {
+  background: linear-gradient(115deg, #8d1834, #b91c43 58%, #c92146) !important;
+  border-color: #ff6679 !important;
+  border-radius: 6px;
+}
+
+/* ---- WILD FIRE MODE ---- */
+html[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page h4 {
+  font-family: var(--mode-font) !important;
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+html[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+  background: linear-gradient(110deg, var(--accent3), var(--accent2), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html:not(.dark)[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+html:not(.dark)[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+  background: linear-gradient(110deg, #991b1b, #b92b15, #c2410c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_proj_pill[aria-pressed="true"],
+html[data-animation-mode="wildfire"] body.shihab-home-v6.shihab-inner-page .shihab_certs_filter_btn[aria-pressed="true"] {
+  background: linear-gradient(115deg, #991b1b, #b92b15 58%, #c2410c) !important;
+  border-color: #ea580c !important;
+  color: #ffffff !important;
+}
+
+/* ---- SKETCH MODE ---- */
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_inner_hero,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_proj_toolbar,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .project-row,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_certs_hero,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_badge_card,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_certs_matrix_section,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page dialog.shihab_badge_dialog {
+  background: rgba(255, 254, 250, 0.95) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1.5px solid #d7cbbb !important;
+  border-radius: 15px 13px 16px 12px !important;
+  box-shadow: 2px 3px rgba(83, 69, 48, 0.14) !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page > footer {
+  background: rgba(255, 253, 247, 0.96) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: #28231f !important;
+  text-decoration: underline wavy #e94873;
+  text-underline-offset: 8px;
+  text-decoration-thickness: 1.8px;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_proj_pill,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_certs_filter_btn,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_proj_expand_btn,
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_badge_btn_inspect {
+  font-family: "Segoe Print", "Comic Sans MS", "Trebuchet MS", cursive !important;
+  border: 2px solid #8c8174 !important;
+  border-radius: 13px !important;
+  box-shadow: 2px 3px rgba(35, 31, 25, 0.14) !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_proj_pill[aria-pressed="true"],
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .shihab_certs_filter_btn[aria-pressed="true"] {
+  background-color: #1768c4 !important;
+  background-image: repeating-linear-gradient(164deg, transparent 0 5px, rgba(255, 255, 255, 0.08) 5px 7px) !important;
+  border-color: #124f96 !important;
+  color: #ffffff !important;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .col-link a {
+  background: #e9f9ef;
+  color: #0f6b3a;
+  border: 1.5px solid #229447;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .col-link a:hover {
+  background: #0f6b3a;
+  color: #ffffff;
+}
+
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .tag-blue { color: #1d4ed8; background: rgba(37, 99, 235, 0.1); }
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .tag-purple { color: #7e22ce; background: rgba(126, 34, 206, 0.1); }
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .tag-green { color: #047857; background: rgba(4, 120, 87, 0.1); }
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .tag-orange { color: #b45309; background: rgba(180, 83, 9, 0.1); }
+html[data-animation-mode="sketch"] body.shihab-home-v6.shihab-inner-page .tag-pink { color: #be185d; background: rgba(190, 24, 93, 0.1); }
+
+/* Mobile & Coarse-Pointer GPU Blur Offload (Phones + iPads/Tablets) */
+@media (max-width: 768px), (pointer: coarse) {
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_hero,
+  body.shihab-home-v6.shihab-inner-page .shihab_proj_toolbar,
+  body.shihab-home-v6.shihab-inner-page > footer,
+  body.shihab-home-v6.shihab-inner-page .shihab_certs_hero,
+  body.shihab-home-v6.shihab-inner-page .shihab_certs_matrix_section,
+  dialog.shihab_badge_dialog::backdrop {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}
+
+/* Mobile Inner Page Spacing */
+@media (max-width: 768px) {
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_hero {
+    margin: 12px 0 20px;
+    padding: 30px 16px 26px;
+    border-radius: 18px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .projects-container {
+    padding: 4px 14px 64px;
+  }
+
+  .shihab_proj_toolbar {
+    padding: 14px;
+    border-radius: 16px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .project-row {
+    border-radius: 14px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .project-summary {
+    padding: 16px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .project-details-content {
+    padding: 0 16px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .project-row.active .project-details-content {
+    padding: 18px 16px;
+  }
+
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_stat {
+    min-width: 120px;
+    flex: 1 1 110px;
+    padding: 10px 12px;
+  }
+}
+
+/* Windows Forced Colors (High Contrast Mode) Fallback */
+@media (forced-colors: active) {
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_hero_title,
+  body.shihab-home-v6.shihab-inner-page .shihab_certs_hero h1 {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    color: CanvasText !important;
+  }
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  .anim-picker--fixed {
+    animation: none !important;
+  }
+  body.shihab-home-v6.shihab-inner-page .project-row,
+  body.shihab-home-v6.shihab-inner-page .project-details,
+  body.shihab-home-v6.shihab-inner-page .project-details-content,
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_stat,
+  body.shihab-home-v6.shihab-inner-page .shihab_proj_pill,
+  body.shihab-home-v6.shihab-inner-page .shihab_proj_expand_btn {
+    transition: none !important;
+  }
+  body.shihab-home-v6.shihab-inner-page .project-row:hover,
+  body.shihab-home-v6.shihab-inner-page .shihab_inner_stat:hover,
+  body.shihab-home-v6.shihab-inner-page .shihab_proj_pill:hover,
+  body.shihab-home-v6.shihab-inner-page .shihab_proj_expand_btn:hover {
+    transform: none !important;
+  }
+}

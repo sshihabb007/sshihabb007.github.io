@@ -10,7 +10,7 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
-    <meta name="theme-color" content="#070B14">
+    <meta name="theme-color" content="#0f172a">
     <link rel="canonical" href="https://sshihabb007.github.io/front/certifications">
     <link rel="manifest" href="../manifest.json">
 
@@ -41,11 +41,14 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
     <link rel="stylesheet" href="../css/style.css?v=3.0">
-    <link rel="stylesheet" href="../css/certifications.css?v=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="../css/home-structure.css?v=1.2">
+    <link rel="stylesheet" href="../css/ayan-animations.css?v=1.4">
+    <link rel="stylesheet" href="../css/inner-theme.css?v=1.1">
+    <link rel="stylesheet" href="../css/certifications.css?v=1.2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     </noscript>
 
@@ -92,7 +95,7 @@
           "url": "https://sshihabb007.github.io/front/certifications",
           "name": "Google Certifications & Verified Badges — Mehedi Hasan Shihab",
           "description": "Official showcase of 5 verified Google for Education and Gemini AI certifications earned by Mehedi Hasan Shihab, verifiable via Google Accredible.",
-          "dateModified": "2026-12-12",
+          "dateModified": "2026-12-18",
           "inLanguage": "en",
           "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
           "breadcrumb": { "@id": "https://sshihabb007.github.io/front/certifications#breadcrumb" },
@@ -194,14 +197,17 @@
       ]
     }
     </script>
+    <script>try{var _t=localStorage.getItem('mehedi_theme')==='light';document.documentElement.classList.toggle('dark',!_t);var _m=localStorage.getItem('portfolio-animation-mode');var _valid=['galaxy','neural','code','waves','warp','tunnel','pulse','thunder','wildfire','sketch'];document.documentElement.dataset.animationMode=_valid.indexOf(_m)!==-1?_m:'galaxy';}catch(e){document.documentElement.classList.add('dark');document.documentElement.dataset.animationMode='galaxy';}</script>
 </head>
 
-<body>
+<body class="shihab-home-v6 shihab-inner-page" data-bg-section="certifications">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-537NPQRV" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <script>try{if(localStorage.getItem('mehedi_theme')==='light')document.body.classList.add('light-mode');}catch(e){}</script>
+
+    <a href="#main-content" class="shihab_skip_link">Skip to certifications</a>
 
     <!-- Shared Navbar -->
     <div id="site-header" data-basepath="../">
@@ -220,14 +226,15 @@
         </noscript>
     </div>
 
-    <main class="shihab_certs_page">
+    <main id="main-content" tabindex="-1" class="shihab_certs_page">
         <!-- Hero Banner -->
         <header class="shihab_certs_hero">
-            <div class="shihab_certs_eyebrow">
-                <i class="fas fa-award" aria-hidden="true"></i>
+            <div class="shihab_section_label">
+                <span class="shihab_section_label_dot" aria-hidden="true"></span>
                 <span>Google for Education &middot; Accredible Verified</span>
             </div>
             <h1>Official Google Certifications &amp; Badges</h1>
+            <div class="shihab_section_line" aria-hidden="true"></div>
             <p class="shihab_certs_hero_sub">
                 5 officially issued digital credentials earned by <strong>Mehedi Hasan Shihab</strong> spanning Google Gemini Generative AI and Google for Education Educator certification tracks. Click any badge to inspect up close or verify directly on Google Accredible.
             </p>
@@ -246,11 +253,13 @@
                 </div>
             </div>
             <div class="shihab_certs_hero_actions">
-                <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 10px 22px;" onclick="if(typeof gtag==='function')gtag('event','cert_verify_click',{source_page:'certifications',cert_title:'wallet'});">
-                    <i class="fas fa-shield-alt" aria-hidden="true"></i> Verify on Google Accredible Wallet
+                <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--primary" onclick="if(typeof gtag==='function')gtag('event','cert_verify_click',{source_page:'certifications',cert_title:'wallet'});">
+                    <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                    <span>Verify on Google Accredible Wallet</span>
                 </a>
-                <a href="../#certifications" class="btn btn-outline" style="padding: 10px 20px;">
-                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Home Portfolio
+                <a href="../#certifications" class="shihab_pill_btn shihab_pill_btn--outline">
+                    <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                    <span>Back to Home Portfolio</span>
                 </a>
             </div>
         </header>
@@ -270,6 +279,7 @@
                 <span class="shihab_certs_filter_count">2</span>
             </button>
         </div>
+        <span id="shihab_certs_live_status" class="shihab_sr_only" role="status" aria-live="polite">Showing 5 of 5 certifications</span>
 
         <!-- 5 Official Google Badges Grid -->
         <section aria-label="Verified Google badge gallery">
@@ -281,7 +291,7 @@
                         <span class="shihab_badge_verified_chip" aria-hidden="true"><i class="fas fa-check-circle"></i> Verified</span>
                         <span class="shihab_badge_zoom_hint" aria-hidden="true"><i class="fas fa-expand-alt"></i> Inspect</span>
                     </button>
-                    <span class="shihab_badge_track"><i class="fas fa-sparkles" aria-hidden="true"></i> Gemini AI &middot; Google for Education</span>
+                    <span class="shihab_badge_track"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i> Gemini AI &middot; Google for Education</span>
                     <h2>Gemini Certified Educator</h2>
                     <p class="shihab_badge_desc">Validates specialized expertise in integrating Google Gemini generative AI across educational environments, covering intelligent instructional design, content generation, and ethical AI-assisted pedagogy.</p>
                     <div class="shihab_badge_tags">
@@ -302,7 +312,7 @@
                 <!-- Badge 2 -->
                 <article class="shihab_badge_card" data-track="gemini" data-cert-idx="1" style="--bc: #F59E0B;">
                     <button type="button" class="shihab_badge_plaque" data-open-badge="1" aria-label="Inspect Gemini Certified Faculty official badge">
-                        <img src="../asset/badges/gemini-certified-faculty.png" alt="Google Gemini Certified Faculty official digital badge earned by Mehedi Hasan Shihab" width="480" height="220" fetchpriority="high" decoding="async">
+                        <img src="../asset/badges/gemini-certified-faculty.png" alt="Google Gemini Certified Faculty official digital badge earned by Mehedi Hasan Shihab" width="480" height="220" decoding="async">
                         <span class="shihab_badge_verified_chip" aria-hidden="true"><i class="fas fa-check-circle"></i> Verified</span>
                         <span class="shihab_badge_zoom_hint" aria-hidden="true"><i class="fas fa-expand-alt"></i> Inspect</span>
                     </button>
@@ -327,7 +337,7 @@
                 <!-- Badge 3 -->
                 <article class="shihab_badge_card" data-track="gemini" data-cert-idx="2" style="--bc: #10B981;">
                     <button type="button" class="shihab_badge_plaque" data-open-badge="2" aria-label="Inspect Gemini Certified University Student official badge">
-                        <img src="../asset/badges/gemini-certified-university-student.png" alt="Google Gemini Certified University Student official digital badge earned by Mehedi Hasan Shihab" width="480" height="220" fetchpriority="high" decoding="async">
+                        <img src="../asset/badges/gemini-certified-university-student.png" alt="Google Gemini Certified University Student official digital badge earned by Mehedi Hasan Shihab" width="480" height="220" decoding="async">
                         <span class="shihab_badge_verified_chip" aria-hidden="true"><i class="fas fa-check-circle"></i> Verified</span>
                         <span class="shihab_badge_zoom_hint" aria-hidden="true"><i class="fas fa-expand-alt"></i> Inspect</span>
                     </button>
@@ -405,52 +415,52 @@
         <section class="shihab_certs_matrix_section" aria-labelledby="shihab_matrix_heading">
             <h2 id="shihab_matrix_heading">Official Credential Verification Summary</h2>
             <p>All 5 credentials are independently hosted and cryptographically verifiable through Google for Education's Accredible Wallet for <strong>Mehedi Hasan Shihab</strong>.</p>
-            <div class="shihab_certs_table_wrap">
-                <table class="shihab_certs_table">
+            <div class="shihab_certs_table_wrap" tabindex="0" role="region" aria-label="Official credential verification table">
+                <table class="shihab_certs_table" aria-labelledby="shihab_matrix_heading">
                     <thead>
                         <tr>
-                            <th>Credential Name</th>
-                            <th>Issuing Body</th>
-                            <th>Track</th>
-                            <th>Status</th>
-                            <th>Verification</th>
+                            <th scope="col">Credential Name</th>
+                            <th scope="col">Issuing Body</th>
+                            <th scope="col">Track</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Verification</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td><strong>Gemini Certified Educator</strong></td>
+                            <th scope="row">Gemini Certified Educator</th>
                             <td>Google for Education</td>
                             <td>Generative AI &amp; Pedagogy</td>
                             <td><span class="shihab_certs_status_badge"><i class="fas fa-check" aria-hidden="true"></i> Verified</span></td>
-                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link">Accredible Wallet</a></td>
+                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link" aria-label="Verify Gemini Certified Educator on Google Accredible Wallet">Accredible Wallet</a></td>
                         </tr>
                         <tr>
-                            <td><strong>Gemini Certified Faculty</strong></td>
+                            <th scope="row">Gemini Certified Faculty</th>
                             <td>Google for Education</td>
                             <td>Higher Ed &amp; Research AI</td>
                             <td><span class="shihab_certs_status_badge"><i class="fas fa-check" aria-hidden="true"></i> Verified</span></td>
-                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link">Accredible Wallet</a></td>
+                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link" aria-label="Verify Gemini Certified Faculty on Google Accredible Wallet">Accredible Wallet</a></td>
                         </tr>
                         <tr>
-                            <td><strong>Gemini Certified University Student</strong></td>
+                            <th scope="row">Gemini Certified University Student</th>
                             <td>Google for Education</td>
                             <td>Multimodal AI &amp; Study</td>
                             <td><span class="shihab_certs_status_badge"><i class="fas fa-check" aria-hidden="true"></i> Verified</span></td>
-                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link">Accredible Wallet</a></td>
+                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link" aria-label="Verify Gemini Certified University Student on Google Accredible Wallet">Accredible Wallet</a></td>
                         </tr>
                         <tr>
-                            <td><strong>Google Certified Educator Level 2</strong></td>
+                            <th scope="row">Google Certified Educator Level 2</th>
                             <td>Google for Education</td>
                             <td>Advanced EdTech &amp; Curriculum</td>
                             <td><span class="shihab_certs_status_badge"><i class="fas fa-check" aria-hidden="true"></i> Verified</span></td>
-                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link">Accredible Wallet</a></td>
+                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link" aria-label="Verify Google Certified Educator Level 2 on Google Accredible Wallet">Accredible Wallet</a></td>
                         </tr>
                         <tr>
-                            <td><strong>Google Certified Educator Level 1</strong></td>
+                            <th scope="row">Google Certified Educator Level 1</th>
                             <td>Google for Education</td>
                             <td>Google Workspace for Education</td>
                             <td><span class="shihab_certs_status_badge"><i class="fas fa-check" aria-hidden="true"></i> Verified</span></td>
-                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link">Accredible Wallet</a></td>
+                            <td><a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_badge_verify_link" aria-label="Verify Google Certified Educator Level 1 on Google Accredible Wallet">Accredible Wallet</a></td>
                         </tr>
                     </tbody>
                 </table>
@@ -459,12 +469,13 @@
     </main>
 
     <!-- Native Accessible Badge Lightbox Dialog -->
-    <dialog id="shihab_badge_dialog" class="shihab_badge_dialog" aria-labelledby="shihab_dlg_title">
+    <dialog id="shihab_badge_dialog" class="shihab_badge_dialog" aria-labelledby="shihab_dlg_title" aria-describedby="shihab_dlg_desc">
         <div class="shihab_dialog_stage">
             <img id="shihab_dlg_img" src="../asset/badges/gemini-certified-educator.png" alt="" width="480" height="220">
             <button type="button" id="shihab_dlg_close" class="shihab_dialog_close" aria-label="Close badge preview">&times;</button>
         </div>
         <div class="shihab_dialog_body">
+            <span id="shihab_dlg_live" class="shihab_sr_only" role="status" aria-live="polite"></span>
             <div class="shihab_dialog_meta">
                 <span id="shihab_dlg_track">Google for Education</span>
                 <span id="shihab_dlg_counter">1 / 5</span>
@@ -474,11 +485,11 @@
             <div id="shihab_dlg_tags" class="shihab_badge_tags"></div>
             <div class="shihab_dialog_actions">
                 <div class="shihab_dialog_nav">
-                    <button type="button" id="shihab_dlg_prev" class="btn btn-outline" style="padding: 7px 14px; font-size: 0.82rem;">&larr; Prev</button>
-                    <button type="button" id="shihab_dlg_next" class="btn btn-outline" style="padding: 7px 14px; font-size: 0.82rem;">Next &rarr;</button>
+                    <button type="button" id="shihab_dlg_prev" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm">&larr; Prev</button>
+                    <button type="button" id="shihab_dlg_next" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm">Next &rarr;</button>
                 </div>
-                <a id="shihab_dlg_verify" href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.84rem;">
-                    Verify on Google Accredible <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                <a id="shihab_dlg_verify" href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm">
+                    <span>Verify on Google Accredible</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
@@ -513,8 +524,12 @@
             const dlgClose = document.getElementById('shihab_dlg_close');
             const dlgPrev = document.getElementById('shihab_dlg_prev');
             const dlgNext = document.getElementById('shihab_dlg_next');
+            const dlgLive = document.getElementById('shihab_dlg_live');
+            const filterLive = document.getElementById('shihab_certs_live_status');
 
-            const items = cards.map((card) => ({
+            const items = cards.map((card, idx) => ({
+                idx,
+                card,
                 title: card.querySelector('h2')?.textContent?.trim() || '',
                 track: card.querySelector('.shihab_badge_track')?.textContent?.trim() || 'Google for Education',
                 desc: card.querySelector('.shihab_badge_desc')?.textContent?.trim() || '',
@@ -526,14 +541,23 @@
             let activeIdx = 0;
             let lastTrigger = null;
 
+            function getVisibleIndices() {
+                const vis = items.filter((it) => !it.card.hidden).map((it) => it.idx);
+                return vis.length ? vis : items.map((it) => it.idx);
+            }
+
             function applyFilter(track) {
                 grid.classList.toggle('is-filtered', track !== 'all');
+                let visible = 0;
                 cards.forEach((c) => {
-                    c.hidden = track !== 'all' && c.getAttribute('data-track') !== track;
+                    const hide = track !== 'all' && c.getAttribute('data-track') !== track;
+                    c.hidden = hide;
+                    if (!hide) visible += 1;
                 });
                 filterBtns.forEach((b) => {
                     b.setAttribute('aria-pressed', b.getAttribute('data-track-filter') === track ? 'true' : 'false');
                 });
+                if (filterLive) filterLive.textContent = `Showing ${visible} of ${cards.length} certifications`;
                 if (typeof window.gtag === 'function') {
                     window.gtag('event', 'cert_filter', { track });
                 }
@@ -547,12 +571,15 @@
                 const item = items[idx];
                 if (!item || !dialog) return;
                 activeIdx = idx;
+                const vis = getVisibleIndices();
+                const pos = Math.max(0, vis.indexOf(idx));
                 dlgImg.src = item.imgSrc;
                 dlgImg.alt = item.imgAlt;
                 dlgTrack.textContent = item.track;
-                dlgCounter.textContent = `${idx + 1} / ${items.length}`;
+                dlgCounter.textContent = `${pos + 1} / ${vis.length}`;
                 dlgTitle.textContent = item.title;
                 dlgDesc.textContent = item.desc;
+                if (dlgLive) dlgLive.textContent = `${item.title}, badge ${pos + 1} of ${vis.length}`;
                 dlgTags.replaceChildren(...item.tags.map((t) => {
                     const s = document.createElement('span');
                     s.className = 'shihab_badge_tag';
@@ -566,6 +593,13 @@
                 if (typeof window.gtag === 'function') {
                     window.gtag('event', 'cert_badge_inspect', { cert_title: item.title, source_page: 'certifications' });
                 }
+            }
+
+            function stepBadge(delta) {
+                const vis = getVisibleIndices();
+                const curPos = Math.max(0, vis.indexOf(activeIdx));
+                const nextIdx = vis[(curPos + delta + vis.length) % vis.length];
+                showBadge(nextIdx);
             }
 
             function closeDialog() {
@@ -586,8 +620,8 @@
             });
 
             dlgClose?.addEventListener('click', closeDialog);
-            dlgPrev?.addEventListener('click', () => showBadge((activeIdx - 1 + items.length) % items.length));
-            dlgNext?.addEventListener('click', () => showBadge((activeIdx + 1) % items.length));
+            dlgPrev?.addEventListener('click', () => stepBadge(-1));
+            dlgNext?.addEventListener('click', () => stepBadge(1));
             dialog?.addEventListener('click', (e) => {
                 if (e.target === dialog) closeDialog();
             });
@@ -598,8 +632,13 @@
             });
             window.addEventListener('keydown', (e) => {
                 if (!dialog || !dialog.open) return;
-                if (e.key === 'ArrowRight') showBadge((activeIdx + 1) % items.length);
-                else if (e.key === 'ArrowLeft') showBadge((activeIdx - 1 + items.length) % items.length);
+                if (e.key === 'ArrowRight') {
+                    e.preventDefault();
+                    stepBadge(1);
+                } else if (e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    stepBadge(-1);
+                }
             });
         })();
     </script>
@@ -607,6 +646,7 @@
     <script src="../js/load-components.js?v=3.1" defer></script>
     <script src="../js/theme.js?v=2.9" defer></script>
     <script src="../js/shihab-security.js" defer></script>
+    <script type="module" src="../js/anim/index.js?v=1.5"></script>
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {

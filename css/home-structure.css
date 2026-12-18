@@ -55,7 +55,7 @@ body.shihab-home-v6.light-mode {
 
 /* Reserve header space before async components/header.html injection to minimize CLS */
 body.shihab-home-v6 #site-header {
-  min-height: 70px;
+  min-height: 73px;
 }
 
 /* Lift PWA Install popup cleanly above the docked Hero Stats Bar */
@@ -3728,7 +3728,7 @@ a.shihab_ct_card:hover .shihab_ct_go {
 
 @media (max-width: 768px) {
   body.shihab-home-v6 #site-header {
-    min-height: 104px;
+    min-height: 120px;
   }
   .shihab_section {
     padding: 64px 16px;
