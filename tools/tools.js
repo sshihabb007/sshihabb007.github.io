@@ -5,6 +5,82 @@
   'use strict';
 
   const mehedi_toolsCatalog = {
+    'gamespark': {
+      id: 'gamespark',
+      title: 'GamesPark — MHS Arcade',
+      subtitle: 'Unified 30-Game HTML5 Canvas Arcade, 31 Standalone Offline Phone PWAs, Play Theatre & 3 Signed Android APKs',
+      group: 'flagship',
+      category: 'flagship',
+      categoryLabel: 'Flagship PWA Game Hub',
+      icon: 'fas fa-gamepad',
+      accent: 'purple',
+      version: '30 Games · v2.0.0',
+      license: 'MIT License',
+      runtime: 'Desktop, Tablet & Mobile · 31 Offline PWAs · 3 Android APKs',
+      overview:
+        'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable browser games across 7 genres, 31 individually installable phone PWAs (Hub + all 30 games with 93 raster PNG icons and 31 scoped offline Service Workers), Built-in Fullscreen Play Theatre, 4-layer Save Vault persistence, and 3 v2-signed offline Android APKs.',
+      specs: [
+        { label: 'Game Library', value: '30 Playable Titles across 7 Genres (Action, Platformer, Metroidvania, Puzzle, Endless, Arcade Math, Driving)' },
+        { label: 'PWA Installability', value: '31 Scoped Manifests & Offline Service Workers · 93 Raster PNG Icons (192/512/Maskable) · Android & iOS Guides' },
+        { label: 'Persistence Layer', value: '4-Layer Sync: localStorage + IndexedDB (gamespark_cache_v1) + Android WebView Bridge + Save Vault JSON Export/Import' },
+        { label: 'Signed Android APKs', value: 'Super Mario: Prism Kingdom (2.57 MB) · SpaceShootMath (2.67 MB) · Dhaka 999: N3 Ambulance Rush (0.17 MB)' }
+      ],
+      capabilities: [
+        {
+          lead: '30 Complete Desktop & Mobile HTML5 Games',
+          detail: 'Includes flagship originals (Super Mario: Prism Kingdom, SpaceShootMath, Dhaka 999 EN/বাংলা) plus 27 high-graphics titles including Block Buster, Color Arrow Escape, Lost Crown, GRIS, Leo’s Fortune, Alto’s Adventure, Yomi Blade, Ninja Arashi, Dead Cells, Grimvalor, and HAAK.'
+        },
+        {
+          lead: 'Add Any Individual Game to Phone Home Screen',
+          detail: 'Tap Install on the Hub or any of the 30 game cards to launch its scoped standalone URL with native Chrome/Android beforeinstallprompt support, tailored iOS Safari Add-to-Home-Screen instructions, and full offline play via per-game sw.js.'
+        },
+        {
+          lead: 'Built-In Fullscreen Play Theatre & Controls Drawer',
+          detail: 'Launches any game inside the dashboard with automatic keyboard focus, slide-over controls reference, instant restart, fullscreen toggle, and clean audio/loop teardown on exit.'
+        },
+        {
+          lead: '4-Layer Save Vault & Signed Offline APKs',
+          detail: 'Preserves stage unlocks, high scores, and mid-board puzzle progress across browser clears via IndexedDB mirroring, portable JSON save export/import, and 3 standalone v2-signed Android APKs (API 24–35).'
+        }
+      ],
+      downloads: [
+        {
+          label: 'Play GamesPark Live (30 Games)',
+          meta: 'sshihabb007.github.io/GamesPark/ — Install Hub or Any Game as PWA',
+          url: 'https://sshihabb007.github.io/GamesPark/'
+        },
+        {
+          label: 'Super Mario: Prism Kingdom APK',
+          meta: 'SuperMario-v1.0.0.apk (2.57 MB · v2-Signed Offline Android)',
+          url: 'https://sshihabb007.github.io/GamesPark/downloads/SuperMario-v1.0.0.apk'
+        },
+        {
+          label: 'SpaceShootMath APK',
+          meta: 'SpaceShootMath-v1.0.0.apk (2.67 MB · v2-Signed Offline Android)',
+          url: 'https://sshihabb007.github.io/GamesPark/downloads/SpaceShootMath-v1.0.0.apk'
+        },
+        {
+          label: 'Dhaka 999: N3 Ambulance Rush APK',
+          meta: 'Dhaka999-AmbulanceRush.apk (0.17 MB · EN / বাংলা Offline Android)',
+          url: 'https://sshihabb007.github.io/GamesPark/downloads/Dhaka999-AmbulanceRush.apk'
+        }
+      ],
+      snippetLabel: 'Quick Launch & Local Self-Hosting',
+      snippet: 'git clone https://github.com/sshihabb007/GamesPark.git\ncd GamesPark && npx serve .\n# Or play live & install PWAs directly:\n# https://sshihabb007.github.io/GamesPark/',
+      primaryAction: {
+        label: 'Play Live Now',
+        icon: 'fas fa-gamepad',
+        url: 'https://sshihabb007.github.io/GamesPark/',
+        external: true
+      },
+      secondaryAction: {
+        label: 'GitHub Repository',
+        icon: 'fab fa-github',
+        url: 'https://github.com/sshihabb007/GamesPark',
+        external: true
+      }
+    },
+
     'mhs-crm': {
       id: 'mhs-crm',
       title: 'MHS CRM',

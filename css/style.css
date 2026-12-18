@@ -421,7 +421,7 @@ body.shihab_aurora_page .shihab_nav_spacer {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
   font-size: 0.875rem;
   font-weight: 500;
 }
@@ -465,6 +465,22 @@ body.shihab_aurora_page .shihab_nav_spacer {
   color: var(--primary-text) !important;
   transition: opacity 0.2s ease;
   white-space: nowrap;
+}
+
+.shihab_nav_games_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--tag-orange-text, #FB923C) !important;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.shihab_nav_games_link:hover {
+  opacity: 0.85;
 }
 
 .shihab_nav_tools_link.active {

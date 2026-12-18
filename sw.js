@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sshihabb007-pwa-v30';
+const CACHE_NAME = 'sshihabb007-pwa-v31';
 const CORE_SHELL_ASSETS = [
     './',
     './manifest.json',
@@ -15,8 +15,8 @@ const CORE_SHELL_ASSETS = [
     './asset/badges/gemini-certified-university-student.webp',
     './asset/badges/google-certified-educator-level-2.webp',
     './asset/badges/google-certified-educator-level-1.webp',
-    './components/header.html?v=3.4',
-    './components/footer.html?v=3.4',
+    './components/header.html?v=3.5',
+    './components/footer.html?v=3.5',
     './tools/',
     './front/projects',
     './front/certifications',
