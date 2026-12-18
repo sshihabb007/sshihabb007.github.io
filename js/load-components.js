@@ -32,7 +32,7 @@ async function loadSiteComponents() {
     }
 
     try {
-        const cacheBuster = '?v=2.8';
+        const cacheBuster = '?v=2.9';
         if (headerPlaceholder) {
             const res = await fetch(basePath + 'components/header.html' + cacheBuster);
             if (res.ok) {

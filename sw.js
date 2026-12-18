@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sshihabb007-pwa-v22';
+const CACHE_NAME = 'sshihabb007-pwa-v23';
 const STATIC_ASSETS = [
     './',
     './index.html',
@@ -8,8 +8,8 @@ const STATIC_ASSETS = [
     './js/load-components.js?v=2.8',
     './js/shihab-security.js',
     './asset/fav.png',
-    './components/header.html?v=2.8',
-    './components/footer.html?v=2.8',
+    './components/header.html?v=2.9',
+    './components/footer.html?v=2.9',
     './front/projects.html',
     './front/contact.html',
     // Tools Hub

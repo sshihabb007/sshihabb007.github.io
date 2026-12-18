@@ -113,7 +113,8 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 28px;
+  align-items: center;
+  gap: 22px;
   font-size: 0.95rem;
   color: var(--text-muted);
 }
@@ -142,11 +143,32 @@ body {
 }
 
 .nav-dropdown>a,
-.shihab_nav_tools_link {
+.shihab_nav_tools_link,
+.shihab_nav_games_link {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
+}
+
+.shihab_nav_games_link {
+  color: var(--primary-color) !important;
+  font-weight: 600 !important;
+}
+
+.shihab_nav_games_link:hover {
+  opacity: 0.85;
+}
+
+.shihab_btn_gamespark {
+  border-color: #8B5CF6 !important;
+  color: #A78BFA !important;
+}
+
+body.light-mode .shihab_btn_gamespark {
+  border-color: #7C3AED !important;
+  color: #6D28D9 !important;
 }
 
 .shihab_nav_dropdown_caret {
