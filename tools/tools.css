@@ -473,11 +473,23 @@ body:has(.shihab_detail_modal[open]) {
   white-space: nowrap;
 }
 
-/* Flagship Software Grid (4 GitHub Projects) */
+/* Flagship Software Grid (5 Flagship Projects: 1 Featured Full-Width + 2x2 Grid) */
 .shihab_flagship_grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
+}
+
+@media (min-width: 900px) {
+  .shihab_flagship_card--featured {
+    grid-column: 1 / -1;
+  }
+
+  .shihab_flagship_card--featured .shihab_feature_list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 22px;
+  }
 }
 
 .shihab_flagship_card {

@@ -1,6 +1,6 @@
 # Mehedi Hasan Shihab (`sshihabb007`)
 
-> Official portfolio, software engineering profile, open-source Windows desktop, Chromium/Firefox browser, and Android applications, and 11 free browser-based web utilities by **Mehedi Hasan Shihab**, Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd.
+> Official portfolio, software engineering profile, GamesPark 30-game offline PWA arcade, open-source Windows desktop, Chromium/Firefox browser, and Android applications, and 11 free browser-based web utilities by **Mehedi Hasan Shihab**, Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd.
 
 ## Identity & Profile
 - **Full Name:** Mehedi Hasan Shihab (handle: `sshihabb007`)
@@ -16,13 +16,15 @@
   - Facebook: https://www.facebook.com/sshihabb007/
 
 ## Core Pages
-- [Home Portfolio](https://sshihabb007.github.io/): Full 9-section overview of experience, education, 44 technical skills, 6 engineering services, 31 projects, 11 live tools, and 5 Google certifications.
-- [Tools & Open-Source Catalog](https://sshihabb007.github.io/tools/): Complete showcase of 4 flagship open-source suites and 11 free browser utilities.
-- [Notable Projects Archive](https://sshihabb007.github.io/front/projects): Detailed technical specifications for 31 software, AI, enterprise CRM, WordPress, and cybersecurity projects.
+- [Home Portfolio](https://sshihabb007.github.io/): Full 9-section overview of experience, education, 44 technical skills, 6 engineering services, 32 projects (including GamesPark), 11 live tools, and 5 Google certifications.
+- [GamesPark — MHS Arcade (30 Offline PWA Games)](https://sshihabb007.github.io/GamesPark/): Standalone 30-game HTML5 Canvas arcade with 31 installable phone PWAs, iPhone & Android touch controls, Fullscreen Play Theatre, 4-layer Save Vault, and 3 v2-signed offline Android APKs.
+- [Tools & Open-Source Catalog](https://sshihabb007.github.io/tools/): Complete showcase of 5 flagship open-source projects (including GamesPark) and 11 free browser utilities.
+- [Notable Projects Archive](https://sshihabb007.github.io/front/projects): Detailed technical specifications for 32 software, PWA arcade, AI, enterprise CRM, WordPress, and cybersecurity projects.
 - [Google Certifications & Badges](https://sshihabb007.github.io/front/certifications): Dedicated showcase of 5 official verified Google for Education & Gemini AI digital badges with interactive preview and Accredible verification links.
 - [Contact Me](https://sshihabb007.github.io/front/contact): Direct email and verified social links for software engineering, AI, and consulting inquiries.
 
-## Flagship Open-Source Software (MIT)
+## Flagship Open-Source Software & Arcade (MIT)
+- [GamesPark — MHS Arcade (30 Offline PWA Games)](https://sshihabb007.github.io/GamesPark/) ([Source](https://github.com/sshihabb007/GamesPark)): Zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres, 31 standalone installable phone PWAs (93 raster PNG icons, 31 scoped offline Service Workers), iPhone & Android touch controls, Play Theatre, 4-layer Save Vault, and 3 v2-signed offline Android APKs (`SuperMario-v1.0.0.apk`, `SpaceShootMath-v1.0.0.apk`, `Dhaka999-AmbulanceRush.apk`).
 - [MHS Download Manager v1.0.7](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER): Clean-room Windows x64 download accelerator (`C# .NET 4.8`), 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent/Debrid, and 15-tool MCP server.
 - [Driver+ v1.0.1](https://github.com/sshihabb007/DriverPlus): Native 64-bit Windows 10/11 official WHQL driver updater (432 KB portable, zero telemetry), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, and HVCI auditor.
 - [MediaMan v2.4.0](https://github.com/sshihabb007/MediaMan): All-in-one Manifest V3 Chrome & Brave Image Downloader & Studio (Side Panel / Popup, on-page quick download button, 4K max-resolution recovery, PNG/JPG/WebP conversion, zero-dependency ZIP, RSA-4096 signed CRX3 + `updates.xml` auto-updates) paired with a zero-overhead HTML5 video & audio speed controller.
@@ -56,5 +58,5 @@
 - Google Certified Educator Level 1 (Google for Education)
 
 ## Optional
-- [Full Documentation & Complete Technical Context](https://sshihabb007.github.io/llms-full.txt): Extended reference covering all 44 skills, 6 services, client systems, flagship specs, and all 31 projects.
+- [Full Documentation & Complete Technical Context](https://sshihabb007.github.io/llms-full.txt): Extended reference covering all 44 skills, 6 services, client systems, flagship specs, GamesPark, and all 32 projects.
 - [XML Sitemap](https://sshihabb007.github.io/sitemap.xml): Canonical index of all 16 public HTML pages.

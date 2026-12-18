@@ -58,6 +58,8 @@
     switch (key) {
       case 'download':
         return `<svg ${a}><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>`;
+      case 'gamepad':
+        return `<svg ${a}><line x1="6" y1="11" x2="10" y2="11"/><line x1="8" y1="9" x2="8" y2="13"/><line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>`;
       case 'chip':
         return `<svg ${a}><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>`;
       case 'speed':
@@ -738,7 +740,7 @@
           <div class="shihab_pm_actions">
             ${
               proj.live
-                ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm">${shihab_svgExternal(14)}<span>Visit Live Platform</span></a>`
+                ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm">${shihab_svgExternal(14)}<span>${shihab_esc(proj.liveModalLabel || 'Visit Live Platform')}</span></a>`
                 : ''
             }
             ${
@@ -927,7 +929,7 @@
                   <button type="button" data-open-proj="${shihab_esc(proj.id)}" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm shihab_rip_btn">${shihab_svgInfo(15)}<span>Details</span><span class="shihab_rip" aria-hidden="true"></span></button>
                   ${
                     proj.live
-                      ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm shihab_rip_btn">${shihab_svgExternal(14)}<span>Live</span><span class="shihab_rip" aria-hidden="true"></span></a>`
+                      ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm shihab_rip_btn">${shihab_svgExternal(14)}<span>${shihab_esc(proj.liveLabel || 'Live')}</span><span class="shihab_rip" aria-hidden="true"></span></a>`
                       : ''
                   }
                 </div>
@@ -1502,6 +1504,8 @@
       const href = target.getAttribute('href') || '';
       if (href.includes('shihabCV.pdf')) {
         window.gtag('event', 'cv_download', { source_page: 'home', file_name: 'shihabCV.pdf' });
+      } else if (href.includes('GamesPark')) {
+        window.gtag('event', 'gamespark_click', { source_page: 'home', destination_url: href });
       } else if (target.classList.contains('shihab_svc_link')) {
         const card = target.closest('.shihab_svc_card');
         const svcTitle = card ? (card.querySelector('h3')?.textContent?.trim() || 'Service') : 'Service';

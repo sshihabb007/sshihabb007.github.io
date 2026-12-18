@@ -1,7 +1,7 @@
 /* ==========================================================================
    Mehedi Hasan Shihab — Homepage Structured Catalog Data (shihabCV v6)
-   Contains full Technical Skills (44), All 31 Projects (including latest v5
-   flagship releases), and All 11 Bundled Interactive Web Tools.
+   Contains full Technical Skills (44), All 32 Projects (including GamesPark
+   30-game PWA arcade & flagship releases), and All 11 Bundled Web Tools.
    ========================================================================== */
 (function () {
   window.SHIHAB_HOME_DATA = {
@@ -71,6 +71,7 @@
     projectTabs: [
       { key: 'all', label: 'All' },
       { key: 'desktop', label: 'Desktop & Systems' },
+      { key: 'games', label: 'Games & PWA' },
       { key: 'ai', label: 'AI & Agents' },
       { key: 'fullstack', label: 'Full-Stack & CRM' },
       { key: 'wordpress', label: 'WordPress' },
@@ -80,6 +81,7 @@
 
     projectCatLabels: {
       desktop: 'Desktop & Core Systems',
+      games: 'PWA Games & Arcade',
       ai: 'AI & Autonomous Agents',
       fullstack: 'Full-Stack & Enterprise Web',
       wordpress: 'WordPress Ecosystem',
@@ -88,6 +90,31 @@
     },
 
     projects: [
+      {
+        id: 'prj-gamespark',
+        title: 'GamesPark — MHS Arcade (30 PWA Games)',
+        cat: 'games',
+        flagship: true,
+        desc: 'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres (Super Mario: Prism Kingdom, SpaceShootMath, Dhaka 999 EN/বাংলা, Block Buster, Color Arrow Escape, Lost Crown, GRIS, Yomi Blade & more), 31 standalone installable phone PWAs with iPhone/Android touch controls, Fullscreen Play Theatre, 4-layer Save Vault sync, and 3 v2-signed offline Android APKs.',
+        highlights: [
+          '30 Complete Playable Games Across 7 Genres: Flagship originals (Super Mario: Prism Kingdom, SpaceShootMath, Dhaka 999: N3 Ambulance Rush EN/বাংলা) plus 27 high-graphics Action, Platformer, Metroidvania, Puzzle, and Endless titles.',
+          '31 Standalone Phone PWAs & iPhone/Android Touch Playability: Both the Hub and every individual game ship with scoped offline Service Workers, 93 raster PNG icons, native Android/iOS Home Screen install prompts, and responsive virtual touch controls.',
+          'Fullscreen Play Theatre & 4-Layer Save Vault: Launches games inside the dashboard with slide-out Controls drawer, instant restart, fullscreen toggle, and durable sync across localStorage, IndexedDB (gamespark_cache_v1), Android WebView bridges, and JSON backup export/import.',
+          '3 v2-Signed Offline Android APKs: Direct installs (Android 7.0+ / API 24–35) for Super Mario: Prism Kingdom (2.57 MB), SpaceShootMath (2.67 MB), and Dhaka 999: N3 Ambulance Rush (0.17 MB).'
+        ],
+        tech: ['HTML5 Canvas', '30 Games', '31 Offline PWAs', 'iOS & Android Touch', 'Save Vault', '3 Android APKs'],
+        c: '#F59E0B',
+        iconKey: 'gamepad',
+        live: 'https://sshihabb007.github.io/GamesPark/',
+        liveLabel: 'Play Live',
+        liveModalLabel: 'Play GamesPark Live (30 Games)',
+        github: 'https://github.com/sshihabb007/GamesPark',
+        extraLinks: [
+          { label: 'Super Mario APK', url: 'https://sshihabb007.github.io/GamesPark/downloads/SuperMario-v1.0.0.apk' },
+          { label: 'SpaceShootMath APK', url: 'https://sshihabb007.github.io/GamesPark/downloads/SpaceShootMath-v1.0.0.apk' },
+          { label: 'Dhaka 999 APK', url: 'https://sshihabb007.github.io/GamesPark/downloads/Dhaka999-AmbulanceRush.apk' }
+        ]
+      },
       {
         id: 'prj-mhs-idm',
         title: 'MHS Download Manager (v1.0.7)',

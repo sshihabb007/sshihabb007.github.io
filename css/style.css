@@ -132,9 +132,20 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 28px;
+  align-items: center;
+  gap: 22px;
   font-size: 0.95rem;
   color: var(--text-muted);
+}
+
+@media (max-width: 1120px) and (min-width: 769px) {
+  .navbar {
+    padding: 14px 20px;
+  }
+  .nav-links {
+    gap: 14px;
+    font-size: 0.88rem;
+  }
 }
 
 .nav-links a {
@@ -209,6 +220,15 @@ body {
   background-color: var(--bg-hover);
   font-weight: 700 !important;
   color: var(--primary-color) !important;
+}
+
+.nav-dropdown-content a.shihab_nav_dropdown_games {
+  font-weight: 600 !important;
+  color: var(--tag-orange-text) !important;
+}
+
+body.light-mode .nav-dropdown-content a.shihab_nav_dropdown_games {
+  color: #B45309 !important;
 }
 
 .nav-dropdown-content {
@@ -1362,6 +1382,41 @@ h2 {
 
 .nav-links>a {
   display: inline-block;
+}
+
+.nav-links > a.shihab_nav_games_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  color: var(--tag-orange-text);
+  background: var(--tag-orange-bg);
+  border: 1px solid rgba(245, 158, 11, 0.34);
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.3s ease-in-out !important;
+}
+
+.nav-links > a.shihab_nav_games_link:hover,
+.nav-links > a.shihab_nav_games_link:focus-visible {
+  background: rgba(245, 158, 11, 0.2);
+  border-color: rgba(245, 158, 11, 0.65);
+  color: #FBBF24;
+}
+
+body.light-mode .nav-links > a.shihab_nav_games_link {
+  color: #B45309;
+  background: rgba(217, 119, 6, 0.1);
+  border-color: rgba(180, 83, 9, 0.32);
+}
+
+body.light-mode .nav-links > a.shihab_nav_games_link:hover,
+body.light-mode .nav-links > a.shihab_nav_games_link:focus-visible {
+  background: rgba(217, 119, 6, 0.18);
+  border-color: rgba(180, 83, 9, 0.58);
+  color: #92400E;
 }
 
 .nav-brand:hover,

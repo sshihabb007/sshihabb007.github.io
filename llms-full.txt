@@ -50,21 +50,26 @@
 5. **Enterprise CRM & Database Systems:** Relational schema design, PL/SQL triggers & stored procedures, Zoho-class CRM pipelines, and PostgreSQL / Oracle / SQL Server / MySQL architectures.
 6. **UI/UX Design, Media & Technical SEO:** Interface design in Figma/Photoshop/Illustrator combined with promotional media editing, technical SEO auditing, Schema.org implementation, and analytics.
 
-## 6. Flagship Open-Source Software Suites (MIT License)
-1. **MHS Download Manager (`v1.0.7`)**
+## 6. Flagship Open-Source Software & PWA Arcade Suites (MIT License)
+1. **GamesPark — MHS Arcade (`v2.0.0` · 30 Offline PWA Games)**
+   - Live Arcade: https://sshihabb007.github.io/GamesPark/
+   - Repository: https://github.com/sshihabb007/GamesPark
+   - Direct Android APKs: `SuperMario-v1.0.0.apk` (2.57 MB), `SpaceShootMath-v1.0.0.apk` (2.67 MB), `Dhaka999-AmbulanceRush.apk` (0.17 MB) under `https://sshihabb007.github.io/GamesPark/downloads/`
+   - Stack & Specs: Zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres (*Super Mario: Prism Kingdom*, *SpaceShootMath*, *Dhaka 999: N3 Ambulance Rush* EN/বাংলা, *Block Buster*, *Color Arrow Escape*, *Lost Crown*, *GRIS*, *Yomi Blade*, *Alto's Adventure*, and 21 more), 31 individually installable phone PWAs (93 raster PNG icons, 31 scoped offline Service Workers), ergonomic iPhone & Android touch controls, Fullscreen Play Theatre, 4-layer Save Vault (`localStorage`, IndexedDB `gamespark_cache_v1`, Android WebView bridge, JSON export/import), and 3 v2-signed offline Android APKs.
+2. **MHS Download Manager (`v1.0.7`)**
    - Repository: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER
    - Releases: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest
    - Stack & Specs: Clean-room Windows x64 download accelerator in `C# .NET 4.8`, `1–128` dynamic HTTP/HTTPS segments, 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent & Debrid support, and a 15-tool local stdio MCP server (`mdm.exe --mcp`).
-2. **Driver+ (`v1.0.1`)**
+3. **Driver+ (`v1.0.1`)**
    - Repository: https://github.com/sshihabb007/DriverPlus
    - Releases: https://github.com/sshihabb007/DriverPlus/releases/latest
    - Stack & Specs: Native 64-bit Windows 10/11 official WHQL driver updater (`432 KB` portable binary, zero telemetry, `~2.75 s` scan), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, HVCI auditor, and CLI diagnostics (`DriverPlus.exe --self-test`).
-3. **MediaMan (`v2.4.0`)**
+4. **MediaMan (`v2.4.0`)**
    - Repository: https://github.com/sshihabb007/MediaMan
    - Releases: https://github.com/sshihabb007/MediaMan/releases/latest
    - Auto-Update Feed: https://github.com/sshihabb007/MediaMan/releases/latest/download/updates.xml
    - Stack & Specs: All-in-one Manifest V3 Chrome & Brave extension (Chromium 116+, zero runtime dependencies) uniting a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download hover button, automatic 4K/4096px max-resolution recovery, responsive 2→N gallery, PNG/JPG/WebP conversion, zero-dependency ZIP export, Color Palette extraction, Deep Scan, Area Capture) with a zero-overhead HTML5 `<video>` & `<audio>` speed controller (`0.07×–16.00×`, Shadow DOM overlay, per-site Positioning Studio, YouTube/Facebook/Netflix rate arbiter), RSA-4096 signed `.crx` packaging, `updates.xml` feed, and in-extension GitHub update notifier.
-4. **MASTER VPN PRO (`v1.3.1`)**
+5. **MASTER VPN PRO (`v1.3.1`)**
    - Repository: https://github.com/sshihabb007/MASTER-VPN-PRO
    - Releases: https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest
    - Stack & Specs: Multi-platform open-source VPN & privacy suite spanning Windows 10/11 Desktop, Chrome/Brave Manifest V3 Extension, and signed Android 8–14+ APK with 70+ relays.
@@ -94,8 +99,8 @@ All 11 utilities are free, signup-free, and hosted at `https://sshihabb007.githu
 11. **Universal Downloader** — https://sshihabb007.github.io/universal-downloader/
     - Ad-free stream extractor UI for online video and audio platforms with optional self-hosted Cloudflare Worker CORS bridge.
 
-## 8. Complete Projects Archive (31 Projects)
-Full interactive specifications are published at https://sshihabb007.github.io/front/projects and include the 4 flagship open-source apps above, the 11 web utilities, client production platforms (`aielts.com.au`, `silversprig.com.au`, `beri.com.bd`, `mactechnology.com.au`, `hypex.co.uk`, `axing.uk`, `locusservices.com.au`, `themisfamilylawyers.com.au`), and open-source engineering repositories including:
+## 8. Complete Projects Archive (32 Projects)
+Full interactive specifications are published at https://sshihabb007.github.io/front/projects and include the 5 flagship open-source projects above (led by GamesPark 30-game PWA arcade), the 11 web utilities, client production platforms (`aielts.com.au`, `silversprig.com.au`, `beri.com.bd`, `mactechnology.com.au`, `hypex.co.uk`, `axing.uk`, `locusservices.com.au`, `themisfamilylawyers.com.au`), and open-source engineering repositories including:
 - `AgenticAI-OpenClaw` (https://github.com/sshihabb007/AgenticAI-OpenClaw) — Python / OpenClaw autonomous email, calendar, and multi-step workflow agent
 - `MHS-CRM` (https://github.com/sshihabb007/MHS-CRM) — Next.js / TypeScript / PostgreSQL / Prisma enterprise CRM modeled on Zoho CRM
 - `AI-CHATBOT-PROJECT` (https://github.com/sshihabb007/AI-CHATBOT-PROJECT) — Python / Rasa NLU / TensorFlow chatbot for WAI APAC Awards

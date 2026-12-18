@@ -32,7 +32,7 @@ async function loadSiteComponents() {
     }
 
     try {
-        const cacheBuster = '?v=3.0';
+        const cacheBuster = '?v=3.1';
         const [headerHtml, footerHtml] = await Promise.all([
             headerPlaceholder
                 ? fetch(basePath + 'components/header.html' + cacheBuster).then((r) => (r.ok ? r.text() : null)).catch(() => null)
