@@ -158,7 +158,7 @@
 
         // Fetch header and footer in parallel for lowest latency
         try {
-            const cacheBuster = '?v=3.5';
+            const cacheBuster = '?v=3.4';
             const [headerRes, footerRes] = await Promise.all([
                 headerPlaceholder ? fetch(basePath + 'components/header.html' + cacheBuster) : Promise.resolve(null),
                 footerPlaceholder ? fetch(basePath + 'components/footer.html' + cacheBuster) : Promise.resolve(null)

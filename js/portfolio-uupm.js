@@ -8,24 +8,6 @@
 
     const shihab_projects = [
         {
-            id: 30,
-            title: 'GamesPark — MHS Arcade (30 Offline PWA Games)',
-            category: 'Games & PWA',
-            releaseType: 'Flagship',
-            isOpenSource: true,
-            stack: 'HTML5 Canvas · Vanilla JS · 31 Scoped PWAs · Service Workers · 3 Android APKs',
-            desc: 'Unified zero-build HTML5 Canvas game hub uniting 30 playable desktop & mobile games across 7 genres (Super Mario, SpaceShootMath, Dhaka 999, Block Buster, Color Arrow Escape, Lost Crown, GRIS, Yomi Blade & 22 more), 31 standalone installable phone PWAs with offline Service Workers, Built-in Fullscreen Play Theatre, 4-layer Save Vault persistence, and 3 v2-signed offline Android APKs.',
-            tags: ['30 HTML5 Games', '31 Offline PWAs', 'Play Theatre', '3 Android APKs'],
-            url: 'https://sshihabb007.github.io/GamesPark/',
-            repoUrl: 'https://github.com/sshihabb007/GamesPark',
-            linkLabel: 'Play Live',
-            linkIcon: 'fas fa-gamepad',
-            icon: 'fas fa-gamepad',
-            palette: ['#3B82F6', '#8B5CF6', '#10B981', '#F97316'],
-            gradient: 'linear-gradient(135deg, #070B14 0%, #1E3A8A 52%, #4C1D95 100%)',
-            mockChips: ['30 PWA Games', 'Offline Cache', '3 Android APKs']
-        },
-        {
             id: 29,
             title: 'MHS CRM — Enterprise CRM Platform',
             category: 'Full-Stack & E-Commerce',
@@ -517,10 +499,9 @@
 
         const commands = [
             'shihab init --role "Sr. Software Engineer @ BERI"',
-            'gamespark launch --titles 30 --pwa-offline --apks 3',
             'cargo build --release -p mdm --target x86_64-pc-windows-msvc',
             'gemini deploy --app aielts.com.au --vertex-ai',
-            'mhs-suite --catalog 18-tools --flagship 6',
+            'mhs-suite --catalog 17-tools --flagship 5',
             'wp security --audit --harden production'
         ];
 
@@ -638,7 +619,6 @@
 
         const categories = [
             'All',
-            'Games & PWA',
             'Systems & Desktop',
             'Browser & Privacy',
             'AI & Automation',
@@ -677,13 +657,6 @@
             if (!modal || !modalBody) return;
             lastFocusedTrigger = triggerEl || document.activeElement;
             const href = safeUrl(proj.url);
-            const primaryIcon = safeIconClass(proj.linkIcon || (proj.isOpenSource ? 'fab fa-github' : 'fas fa-external-link-alt'));
-            const repoButton = proj.repoUrl
-                ? `<a href="${safeUrl(proj.repoUrl)}" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                        <i class="fab fa-github" aria-hidden="true"></i>
-                        Source Code<span class="sr-only"> (opens in new tab)</span>
-                    </a>`
-                : '';
             modalBody.innerHTML = `
                 <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px; flex-wrap:wrap;">
                     <span class="shihab_card_cat" style="margin-bottom:0;">${escapeHtml(proj.category)}</span>
@@ -697,10 +670,9 @@
                 </div>
                 <div style="display:flex; gap:12px; flex-wrap:wrap;">
                     <a href="${href}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                        <i class="${primaryIcon}" aria-hidden="true"></i>
+                        <i class="${proj.isOpenSource ? 'fab fa-github' : 'fas fa-external-link-alt'}" aria-hidden="true"></i>
                         ${escapeHtml(proj.linkLabel)}<span class="sr-only"> (opens in new tab)</span>
                     </a>
-                    ${repoButton}
                     <a href="front/projects" class="btn-secondary">
                         <i class="fas fa-book-open" aria-hidden="true"></i>
                         Full Technical Breakdown
@@ -818,7 +790,7 @@
                                 </div>
                                 <div class="shihab_card_overlay" aria-hidden="true">
                                     <a href="${href}" target="_blank" rel="noopener noreferrer" tabindex="-1" class="shihab_ov_btn shihab_ov_primary">
-                                        <i class="${safeIconClass(p.linkIcon || (p.isOpenSource ? 'fab fa-github' : 'fas fa-external-link-alt'))}" aria-hidden="true"></i>
+                                        <i class="${p.isOpenSource ? 'fab fa-github' : 'fas fa-external-link-alt'}" aria-hidden="true"></i>
                                         ${escapeHtml(p.linkLabel)}
                                     </a>
                                     <button type="button" tabindex="-1" class="shihab_ov_btn shihab_ov_secondary shihab_open_details" data-project-id="${p.id}">
