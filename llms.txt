@@ -1,6 +1,6 @@
 # Mehedi Hasan Shihab (`sshihabb007` / `sshihab007`)
 
-> Mehedi Hasan Shihab (sshihabb007 / sshihab007) — Senior Software Engineer, AI Systems Developer & WordPress Security Specialist in Dhaka, Bangladesh building web apps, AI agents & tools.
+> Mehedi Hasan Shihab (sshihabb007 / sshihab007) — Full-Stack Software Developer & AI Trainer in Dhaka, Bangladesh building web apps, Gemini AI agents, tools & securing WordPress.
 
 ## Services & Hiring
 - **Web Apps & SaaS MVPs:** React, Next.js, Node.js, Express.js, TypeScript, PHP/Laravel, ASP.NET, PostgreSQL (2–6 wks).

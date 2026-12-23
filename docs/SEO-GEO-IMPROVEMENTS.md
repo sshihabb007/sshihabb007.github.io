@@ -1,7 +1,7 @@
 # SEO, GEO, CRO & UI-Preservation Improvements Log (`nwan` Branch)
 
 > **Scope:** `RESUME nwan` (branch `nwan`, 16 public pages) maintained independently from `RESUME v5` (branch `v5`, 15 public pages) without merging branches.  
-> **Canonical Entity:** **Mehedi Hasan Shihab** (`sshihabb007` / `sshihab007`) — Senior Software Engineer, AI Systems Developer & WordPress Security Specialist (`https://sshihabb007.github.io/`).  
+> **Canonical Entity:** **Mehedi Hasan Shihab** (`sshihabb007` / `sshihab007`) — Full-Stack Software Developer & AI Trainer (`https://sshihabb007.github.io/`).  
 > **Baseline Audit Date:** December 19, 2026 | **Sync Date:** December 21–22, 2026.
 
 ---
@@ -90,7 +90,7 @@ All `knowsAbout` / `sameAs` Wikidata QIDs were verified live against the Wikidat
 
 **GEO Crawl & LLM Discovery Files:**
 - `robots.txt`: Explicit `Allow: /`, `/llms.txt`, `/llms-full.txt` blocks for all 12 Tier 1 & Tier 2 AI crawlers (`GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Google-Extended`, `GoogleOther`, `Applebot-Extended`, `Bingbot`, `Amazonbot`, `Meta-ExternalAgent`), `Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes`, `Bytespider` disallowed, and safe post-baking `Disallow: /components/`, `/docs/`, `/scripts/`, `/asset/shihabCV.pdf`.
-- `llms.txt` & `llms-full.txt`: Spec-compliant `< 200`-char blockquote leading with Senior Software Engineer, AI Systems Developer & WordPress Security Specialist, explicit `sshihabb007`/`sshihab007` vs `sbshihab24` & gaming disambiguation, and all 16 canonical `nwan` routes.
+- `llms.txt` & `llms-full.txt`: Spec-compliant `< 200`-char blockquote leading with Full-Stack Software Developer & AI Trainer, explicit `sshihabb007`/`sshihab007` vs `sbshihab24` & gaming disambiguation, and all 16 canonical `nwan` routes.
 
 ---
 
