@@ -211,7 +211,7 @@ body.shihab-home-v6 {
   --shihab-accent-fill: color-mix(in srgb, var(--primary-color) 76%, #0b1120);
   --shihab-card-shadow: var(--card-glow-default);
   --shihab-card-shadow-hover: var(--card-glow-hover);
-  font-family: 'DM Sans', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   transition: background-color 0.35s ease, color 0.3s ease;
 }
 
@@ -225,6 +225,8 @@ body.shihab-home-v6 h1,
 body.shihab-home-v6 h2,
 body.shihab-home-v6 h3,
 body.shihab-home-v6 h4,
+body.shihab-home-v6 h5,
+body.shihab-home-v6 h6,
 body.shihab-home-v6 .shihab_section_heading,
 body.shihab-home-v6 .shihab_section_label,
 body.shihab-home-v6 .shihab_pill_btn,
@@ -235,7 +237,7 @@ body.shihab-home-v6 .shihab_svc_num,
 body.shihab-home-v6 .shihab_edu_year,
 body.shihab-home-v6 .shihab_exp_date,
 body.shihab-home-v6 .shihab_exp_chip {
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 /* Mode-specific ambient accents for standard 7 modes */
@@ -499,7 +501,7 @@ html[data-animation-mode="sketch"] .sketch-header-doodle {
 }
 
 .anim-picker__caption-title {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.56rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -508,7 +510,7 @@ html[data-animation-mode="sketch"] .sketch-header-doodle {
 }
 
 .anim-picker__caption-value {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.84rem;
   font-weight: 700;
   color: var(--text);
@@ -539,7 +541,7 @@ html[data-animation-mode="sketch"] .sketch-header-doodle {
 }
 
 .anim-picker[data-open="true"] .anim-picker__list {
-  max-width: 640px;
+  max-width: min(680px, calc(100vw - 210px));
   opacity: 1;
   visibility: visible;
   overflow: visible;
@@ -611,7 +613,7 @@ html[data-animation-mode="sketch"] .sketch-header-doodle {
   border-radius: 8px;
   background: var(--text);
   color: var(--bg);
-  font-family: 'Syne', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -717,7 +719,7 @@ body.shihab-home-v6 .nav-actions .anim-dd__btn:hover {
   border: 1px solid transparent;
   background: var(--surface2);
   color: var(--text);
-  font-family: 'Syne', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-weight: 700;
   font-size: 0.68rem;
   letter-spacing: 0.02em;
@@ -769,6 +771,11 @@ body.shihab-home-v6 .nav-actions .anim-dd__btn:hover {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.anim-dd__item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-content: center;
 }
 
 @media (max-width: 768px) {
@@ -1183,6 +1190,136 @@ html[data-animation-mode="wildfire"] body.shihab-home-v6 .anim-opt.is-active {
   border-color: #ea580c !important;
   color: #ffffff !important;
   box-shadow: 0 6px 18px rgba(185, 43, 21, 0.38);
+}
+
+/* ---- WEZAPPS MODE (Cyber-HUD Dark & Light: Neon Cyan, Violet, Hot Pink, Inter Headings) ---- */
+html:has(body.shihab-home-v6)[data-animation-mode="wezapps"] {
+  --bg: #04050e;
+  --surface: #0b0e24;
+  --surface2: #121636;
+  --accent: #4de2ff;
+  --accent2: #ff1f6e;
+  --accent3: #8f7bff;
+  --accent4: #2a1fd1;
+  --nav-active: #4de2ff;
+  --text: #eef0ff;
+  --muted: #aab0d0;
+  --border: rgba(77, 226, 255, 0.22);
+  --nav-bg: rgba(8, 10, 26, 0.92);
+  --nav-bg-unscrolled: rgba(4, 5, 14, 0.80);
+  --hero-grad:
+    radial-gradient(circle at 16% 24%, rgba(42, 31, 209, 0.28), transparent 44%),
+    radial-gradient(circle at 86% 84%, rgba(255, 31, 110, 0.20), transparent 42%),
+    #04050e;
+  --ring1-color: rgba(77, 226, 255, 0.55);
+  --ring2-color: rgba(255, 31, 110, 0.42);
+  --card-glow-default: 0 8px 28px -6px rgba(42, 31, 209, 0.30), 0 0 18px rgba(77, 226, 255, 0.08);
+  --card-glow-hover: 0 14px 40px -8px rgba(77, 226, 255, 0.28), inset 0 0 28px rgba(42, 31, 209, 0.22);
+  --mode-card-wash: linear-gradient(135deg, rgba(77, 226, 255, 0.07) 0%, transparent 45%, rgba(255, 31, 110, 0.07) 100%);
+  color-scheme: dark;
+}
+
+html.dark[data-animation-mode="wezapps"] body.shihab-home-v6 {
+  --shihab-accent-text: #4de2ff;
+  --shihab-accent-fill: #2a1fd1;
+}
+
+html:not(.dark):has(body.shihab-home-v6)[data-animation-mode="wezapps"] {
+  --bg: #f3f5fc;
+  --surface: #ffffff;
+  --surface2: #eaeffb;
+  --accent: #2a1fd1;
+  --accent2: #0284c7;
+  --accent3: #db1a5e;
+  --accent4: #6366f1;
+  --nav-active: #2a1fd1;
+  --text: #0f1330;
+  --muted: #4b557a;
+  --border: rgba(42, 31, 209, 0.20);
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --nav-bg-unscrolled: rgba(243, 245, 252, 0.88);
+  --hero-grad:
+    radial-gradient(circle at 16% 24%, rgba(42, 31, 209, 0.10), transparent 45%),
+    radial-gradient(circle at 86% 84%, rgba(219, 26, 94, 0.08), transparent 42%),
+    #f3f5fc;
+  --ring1-color: rgba(42, 31, 209, 0.45);
+  --ring2-color: rgba(219, 26, 94, 0.36);
+  --card-glow-default: 0 8px 24px -6px rgba(42, 31, 209, 0.14);
+  --card-glow-hover: 0 16px 38px -8px rgba(2, 132, 199, 0.22), 0 0 24px rgba(219, 26, 94, 0.12);
+  --mode-card-wash: linear-gradient(135deg, rgba(42, 31, 209, 0.05) 0%, transparent 48%, rgba(219, 26, 94, 0.05) 100%);
+  color-scheme: light;
+}
+
+html:not(.dark)[data-animation-mode="wezapps"] body.shihab-home-v6 {
+  --shihab-accent-text: #2a1fd1;
+  --shihab-accent-fill: #2a1fd1;
+}
+
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .navbar {
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+  box-shadow: 0 6px 26px color-mix(in srgb, var(--accent4) 18%, transparent);
+}
+
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .nav-brand span {
+  color: var(--accent) !important;
+}
+
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_nav_indicator {
+  background: linear-gradient(90deg, var(--accent), var(--accent3), var(--accent2));
+  box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+html.dark[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_hero_name {
+  background: linear-gradient(90deg, #4de2ff 0%, #8f7bff 50%, #ff1f6e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html:not(.dark)[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_hero_name {
+  background: linear-gradient(90deg, #2a1fd1 0%, #0284c7 52%, #db1a5e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Signature WezApps Cyber-HUD Corner Brackets via safe multi-layer background-image (never collides with ::after) */
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_card,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_svc_card,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_project_card,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_cert_card,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_ct_card,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_geo_summary,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_process_card {
+  background-image:
+    linear-gradient(var(--accent), var(--accent)),
+    linear-gradient(var(--accent), var(--accent)),
+    linear-gradient(var(--accent2), var(--accent2)),
+    linear-gradient(var(--accent2), var(--accent2)),
+    var(--mode-card-wash);
+  background-size: 16px 2px, 2px 16px, 16px 2px, 2px 16px, 100% 100%;
+  background-position: 0 0, 0 0, 100% 100%, 100% 100%, 0 0;
+  background-repeat: no-repeat;
+  border-color: var(--border);
+  box-shadow: var(--card-glow-default);
+}
+
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_card:hover,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_svc_card:hover,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_project_card:hover,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_cert_card:hover,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_ct_card:hover,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_process_card:hover {
+  border-color: color-mix(in srgb, var(--accent) 62%, transparent);
+  box-shadow: var(--card-glow-hover);
+}
+
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .shihab_pill_btn--primary,
+html[data-animation-mode="wezapps"] body.shihab-home-v6 .anim-opt.is-active {
+  background: linear-gradient(115deg, #2a1fd1 0%, #0284c7 54%, #db1a5e 100%) !important;
+  border-color: rgba(77, 226, 255, 0.58) !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 22px rgba(42, 31, 209, 0.38);
 }
 
 /* ---- SKETCH MODE (Warm Paper, Dot Grid, Crayon Outlines & Doodles) ---- */

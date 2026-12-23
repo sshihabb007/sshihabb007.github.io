@@ -1,7 +1,7 @@
 /* ==========================================================================
    2D Canvas Constellation Fallback (when WebGL is unavailable)
    ========================================================================== */
-import { isDarkTheme, onThemeChange, prefersReducedMotion } from './core.js';
+import { getAnimationMode, onAnimationModeChange, isDarkTheme, onThemeChange, prefersReducedMotion } from './core.js';
 
 class Particle2D {
   constructor(w, h) {
@@ -52,8 +52,13 @@ export function createNetworkFallback2D(container) {
 
   const reduced = prefersReducedMotion();
   let dark = isDarkTheme();
+  let mode = getAnimationMode();
   const unsubTheme = onThemeChange((isDark) => {
     dark = isDark;
+    if (reduced) drawFrame(0);
+  });
+  const unsubMode = onAnimationModeChange((nextMode) => {
+    mode = nextMode;
     if (reduced) drawFrame(0);
   });
 
@@ -72,15 +77,21 @@ export function createNetworkFallback2D(container) {
 
   const drawFrame = (dtMs) => {
     ctx2d.clearRect(0, 0, canvas.width, canvas.height);
+    const isWez = mode === 'wezapps';
+    const wezDots = dark ? ['#4de2ff', '#8f7bff', '#ff1f6e'] : ['#2a1fd1', '#6366f1', '#db1a5e'];
+    const wezLines = dark ? ['77, 226, 255', '143, 123, 255', '255, 31, 110'] : ['42, 31, 209', '99, 102, 241', '219, 26, 94'];
     const dotCol = dark ? '#94a3b8' : '#2563eb';
     const lineRgb = dark ? '148, 163, 184' : '37, 99, 235';
-    const maxAlpha = dark ? 0.3 : 0.45;
+    const maxAlpha = dark ? (isWez ? 0.42 : 0.3) : 0.45;
 
     if (dtMs > 0) {
       for (const n of nodes) n.update(dtMs);
     }
 
     for (let i = 0; i < nodes.length; i++) {
+      const ci = i % 3;
+      const strokeRgb = isWez ? wezLines[ci] : lineRgb;
+      const nodeCol = isWez ? wezDots[ci] : dotCol;
       for (let j = i + 1; j < nodes.length; j++) {
         const dx = nodes[i].x - nodes[j].x;
         const dy = nodes[i].y - nodes[j].y;
@@ -91,12 +102,12 @@ export function createNetworkFallback2D(container) {
           ctx2d.moveTo(nodes[i].x, nodes[i].y);
           ctx2d.lineTo(nodes[j].x, nodes[j].y);
           const op = (1 - dist / 140) * maxAlpha;
-          ctx2d.strokeStyle = `rgba(${lineRgb}, ${op})`;
+          ctx2d.strokeStyle = `rgba(${strokeRgb}, ${op})`;
           ctx2d.lineWidth = dark ? 0.8 : 1.2;
           ctx2d.stroke();
         }
       }
-      nodes[i].draw(ctx2d, dotCol, maxAlpha);
+      nodes[i].draw(ctx2d, nodeCol, isWez ? 0.88 : maxAlpha);
     }
     ctx2d.globalAlpha = 1;
   };
@@ -132,6 +143,7 @@ export function createNetworkFallback2D(container) {
     paused = true;
     cancelAnimationFrame(rafId);
     unsubTheme();
+    unsubMode();
     window.removeEventListener('resize', resize);
     document.removeEventListener('visibilitychange', onVis);
     canvas.remove();

@@ -2,21 +2,21 @@
 
 This document describes the `nwan` (`v6`) design system, verbatim `HEAD` (`c87b98d`) theme/animation architecture, additive content-section stylesheet, and component conventions across the portfolio, inner pages, and 11 standalone web tools.
 
-## 1. Preserved Core Theme & Animation Files (Verbatim `HEAD`)
+## 1. Preserved Core Theme & 11-Mode Animation Files
 
-The exact visual design, palette, custom cursor, hover transitions, 10-mode Three.js/WebGL animations, and owner security policy are owned by seven committed `HEAD` (`c87b98d`) files that must remain unmodified:
+The visual design, palette, custom cursor, hover transitions, 11-mode Three.js/WebGL animations (including Mode #11 `WezApps`), clean `Inter` heading typography, and owner security policy are owned by:
 
-- `css/style.css` — Original Dark Mode (`#070B14` / `#111526` / `#F8FAFC`) and Warm Paper Light Mode (`#F2EFE9` / `#FAF8F2` / `#36312B`), `--primary-color: #3B82F6`, tag colors, social button styles, custom cursor, color switcher, and navbar hover animations.
-- `css/home-structure.css` — Original `v6` homepage layout, hero orbital portrait, hero typewriter styles, SVG GPA dials, 3D tilt cards, section glows, and contact card styling.
-- `css/ayan-animations.css` — All 10 animation modes (`galaxy`, `neural`, `code`, `waves`, `warp`, `tunnel`, `pulse`, `thunder`, `wildfire`, `sketch`), Sketch font styling, and Code Mode `.cyber-cursor`.
-- `css/inner-theme.css` — Unified 10-mode inner-page theme bridge for `front/projects.html`, `front/certifications.html`, and `front/contact.html`.
-- `js/anim/index.js` — Immediate Three.js/WebGL animation bootstrapper for `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html`.
-- `js/theme.js` — Original Dark/Light switcher, accent color palette controller, back-to-top button, and custom cursor renderer.
-- `js/shihab-security.js` — Owner-mandated anti-copy/right-click/DevTools guard (`ENABLE_SECURITY_PROTECTION = true`), loaded on all 16 public content pages.
+- `css/style.css` (**verbatim `HEAD`**) — Original Dark Mode (`#070B14` / `#111526` / `#F8FAFC`) and Warm Paper Light Mode (`#F2EFE9` / `#FAF8F2` / `#36312B`), `--primary-color: #3B82F6`, tag colors, social button styles, custom cursor, color switcher, and navbar hover animations.
+- `css/home-structure.css` (**verbatim `HEAD`**) — Original `v6` homepage layout, hero orbital portrait, hero typewriter styles, SVG GPA dials, 3D tilt cards, section glows, and contact card styling.
+- `css/ayan-animations.css` — All 11 animation modes (`galaxy`, `neural`, `code`, `waves`, `warp`, `tunnel`, `pulse`, `thunder`, `wildfire`, `sketch`, `wezapps`), normal `'Inter'` headings everywhere, Sketch hand-drawn mode, Code Mode `.cyber-cursor`, and WezApps Cyber-HUD tokens & corner brackets.
+- `css/inner-theme.css` — Unified 11-mode inner-page theme bridge (`Inter` headings + tucked bottom PWA popup) for `front/projects.html`, `front/certifications.html`, and `front/contact.html`.
+- `js/anim/index.js` (**verbatim `HEAD`**) + `js/anim/modes/wezapps.js` — Immediate 11-mode Three.js/WebGL animation bootstrapper for `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html`.
+- `js/theme.js` (**verbatim `HEAD`**) — Original Dark/Light switcher, accent color palette controller, back-to-top button, and custom cursor renderer.
+- `js/shihab-security.js` (**verbatim `HEAD`**) — Owner-mandated anti-copy/right-click/DevTools guard (`ENABLE_SECURITY_PROTECTION = true`), loaded on all 16 public content pages.
 
 ## 2. Additive-Only Content Stylesheet (`css/content-sections.css`)
 
-All styling for newly added commercial, GEO, FAQ, and 11-tool editorial sections lives exclusively in `css/content-sections.css?v=1.0` (precached in `sw.js` `v36`):
+All styling for newly added commercial, GEO, FAQ, and 11-tool editorial sections lives exclusively in `css/content-sections.css?v=1.0` (precached in `sw.js` `v38`):
 
 - **Strict Isolation Rule:** Never overrides `:root`, `body`, `body.light-mode`, `html`, `h1`–`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any existing `HEAD` selector.
 - **Native Theme Inheritance:** Consumes existing `--shihab-*` and `--bg-*` / `--text-*` / `--border-color` / `--primary-color` variables so new cards adapt automatically across Dark Mode, Light Mode, Color Switcher accents, and all 10 animation modes (including Sketch Mode).

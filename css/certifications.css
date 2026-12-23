@@ -97,7 +97,7 @@
 
 .shihab_certs_stat strong {
   display: block;
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 1.4rem;
   font-weight: 800;
   color: var(--shihab-accent-text, var(--text-main));
@@ -138,7 +138,7 @@
   border: 1px solid color-mix(in srgb, var(--muted, var(--text-muted)) 45%, var(--border, var(--border-color)));
   background: color-mix(in srgb, var(--surface, var(--bg-card)) 90%, transparent);
   color: var(--muted, var(--text-muted));
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.84rem;
   font-weight: 700;
   cursor: pointer;
@@ -346,7 +346,7 @@ html[data-animation-mode="sketch"] .shihab_badge_track {
 .shihab_badge_tag {
   padding: 3px 10px;
   border-radius: 999px;
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.03em;
@@ -373,7 +373,7 @@ html[data-animation-mode="sketch"] .shihab_badge_track {
   border: 1px solid color-mix(in srgb, var(--muted, var(--text-muted)) 45%, var(--border, var(--border-color)));
   background: var(--surface2, var(--bg-hover));
   color: var(--shihab-text, var(--text-main));
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
   cursor: pointer;
@@ -392,7 +392,7 @@ html[data-animation-mode="sketch"] .shihab_badge_track {
   min-height: 28px;
   padding: 4px 8px;
   border-radius: 8px;
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--shihab-accent-text, var(--primary-color));
@@ -453,7 +453,7 @@ html[data-animation-mode="sketch"] .shihab_badge_track {
 }
 
 .shihab_certs_table th {
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.05em;

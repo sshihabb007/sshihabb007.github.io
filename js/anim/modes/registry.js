@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Dynamic Loader Registry for All 10 WebGL Animation Modes
+   Dynamic Loader Registry for All 11 WebGL Animation Modes
    ========================================================================== */
 
 const MODE_LOADERS = {
@@ -12,7 +12,8 @@ const MODE_LOADERS = {
   pulse: () => import('./pulse.js'),
   thunder: () => import('./thunder.js'),
   wildfire: () => import('./wildfire.js'),
-  sketch: () => import('./sketch.js')
+  sketch: () => import('./sketch.js'),
+  wezapps: () => import('./wezapps.js')
 };
 
 export function loadModeModule(modeId) {

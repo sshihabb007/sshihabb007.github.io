@@ -1,6 +1,6 @@
 # Architecture Guide — `RESUME nwan` (Branch `nwan`)
 
-> **Branch Role:** Modern buyer-first commercial portfolio (`v6` editorial design system), 16 public HTML pages (including `/front/certifications`), immediate 10-mode Three.js/WebGL animation engine, owner-enforced anti-copy protection (`js/shihab-security.js`), and 11 bundled browser utilities for **Mehedi Hasan Shihab** (`sshihabb007` / `sshihab007`).  
+> **Branch Role:** Modern buyer-first commercial portfolio (`v6` editorial design system with crisp `Inter` typography), 16 public HTML pages (including `/front/certifications`), immediate 11-mode Three.js/WebGL animation engine (including `WezApps` Cyber-HUD mode), owner-enforced anti-copy protection (`js/shihab-security.js`), and 11 bundled browser utilities for **Mehedi Hasan Shihab** (`sshihabb007` / `sshihab007`).  
 > **Branch Isolation Policy:** `nwan` and `v5` are maintained independently on separate Git branches and are **never merged**. See [BRANCH-MIGRATION-PLAYBOOK.md](./BRANCH-MIGRATION-PLAYBOOK.md) for selective cross-branch porting.
 
 ---
@@ -27,16 +27,16 @@ flowchart TD
 
 | Path | Ownership & Purpose |
 |---|---|
-| `index.html` | Commercial buyer-first homepage (`Hero → At a Glance → Services → Projects → Tools → Experience → Skills → Certifications → Education → FAQ → Contact`) + Hero Typewriter subtitle + immediate 10-mode Three.js boot + JSON-LD `@graph` |
-| `front/projects.html` | Searchable, filterable archive of 33+ commercial, AI, Rust/C# desktop, Chrome MV3, WordPress, cybersecurity, and web projects with full `js/anim/index.js` 10-mode animations |
-| `front/certifications.html` | Dedicated showcase of 5 official Google for Education & Gemini AI credentials with Accredible verification links, lightbox, and full `js/anim/index.js` 10-mode animations |
-| `front/contact.html` | Full hiring & scope inquiry page (`shihab-inner-page` theme parity, 10-mode animations, `UTC+6` timezone overlap, resilient lead form, 1-click email copy, Hiring FAQ) |
+| `index.html` | Commercial buyer-first homepage (`Hero → At a Glance → Services → Projects → Tools → Experience → Skills → Certifications → Education → FAQ → Contact`) + Hero Typewriter subtitle + immediate 11-mode Three.js boot (incl. `WezApps`) + JSON-LD `@graph` |
+| `front/projects.html` | Searchable, filterable archive of 33+ commercial, AI, Rust/C# desktop, Chrome MV3, WordPress, cybersecurity, and web projects with full `js/anim/index.js` 11-mode animations |
+| `front/certifications.html` | Dedicated showcase of 5 official Google for Education & Gemini AI credentials with Accredible verification links, lightbox, and full `js/anim/index.js` 11-mode animations |
+| `front/contact.html` | Full hiring & scope inquiry page (`shihab-inner-page` theme parity, 11-mode animations, `UTC+6` timezone overlap, resilient Web3Forms lead form, 1-click email copy, Hiring FAQ) |
 | `tools/index.html`, `tools/tools.{css,js}` | Searchable (`?q=`) Tools & Open-Source Catalog backing `WebSite.SearchAction` (6 flagship projects incl. GamesPark 30-game arcade + 11 browser tools) |
 | `11 tool directories/` | Standalone offline-capable PWAs: `tax-calculator/`, `land-calculator/`, `currency-converter/`, `advanced-calculator/`, `qr-generator/`, `audio-to-text/`, `compressor/`, `power-calculator/`, `age-calculator/`, `bmi-calculator/`, `universal-downloader/` |
 | `404.html` | `noindex, follow` recovery page using root-anchored `/` paths |
 | `components/` | Source partials (`header.html`, `footer.html`, `tool-cta.html`) stamped into HTML at build time; excluded from deployed `_site/` artifact and `robots.txt` |
-| `css/` | **Verbatim `HEAD` (`c87b98d`) UI & Animation stylesheets:** `style.css`, `home-structure.css`, `ayan-animations.css`, `inner-theme.css`, `certifications.css`; **Additive-only new-section stylesheet:** `content-sections.css`; **Static Tailwind for 11 tools:** `tools-tailwind.min.css` |
-| `js/` | **Verbatim `HEAD` (`c87b98d`) core runtime:** `theme.js`, `anim/index.js` (+ `vendor/three.*.min.js`), `shihab-security.js` (`ENABLE_SECURITY_PROTECTION = true`); **Upgraded interactive modules:** `load-components.js` (hydration-only), `home-data.js` (`46` skills + latest flagship catalog), `home-ui.js` (restored Hero Typewriter + live Web3Forms serverless email delivery with zero-loss fallback + project/tool/cert modals) |
+| `css/` | **Verbatim `HEAD` (`c87b98d`) base stylesheets:** `style.css`, `home-structure.css`; **11-mode animation & `Inter`-heading stylesheets:** `ayan-animations.css` (11 modes incl. `WezApps`), `inner-theme.css`, `certifications.css`; **Additive-only new-section stylesheet:** `content-sections.css`; **Static Tailwind for 11 tools:** `tools-tailwind.min.css` |
+| `js/` | **Verbatim `HEAD` (`c87b98d`) core runtime:** `theme.js`, `anim/index.js` (+ `vendor/three.*.min.js`), `shihab-security.js` (`ENABLE_SECURITY_PROTECTION = true`); **11-mode animation modules:** `anim/core.js`, `anim/modes/registry.js`, `anim/modes/wezapps.js` (+ 10 original modes), `anim/tools-scene.js`, `anim/network-fallback-2d.js`; **Upgraded interactive modules:** `load-components.js` (hydration-only), `home-data.js` (`46` skills + latest flagship catalog), `home-ui.js` (restored Hero Typewriter + live Web3Forms serverless email delivery with zero-loss fallback + project/tool/cert modals) |
 | `asset/` | Responsive portraits (`Shihab-{320,640,960}.webp`, `Shihab-640.jpg`), social card (`og-card.jpg` `1200x630`), PWA icons (`icon-192.png`, `icon-512.png`, `fav.png`, `favicon.svg`), 46-icon SVG sprite (`icons/tech-sprite.svg`), and 5 official Google badges (`badges/*.png`) |
 | `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `7f8223fe306b0585ddde3eed44f431cd.txt` | AI/search crawl policy (12 AI crawlers allowed), 16-URL sitemap, LLM discovery specs, and root IndexNow ownership key |
 | `.nojekyll`, `.well-known/security.txt` | GitHub Pages Jekyll bypass (so dot-directories & assets serve cleanly) and RFC 9116 security contact |
@@ -46,23 +46,25 @@ flowchart TD
 
 ---
 
-## 3. UI & Animation Preservation Architecture (`HEAD` + Additive `css/content-sections.css`)
+## 3. UI, `Inter` Typography & 11-Mode Animation Architecture
 
-To preserve 100% of `nwan`'s exact visual aesthetic, custom cursor, color switcher, Sketch/Code/Wildfire/Neural/Galaxy 10-mode themes, and Three.js WebGL scenes while delivering commercial CRO/SEO/GEO upgrades:
+To preserve `nwan`'s visual aesthetic, custom cursor, color switcher, and Three.js WebGL scenes while delivering clean `Inter` headings everywhere and adding Mode #11 (`WezApps`):
 
-1. **Seven Verbatim `HEAD` (`c87b98d`) Protected Files:**
-   - `js/anim/index.js` — boots all 10 Three.js/WebGL modes immediately on `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html` (including Hero WebGL scene, section-tinted ambient network scene, and `#tools` double-helix scene).
-   - `css/ayan-animations.css` — preserves all 10 animation modes, Sketch typography, `.cyber-cursor`, and original choreography.
-   - `css/inner-theme.css` — preserves exact inner-page theme bridge & animations.
+1. **Five Verbatim `HEAD` (`c87b98d`) Protected Core Files:**
+   - `js/anim/index.js` — boots all 11 Three.js/WebGL modes immediately on `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html` (including Hero WebGL scene, section-tinted ambient network scene, and `#tools` double-helix scene).
    - `css/style.css` — preserves exact original dark/light palette, buttons, custom cursor, and hover transitions.
    - `css/home-structure.css` — preserves exact original section layouts, SVG dials, 3D tilt, glows, and hero typewriter styling.
    - `js/theme.js` — preserves exact original custom cursor, theme switcher, and color palette controller.
    - `js/shihab-security.js` — preserves `ENABLE_SECURITY_PROTECTION = true` per explicit owner policy, loaded on all 16 public content HTML pages via `<script src="...js/shihab-security.js" defer></script>`.
-2. **Additive-Only New-Section Stylesheet (`css/content-sections.css?v=1.0`):**
+2. **Normal `Inter` Headings & 11-Mode Animation Engine (`css/ayan-animations.css`, `css/inner-theme.css`, `css/certifications.css`, `js/anim/`):**
+   - Replaced the stretched `'Syne'` display font with crisp normal `'Inter'` (`'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif`) across all headings (`h1`–`h6`), badges, stats, and picker labels, removing the unused `Syne` Google Fonts download.
+   - Added **Mode #11 (`wezapps` — label `"WezApps"`)** in `js/anim/modes/wezapps.js` (+ `js/anim/core.js`, `js/anim/modes/registry.js`, `js/anim/tools-scene.js`, `js/anim/network-fallback-2d.js`, inline `_valid` FOUC guards on 4 HTML pages, and `css/ayan-animations.css`): single-pass GLSL `48×48px` cyber grid + `220px` cursor-illuminated cyan/pink hot-grid spotlight + dual royal-blue `#2a1fd1` & magenta `#ff1f6e` glow orbs + `7s` sweeping cyan radar scanline + tactile click pulse rings, tri-color neon particle constellation (`#4de2ff` / `#8f7bff` / `#ff1f6e` dark; `#2a1fd1` / `#6366f1` / `#db1a5e` light) with pre-allocated zero-GC dynamic `THREE.LineSegments` for `<125px` web edges & `<170px` cursor tethers, hero-only counter-breathing dashed orbital halo rings on the avatar rig, safe multi-layer `background-image` cyber-HUD card corner brackets, full Dark/Light support, and `prefers-reduced-motion` static snapshot support.
+   - Tucked `#sshihabb007-pwa-popup` cleanly at `bottom: 24px` on `shihab-inner-page` routes (no Hero Stats Bar) while keeping `bottom: 86px` on `index.html`.
+3. **Additive-Only New-Section Stylesheet (`css/content-sections.css?v=1.0`):**
    - Styles **exclusively** newly added content classes: `.shihab_avail_*`, `.shihab_hero_stats--4col`, `.shihab_geo_*`, `.shihab_compare_*`, `.shihab_process_*`, `.shihab_faq_*`, `.shihab_cf_*` (qualification grid & zero-loss fallback bar), `.shihab_copy_btn`, `.contact-*` (`front/contact.html` layout & badges strip), `.shihab_tool_guide*`, `.shihab_table_wrap`, `.shihab_guide_table`, `.shihab_related_tools`, `.shihab_tool_cta*`, and `body:not(.shihab-home-v6) .shihab_skip_link`.
    - **Strict Isolation Rule:** Never overrides `:root`, `body`, `body.light-mode`, `html`, `h1`–`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any existing `HEAD` selector. Inherits existing CSS custom properties (`var(--shihab-*)` / `var(--bg-card)`, `var(--border-color)`, `var(--primary-color)`) so new sections blend natively across Dark Mode, Light Mode, Color Switcher accents, and all 10 animation modes.
    - Enforced mechanically by `scripts/verify-site.mjs` (both `git diff HEAD -- ...` emptiness and CSS selector AST validation).
-3. **Hero Typewriter + Live Web3Forms Contact Controller (`js/home-ui.js`):**
+4. **Hero Typewriter + Live Web3Forms Contact Controller (`js/home-ui.js`):**
    - Preserves the zero-CLS Hero Typewriter Subtitle animation (`#shihab_hero_typed_text` + `#shihab_hero_caret` + `.shihab_hero_typed_ghost`) and numeric stat counter animation while delivering live serverless email submissions via **Web3Forms** (`https://api.web3forms.com/submit` with progressive no-JS `action`/`method="POST"` + `access_key` hidden input on `index.html#contact` and `front/contact.html`). Treats delivery as complete only on `res.ok && data.success === true`, and preserves all typed inputs with a zero-loss fallback bar (Copy Full Brief / Gmail Web / `mailto:` / Copy Email) on any network or API error. Also handles `?service=`/`?from=` pre-fill, `"Build something like this →"` CTAs, and `46`-skill local SVG sprite rendering.
 
 ---
@@ -88,7 +90,7 @@ Runtime `fetch('components/header.html')` previously caused cumulative layout sh
 
 - **Zero Runtime Tailwind Play CDN:** All 11 tool pages load precompiled `css/tools-tailwind.min.css?v=1.0` followed by `css/content-sections.css?v=1.0` (so tool guides, tables, lists, FAQs, and hiring CTAs are never flattened by Tailwind Preflight).
 - **Asset & Font Optimization:** Responsive `<picture>` WebP portraits (`320w`/`640w`/`960w`) with `Shihab-640.jpg` fallback, single local `asset/icons/tech-sprite.svg` (46 symbols), valid PNG favicons/PWA icons with 100% IHDR dimension parity across all 12 manifests, and async Google Fonts.
-- **Lean Service Worker (`sw.js` `v36`):** Precaches `./`, `./manifest.json`, `./css/style.css?v=3.0`, `./css/content-sections.css?v=1.0`, `./js/theme.js?v=3.0`, `./js/load-components.js?v=3.2`, and `./asset/fav.png`. Uses Network-First for HTML navigations with safe offline fallback and Stale-While-Revalidate for versioned static assets, bypassing `.wasm`, `.wav`, and `.pdf`.
+- **Lean Service Worker (`sw.js` `v38`):** Precaches `./`, `./manifest.json`, `./css/style.css?v=3.0`, `./css/content-sections.css?v=1.0`, `./js/theme.js?v=3.0`, `./js/load-components.js?v=3.2`, and `./asset/fav.png`. Uses Network-First for HTML navigations with safe offline fallback and Stale-While-Revalidate for versioned static assets, bypassing `.wasm`, `.wav`, and `.pdf`.
 - **Cross-Origin Isolation (`compressor/`):** Preserves `compressor/coi-serviceworker.js` to enable `SharedArrayBuffer` for FFmpeg.wasm on GitHub Pages.
 - **Non-Negotiable Daily-Use Tool Assets (NEVER DELETE):**
   - `compressor/ffmpeg-core.wasm`, `compressor/ffmpeg-core.js`, `compressor/ffmpeg-util.js`, `compressor/ffmpeg.min.js`, `compressor/coi-serviceworker.js`

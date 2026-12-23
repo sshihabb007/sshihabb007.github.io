@@ -1,6 +1,6 @@
 /* ==========================================================================
    Mehedi Hasan Shihab — Unified Inner Page Theme Bridge (shihab-inner-page)
-   Brings 1:1 Homepage theme parity (Dark/Light palette, Syne + Inter type,
+   Brings 1:1 Homepage theme parity (Dark/Light palette, Inter typography,
    10 animation modes including Code / Wild Fire / Sketch, glass navbar,
    floating animation picker, and ambient WebGL layering) to Notable Projects
    and Certifications pages.
@@ -44,7 +44,7 @@ html:has(dialog.shihab_badge_dialog[open]) .cyber-xhair {
   display: none !important;
 }
 
-/* Ensure span children inside Syne / Code / Sketch controls inherit parent display font */
+/* Ensure span children inside Inter / Code / Sketch controls inherit parent display font */
 body.shihab-home-v6.shihab-inner-page :is(
   .shihab_proj_pill,
   .shihab_proj_expand_btn,
@@ -94,6 +94,11 @@ body.shihab-home-v6.shihab-inner-page .project-summary:focus-visible {
 .anim-dd__menu {
   max-height: calc(100dvh - 88px);
   overflow-y: auto;
+}
+
+/* Inner pages have no docked Hero Stats Bar; keep PWA Install popup neatly tucked at bottom */
+body.shihab-home-v6.shihab-inner-page #sshihabb007-pwa-popup {
+  bottom: 24px !important;
 }
 
 /* Lift Back-to-Top cleanly above fixed desktop Animation Picker */
@@ -201,7 +206,7 @@ body.shihab-home-v6.shihab-inner-page .shihab_inner_stat:hover {
 
 body.shihab-home-v6.shihab-inner-page .shihab_inner_stat strong {
   display: block;
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 1.4rem;
   font-weight: 800;
   color: var(--shihab-accent-text);
@@ -338,7 +343,7 @@ body.shihab-home-v6.shihab-inner-page main .shihab_proj_search_input:focus-visib
   border: 1px solid color-mix(in srgb, var(--muted) 52%, var(--border));
   background: var(--surface2);
   color: var(--shihab-text, var(--text));
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.76rem;
   font-weight: 700;
   cursor: pointer;
@@ -371,7 +376,7 @@ body.shihab-home-v6.shihab-inner-page main .shihab_proj_search_input:focus-visib
   border: 1px solid color-mix(in srgb, var(--muted) 45%, var(--border));
   background: color-mix(in srgb, var(--surface2) 86%, transparent);
   color: var(--muted);
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.8rem;
   font-weight: 700;
   cursor: pointer;
@@ -421,7 +426,7 @@ body.shihab-home-v6.shihab-inner-page main .shihab_proj_search_input:focus-visib
 body.shihab-home-v6.shihab-inner-page .projects-header-row {
   border-bottom: 1px solid var(--border);
   color: var(--muted);
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 0.74rem;
   letter-spacing: 0.08em;
   margin-bottom: 14px;
@@ -490,7 +495,7 @@ body.shihab-home-v6.shihab-inner-page .col-link a {
   background: color-mix(in srgb, #10b981 14%, transparent);
   color: #34d399;
   border: 1px solid color-mix(in srgb, #10b981 34%, transparent);
-  font-family: 'Syne', 'Inter', sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   letter-spacing: 0.03em;
   min-height: 28px;
 }

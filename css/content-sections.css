@@ -84,6 +84,8 @@ body:not(.shihab-home-v6) .shihab_skip_link:focus-visible {
 .shihab_geo_summary h2 {
   font-size: 1.25rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
   color: var(--shihab-text, var(--text-main));
   margin: 0;
 }

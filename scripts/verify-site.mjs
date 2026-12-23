@@ -68,8 +68,6 @@ const TIER_1_2_CRAWLERS = [
 
 const VERBATIM_HEAD_FILES_NWAN = [
   'js/anim/index.js',
-  'css/ayan-animations.css',
-  'css/inner-theme.css',
   'css/style.css',
   'css/home-structure.css',
   'js/theme.js',
@@ -646,7 +644,7 @@ function verifySecurityScriptAndCss(profile) {
     }
   }
 
-  // 4. Hero typewriter animation & Web3Forms live delivery in js/home-ui.js (nwan)
+  // 4. Hero typewriter animation, Web3Forms delivery & Inter heading typography (nwan)
   if (profile.isNwan) {
     const homeUiPath = path.join(ROOT, 'js', 'home-ui.js');
     check(fs.existsSync(homeUiPath), 'Missing js/home-ui.js');
@@ -668,9 +666,56 @@ function verifySecurityScriptAndCss(profile) {
         'js/home-ui.js must verify res.ok && data.success === true before resetting form',
       );
     }
+
+    const animCssPath = path.join(ROOT, 'css', 'ayan-animations.css');
+    const innerCssPath = path.join(ROOT, 'css', 'inner-theme.css');
+    const certCssPath = path.join(ROOT, 'css', 'certifications.css');
+    for (const cssPath of [animCssPath, innerCssPath, certCssPath]) {
+      check(fs.existsSync(cssPath), `Missing ${path.relative(ROOT, cssPath)}`);
+      if (fs.existsSync(cssPath)) {
+        const cssBody = fs.readFileSync(cssPath, 'utf8');
+        check(!/\bSyne\b/i.test(cssBody), `${path.relative(ROOT, cssPath)} must use Inter instead of Syne`);
+      }
+    }
+    if (fs.existsSync(animCssPath)) {
+      const animCss = fs.readFileSync(animCssPath, 'utf8');
+      check(
+        animCss.includes("font-family: 'Inter'") && animCss.includes('.cyber-cursor'),
+        'css/ayan-animations.css must use Inter headings and preserve .cyber-cursor',
+      );
+      for (const m of ['galaxy', 'neural', 'code', 'waves', 'warp', 'tunnel', 'pulse', 'thunder', 'wildfire', 'sketch', 'wezapps']) {
+        check(animCss.includes(`data-animation-mode="${m}"`), `css/ayan-animations.css missing mode "${m}"`);
+      }
+    }
+    if (fs.existsSync(innerCssPath)) {
+      const innerCss = fs.readFileSync(innerCssPath, 'utf8');
+      check(
+        innerCss.includes('body.shihab-home-v6.shihab-inner-page #sshihabb007-pwa-popup'),
+        'css/inner-theme.css must tuck #sshihabb007-pwa-popup cleanly at bottom on inner pages',
+      );
+    }
+
+    // 11-mode animation engine wiring (including Mode #11: wezapps)
+    const coreJsPath = path.join(ROOT, 'js', 'anim', 'core.js');
+    const regJsPath = path.join(ROOT, 'js', 'anim', 'modes', 'registry.js');
+    const wezJsPath = path.join(ROOT, 'js', 'anim', 'modes', 'wezapps.js');
+    check(fs.existsSync(wezJsPath), 'Missing js/anim/modes/wezapps.js');
+    if (fs.existsSync(coreJsPath)) {
+      const coreText = fs.readFileSync(coreJsPath, 'utf8');
+      const modeMatches = coreText.match(/\{\s*id:\s*'[a-z]+'/g) || [];
+      check(modeMatches.length === 11, `js/anim/core.js expected 11 animation modes, found ${modeMatches.length}`);
+      check(
+        coreText.includes("id: 'wezapps'") && coreText.includes("case 'wezapps':"),
+        'js/anim/core.js must register wezapps mode and SVG icon',
+      );
+    }
+    if (fs.existsSync(regJsPath)) {
+      const regText = fs.readFileSync(regJsPath, 'utf8');
+      check(regText.includes("wezapps: () => import('./wezapps.js')"), 'js/anim/modes/registry.js missing wezapps loader');
+    }
   }
 
-  // 5. sw.js precaches additive css/content-sections.css?v=1.0
+  // 5. sw.js precaches additive css/content-sections.css?v=1.0 and uses v38 cache
   const swPath = path.join(ROOT, 'sw.js');
   check(fs.existsSync(swPath), 'Missing sw.js');
   if (fs.existsSync(swPath)) {
@@ -679,6 +724,9 @@ function verifySecurityScriptAndCss(profile) {
       swText.includes('./css/content-sections.css?v=1.0'),
       'sw.js STATIC_ASSETS must include ./css/content-sections.css?v=1.0',
     );
+    if (profile.isNwan) {
+      check(swText.includes('sshihabb007-pwa-v38'), 'sw.js CACHE_NAME must be bumped to sshihabb007-pwa-v38');
+    }
   }
 
   check(fs.existsSync(path.join(ROOT, '.nojekyll')), 'Missing .nojekyll');
@@ -712,6 +760,7 @@ function verifyHtmlPages(profile, sitemapUrls) {
 
     // Disallowed runtime traps
     check(!/cdn\.tailwindcss\.com/i.test(raw), `${rel}: still loads cdn.tailwindcss.com Play CDN`);
+    check(!/family=Syne\b/i.test(raw), `${rel}: must not load unused Syne Google Font`);
 
     // Required security script on all public content pages (matching HEAD paths)
     if (!is404) {
@@ -750,6 +799,13 @@ function verifyHtmlPages(profile, sitemapUrls) {
         check(
           /<script\b[^>]*type=["']module["'][^>]*src=["']\.\.\/js\/anim\/index\.js(?:\?[^"']*)?["'][^>]*>/i.test(raw),
           `${rel}: missing <script type="module" src="../js/anim/index.js...">`,
+        );
+      }
+
+      if (isHome || rel === 'front/projects.html' || rel === 'front/certifications.html' || isContactPage) {
+        check(
+          raw.includes("'wezapps'"),
+          `${rel}: inline animation-mode FOUC guard must include 'wezapps'`,
         );
       }
 

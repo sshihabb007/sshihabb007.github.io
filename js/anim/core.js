@@ -12,7 +12,8 @@ export const ANIMATION_MODES = [
   { id: 'pulse', label: 'Pulse', blurb: 'Ripples on a dot grid' },
   { id: 'thunder', label: 'Thunderstorm', blurb: 'Click to call lightning' },
   { id: 'wildfire', label: 'Wild Fire', blurb: 'Click to ignite' },
-  { id: 'sketch', label: 'Sketch', blurb: 'A quiet crayon doodle' }
+  { id: 'sketch', label: 'Sketch', blurb: 'A quiet crayon doodle' },
+  { id: 'wezapps', label: 'WezApps', blurb: 'Cyan-violet-pink constellation, cursor cyber-grid & radar scan' }
 ];
 
 export const DEFAULT_MODE = 'galaxy';
@@ -241,6 +242,8 @@ export function modeIconSvg(id, size = 20) {
       return `<svg ${base}><path d="M12 3c.6 3.3 4.8 5.3 4.8 10a4.8 4.8 0 0 1-9.6 0c0-1.9.9-3.1 1.9-4.2.2 1.4.9 2.2 1.7 2.7C10.4 8.2 10.8 5.6 12 3z"/><path d="M12 21a2.3 2.3 0 0 1-2.3-2.3c0-1.3 1-2 2.3-3.2 1.3 1.2 2.3 1.9 2.3 3.2A2.3 2.3 0 0 1 12 21z" fill="currentColor" stroke="none"/></svg>`;
     case 'sketch':
       return `<svg ${base}><path d="m4 17 9.8-9.8 3 3L7 20l-4 1z"/><path d="m12.5 8.5 3 3M17.4 3.8l.8 1.7 1.8.3-1.3 1.3.3 1.8-1.6-.9-1.6.9.3-1.8-1.3-1.3 1.8-.3z"/><path d="M5 4h4M3 8h3"/></svg>`;
+    case 'wezapps':
+      return `<svg ${base}><path d="M4 8V4h4M20 16v4h-4"/><circle cx="7.5" cy="15.5" r="1.9" fill="currentColor" stroke="none"/><circle cx="12.5" cy="8.5" r="1.9" fill="currentColor" stroke="none"/><circle cx="17" cy="14" r="1.9" fill="currentColor" stroke="none"/><path d="M8.7 13.8l2.7-3.7M14 9.9l1.9 2.6M9.3 15.2l5.8-.9"/></svg>`;
     default:
       return `<svg ${base}><circle cx="12" cy="12" r="6"/></svg>`;
   }

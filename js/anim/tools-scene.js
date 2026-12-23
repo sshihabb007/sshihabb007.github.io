@@ -271,7 +271,11 @@ export function createToolsScene(container) {
 
   const applyTheme = (dark) => {
     const blend = dark ? THREE.AdditiveBlending : THREE.NormalBlending;
-    if (dark) {
+    const isWez = getAnimationMode() === 'wezapps';
+    if (isWez) {
+      uniforms.uColorA.value.setStyle(dark ? '#4de2ff' : '#2a1fd1');
+      uniforms.uColorB.value.setStyle(dark ? '#ff1f6e' : '#db1a5e');
+    } else if (dark) {
       uniforms.uColorA.value.setStyle('#38bdf8');
       uniforms.uColorB.value.setStyle('#818cf8');
     } else {
@@ -371,7 +375,7 @@ export function createToolsScene(container) {
   const unsubMode = onAnimationModeChange((mode) => {
     isSketch = mode === 'sketch';
     canvas.style.display = isSketch ? 'none' : 'block';
-    if (reduced && !isSketch) renderer.render(scene, camera);
+    applyTheme(isDarkTheme());
     syncPlay();
   });
 
