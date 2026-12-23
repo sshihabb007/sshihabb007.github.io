@@ -1,6 +1,6 @@
 // Currency Converter Pro Logic - By Mehedi Hasan Shihab (sshihabb007)
 
-const sshihabb007_API_KEY = '33a012bbc92a1bbdd4b387b0';
+const EXCHANGE_RATE_API_URL = 'https://open.er-api.com/v6/latest/USD';
 const mehedi_amountInput = document.getElementById('mehedi_amount');
 const shihab_fromSelect = document.getElementById('shihab_fromCurrency');
 const shihab_toSelect = document.getElementById('shihab_toCurrency');
@@ -27,12 +27,13 @@ let shihab_exchangeRates = {};
 // 1. Fetch initial rates with offline fallback
 async function mehedi_init() {
     try {
-        const response = await fetch(`https://v6.exchangerate-api.com/v6/${sshihabb007_API_KEY}/latest/USD`);
+        const response = await fetch(EXCHANGE_RATE_API_URL);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
+        const rates = data && data.result === "success" ? (data.rates || data.conversion_rates) : null;
 
-        if (data && data.result === "success" && data.conversion_rates) {
-            shihab_exchangeRates = data.conversion_rates;
+        if (rates && typeof rates === 'object') {
+            shihab_exchangeRates = rates;
             sshihabb007_populateDropdowns(Object.keys(shihab_exchangeRates));
             if (mehedi_lastUpdated) mehedi_lastUpdated.innerText = "Live market exchange rates";
             shihab_calculate();

@@ -1,12 +1,168 @@
 # AI & Search Crawler Policy — https://sshihabb007.github.io/
 # LLM Context Summary: https://sshihabb007.github.io/llms.txt
 # LLM Full Context:    https://sshihabb007.github.io/llms-full.txt
+# Note: /components/ is disallowed safely because header, footer, and tool CTAs are baked into static HTML at build time.
 
+# Tier 1 AI Search & Citation Crawlers
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: Claude-Web
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+# Tier 2 Search & Ecosystem AI Crawlers
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: GoogleOther
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: Bingbot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: Amazonbot
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
+Disallow: /DESIGN.md
+Disallow: /*/README.md
+Disallow: /universal-downloader/cloudflare-worker.js
+
+# Blocked Low-Value Scrapers
+User-agent: Bytespider
+Disallow: /
+
+# Default Policy
 User-agent: *
 Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes
 Allow: /
-Disallow: /asset/shihabCV.pdf
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /components/
+Disallow: /docs/
+Disallow: /scripts/
+Disallow: /asset/shihabCV.pdf
 Disallow: /DESIGN.md
 Disallow: /*/README.md
 Disallow: /universal-downloader/cloudflare-worker.js

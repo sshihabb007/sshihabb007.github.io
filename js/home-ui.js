@@ -1,12 +1,53 @@
 /* ==========================================================================
-   Mehedi Hasan Shihab — Homepage Interactive UI Controller (shihabCV v6)
-   Progressive enhancement for all 9 sections + 2 accessible modals.
+   Mehedi Hasan Shihab — Portfolio & Contact Interactive UI Controller (v6)
+   Progressive enhancement for homepage sections, modals, 1-click email copy,
+   and unified resilient serverless-ready inquiry form (home + front/contact).
    ========================================================================== */
 (function () {
   'use strict';
 
-  const shihab_data = window.SHIHAB_HOME_DATA;
-  if (!shihab_data) return;
+  const CONTACT_EMAIL = 'sshihabb007@gmail.com';
+  const CONTACT_FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_ACCESS_KEY = '2317c5ec-8b5a-4914-83f1-862c1b11d9f8';
+
+  const SERVICE_LABELS = {
+    webapp: 'Custom Web App / SaaS MVP',
+    ai: 'Gemini AI, Voice Agent & Automation',
+    extensions: 'Chrome/Brave MV3 Extension or Rust/Windows Tool',
+    wordpress: 'WordPress Business Site & Custom Plugins',
+    security: 'Emergency WordPress Malware Recovery (24-48h SLA)',
+    crm: 'Enterprise CRM, APIs & Technical SEO',
+    other: 'General Software Engineering / Remote Contract'
+  };
+
+  const SERVICE_ALIASES = {
+    'custom-web-apps': 'webapp',
+    'web-apps': 'webapp',
+    'web-app': 'webapp',
+    saas: 'webapp',
+    'ai-voice-agents': 'ai',
+    'ai-agents': 'ai',
+    'gemini-ai': 'ai',
+    'browser-desktop-tools': 'extensions',
+    'extensions-desktop': 'extensions',
+    'browser-extensions': 'extensions',
+    'desktop-tools': 'extensions',
+    'wordpress-sites': 'wordpress',
+    wp: 'wordpress',
+    'malware-recovery': 'security',
+    'wordpress-malware': 'security',
+    'wordpress-security': 'security',
+    'crm-seo': 'crm',
+    'enterprise-crm': 'crm',
+    'technical-seo': 'crm'
+  };
+
+  function shihab_resolveServiceSlug(raw) {
+    const key = String(raw || '').trim().toLowerCase();
+    return SERVICE_ALIASES[key] || key;
+  }
+
+  const shihab_data = window.SHIHAB_HOME_DATA || null;
 
   const shihab_prefersReduced = () =>
     typeof window !== 'undefined' &&
@@ -21,6 +62,32 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
+  }
+
+  async function shihab_copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (err) {
+        /* fallback below */
+      }
+    }
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      return Boolean(ok);
+    } catch (err) {
+      return false;
+    }
   }
 
   function shihab_svgExternal(size) {
@@ -120,7 +187,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Shared 2D Gliding Filter Pill & Ripple Effect
+     2. Shared 2D Gliding Filter Pill, Ripple Effect & 1-Click Copy Buttons
      ------------------------------------------------------------------------ */
   function shihab_setupFilterPill(barEl) {
     if (!barEl) return function () {};
@@ -203,8 +270,29 @@
     });
   }
 
+  function shihab_initCopyButtons() {
+    document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const value = btn.getAttribute('data-copy-email') || CONTACT_EMAIL;
+        const ok = await shihab_copyText(value);
+        const labelEl = btn.querySelector('[data-copy-label]') || btn;
+        const prev = btn.getAttribute('data-orig-label') || labelEl.textContent;
+        btn.setAttribute('data-orig-label', prev);
+        labelEl.textContent = ok ? `Copied ${value}` : value;
+        btn.classList.add('is-copied');
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact_email_copy', { email: value });
+        }
+        window.setTimeout(() => {
+          labelEl.textContent = prev;
+          btn.classList.remove('is-copied');
+        }, 2200);
+      });
+    });
+  }
+
   /* ------------------------------------------------------------------------
-     3. Section 1: Hero Interactions (Spotlight, Tilt, Typewriter, Stats)
+     3. Section 1: Hero Interactions (Spotlight, Tilt, Non-Destructive Role, Stats)
      ------------------------------------------------------------------------ */
   function shihab_initHero() {
     const sec = document.getElementById('home');
@@ -273,11 +361,15 @@
       }
     }
 
-    // Stat Counter Animation
+    // Stat Counter Animation (skip prefixed SLA metrics like "<24h" so values never flash "<0h")
     sec.querySelectorAll('[data-shihab-stat]').forEach((el) => {
       const raw = el.getAttribute('data-shihab-stat') || '';
+      if (raw.startsWith('<') || shihab_prefersReduced()) {
+        el.textContent = raw;
+        return;
+      }
       const m = raw.match(/^([^\d]*)(\d+(?:\.\d+)?)(.*)$/);
-      if (!m || shihab_prefersReduced()) {
+      if (!m) {
         el.textContent = raw;
         return;
       }
@@ -300,7 +392,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Section 2: Education Scroll Rail & Circular SVG GPA Dials
+     4. Education Scroll Rail & Circular SVG GPA Dials
      ------------------------------------------------------------------------ */
   function shihab_initEducation() {
     const listEl = document.getElementById('shihab_edu_list');
@@ -308,7 +400,6 @@
 
     shihab_bindTilt(listEl.querySelectorAll('.shihab_edu_card'), 3, 4);
 
-    // Circular GPA Dials
     listEl.querySelectorAll('[data-shihab-dial]').forEach((dialEl) => {
       const val = parseFloat(dialEl.getAttribute('data-val') || '0');
       const decimals = parseInt(dialEl.getAttribute('data-decimals') || '2', 10);
@@ -356,7 +447,6 @@
       }
     });
 
-    // Scroll-driven vertical timeline rail (batched reads before writes)
     const reduced = shihab_prefersReduced();
     const items = Array.from(listEl.querySelectorAll('.shihab_edu_item')).map((item) => ({
       item,
@@ -371,7 +461,6 @@
       const vh = window.innerHeight;
       if (!force && !reduced && (rect.bottom < -120 || rect.top > vh + 120)) return;
 
-      // Pass 1: Read all layout metrics before any DOM writes
       const triggerY = vh * 0.65;
       const railTop = firstItem ? firstItem.offsetTop + firstItem.offsetHeight / 2 : 40;
       const fill = reduced
@@ -384,7 +473,6 @@
         return dr.top + dr.height / 2 < triggerY;
       });
 
-      // Pass 2: Apply all writes together
       listEl.style.setProperty('--rail-top', `${railTop}px`);
       listEl.style.setProperty('--fill', `${fill}px`);
       items.forEach(({ item }, idx) => {
@@ -411,9 +499,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Section 3: Technical Skills (Gliding Filter Pill + FLIP Grid)
+     5. Technical Skills (Local SVG Sprite + Gliding Filter Pill + FLIP Grid)
      ------------------------------------------------------------------------ */
   function shihab_initSkills() {
+    if (!shihab_data) return;
     const barEl = document.getElementById('shihab_skills_pf_bar');
     const gridEl = document.getElementById('shihab_skills_grid');
     const spotEl = document.getElementById('shihab_skills_spot');
@@ -422,7 +511,6 @@
 
     const skills = shihab_data.skills;
     const tabs = shihab_data.skillTabs;
-    const brokenIcons = new Set();
     let currentCat = 'all';
 
     const countFor = (k) => (k === 'all' ? skills.length : skills.filter((s) => s.cat === k).length);
@@ -440,7 +528,10 @@
 
     const syncPill = shihab_setupFilterPill(barEl);
 
-    function makeFallback(sk) {
+    function makeIconHtml(sk) {
+      if (sk.spriteId) {
+        return `<svg class="shihab_skill_icon" width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><use href="asset/icons/tech-sprite.svg#${shihab_esc(sk.spriteId)}"></use></svg>`;
+      }
       const text = sk.badgeText || sk.name.slice(0, 2).toUpperCase();
       return `<span class="shihab_skill_badge_icon" aria-hidden="true">${shihab_esc(text)}</span>`;
     }
@@ -464,27 +555,13 @@
         tile.className = 'shihab_skill_tile';
         tile.setAttribute('data-k', sk.id);
         tile.style.setProperty('--cat', sk.c || 'var(--primary-color)');
-        tile.style.setProperty('--d', String(Math.min(idx * 28, 700)));
-
-        const iconCls = sk.invertDark ? 'shihab_skill_icon shihab_skill_icon--invert_dark' : 'shihab_skill_icon';
-        const iconHtml =
-          sk.icon && !brokenIcons.has(sk.id)
-            ? `<img src="${shihab_esc(sk.icon)}" alt="" width="38" height="38" class="${iconCls}" loading="lazy" decoding="async">`
-            : makeFallback(sk);
+        tile.style.setProperty('--d', String(Math.min(idx * 24, 600)));
 
         tile.innerHTML = `
           <span class="shihab_skill_cat_dot" aria-hidden="true"></span>
-          ${iconHtml}
+          ${makeIconHtml(sk)}
           <span class="shihab_skill_label">${shihab_esc(sk.name)}</span>
         `;
-
-        const img = tile.querySelector('img.shihab_skill_icon');
-        if (img) {
-          img.addEventListener('error', () => {
-            brokenIcons.add(sk.id);
-            img.outerHTML = makeFallback(sk);
-          });
-        }
 
         frag.appendChild(tile);
       });
@@ -494,7 +571,6 @@
       shihab_bindTilt(tiles, 12, 14);
 
       if (animateFlip && prevRects.size > 0 && typeof Element.prototype.animate === 'function') {
-        // Pass 1: Read all next rects before triggering any animations
         const deltas = [];
         tiles.forEach((tile) => {
           const prev = prevRects.get(tile.getAttribute('data-k'));
@@ -504,7 +580,6 @@
           const dy = prev.top - next.top;
           if (dx || dy) deltas.push({ tile, dx, dy });
         });
-        // Pass 2: Launch animations together
         deltas.forEach(({ tile, dx, dy }) => {
           tile.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'translate(0, 0)' }], {
             duration: 420,
@@ -558,7 +633,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     6. Section 4: Services (Tilt + Service Inquiry Subject Pre-fill)
+     6. Services (Tilt + Service Inquiry Pre-fill)
      ------------------------------------------------------------------------ */
   function shihab_initServices() {
     const sec = document.getElementById('services');
@@ -567,10 +642,16 @@
 
     sec.querySelectorAll('[data-service-inquiry]').forEach((link) => {
       link.addEventListener('click', () => {
+        const svcSlug = shihab_resolveServiceSlug(link.getAttribute('data-service-slug'));
         const svcName = link.getAttribute('data-service-inquiry');
+        const svcSelect = document.getElementById('shihab_cf_service');
         const subjInput = document.getElementById('shihab_cf_subject');
+        if (svcSlug && svcSelect && Array.from(svcSelect.options).some((opt) => opt.value === svcSlug)) {
+          svcSelect.value = svcSlug;
+          svcSelect.dispatchEvent(new Event('change', { bubbles: true }));
+        }
         if (svcName && subjInput) {
-          subjInput.value = `Service Inquiry: ${svcName}`;
+          subjInput.value = `Project Inquiry: ${svcName}`;
           subjInput.dispatchEvent(new Event('input', { bubbles: true }));
         }
       });
@@ -578,7 +659,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     7. Section 5: Experience Scroll Rail & Tilt
+     7. Experience Scroll Rail & Tilt
      ------------------------------------------------------------------------ */
   function shihab_initExperience() {
     const wrap = document.getElementById('shihab_exp_list_wrap');
@@ -599,7 +680,6 @@
       const vh = window.innerHeight;
       if (!force && !reduced && (r.bottom < -120 || r.top > vh + 120)) return;
 
-      // Pass 1: Read layout metrics before writing
       const triggerY = vh * 0.65;
       const fill = reduced
         ? Math.max(r.height - 19, 0)
@@ -611,7 +691,6 @@
         return dr.top + dr.height / 2 < triggerY;
       });
 
-      // Pass 2: Apply writes together
       wrap.style.setProperty('--fill', `${fill}px`);
       items.forEach(({ item }, idx) => {
         item.classList.toggle('is-reached', states[idx]);
@@ -636,15 +715,21 @@
      8. Focus Trap & Background Inert Helper for Accessible Modals
      ------------------------------------------------------------------------ */
   function shihab_setBackgroundInert(isInert) {
-    ['main-content', 'site-header', 'site-footer'].forEach((id) => {
-      const el = document.getElementById(id);
+    const targets = [
+      document.getElementById('main-content'),
+      document.getElementById('site-header'),
+      document.getElementById('site-footer'),
+      document.querySelector('body > nav.navbar'),
+      document.querySelector('body > footer')
+    ];
+    targets.forEach((el) => {
       if (el) el.inert = isInert;
     });
   }
 
   function shihab_bindFocusTrap(container, onClose) {
     const focusableSel =
-      'a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])';
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])';
     const onKeyDown = (e) => {
       if (e.key === 'Escape') {
         e.preventDefault();
@@ -672,9 +757,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     9. Section 6: Projects Grid & Accessible Project Details Modal
+     9. Projects Case-Study Grid & Accessible Project Details Modal
      ------------------------------------------------------------------------ */
   function shihab_initProjects() {
+    if (!shihab_data) return;
     const barEl = document.getElementById('shihab_projects_pf_bar');
     const gridEl = document.getElementById('shihab_projects_grid');
     const modalRoot = document.getElementById('shihab_project_modal_root');
@@ -684,20 +770,28 @@
     const tabs = shihab_data.projectTabs;
     const catLabels = shihab_data.projectCatLabels;
 
-    let currentCat = 'all';
+    let currentCat = 'featured';
     let selectedProj = null;
     let lastTriggerEl = null;
     let isClosing = false;
     let closeTimer = 0;
     let unbindTrap = null;
 
-    const countFor = (k) => (k === 'all' ? projects.length : projects.filter((p) => p.cat === k).length);
-    const getFiltered = () => (currentCat === 'all' ? projects : projects.filter((p) => p.cat === currentCat));
+    const countFor = (k) => {
+      if (k === 'all') return projects.length;
+      if (k === 'featured') return projects.filter((p) => p.featuredCase).length;
+      return projects.filter((p) => p.cat === k).length;
+    };
+    const getFiltered = () => {
+      if (currentCat === 'all') return projects;
+      if (currentCat === 'featured') return projects.filter((p) => p.featuredCase);
+      return projects.filter((p) => p.cat === currentCat);
+    };
 
     barEl.innerHTML = tabs
       .map(
         (t) => `
-          <button type="button" data-proj-tab="${shihab_esc(t.key)}" class="shihab_filter_tab${t.key === 'all' ? ' is-active' : ''}" aria-pressed="${t.key === 'all'}">
+          <button type="button" data-proj-tab="${shihab_esc(t.key)}" class="shihab_filter_tab${t.key === currentCat ? ' is-active' : ''}" aria-pressed="${t.key === currentCat}">
             <span>${shihab_esc(t.label)}</span>
             <span class="shihab_pf_count">${countFor(t.key)}</span>
           </button>`
@@ -706,7 +800,14 @@
 
     const syncPill = shihab_setupFilterPill(barEl);
 
+    function quoteHref(proj) {
+      const svc = encodeURIComponent(proj.serviceSlug || 'webapp');
+      const ref = encodeURIComponent(proj.id || 'project');
+      return `front/contact?service=${svc}&ref=${ref}`;
+    }
+
     function renderModalBody(proj) {
+      const hasCaseBlocks = proj.problem || proj.solution || proj.impact;
       return `
         <div class="shihab_pm_banner" style="--pc:${shihab_esc(proj.c)};">
           <div class="shihab_proj_dots" aria-hidden="true"></div>
@@ -721,14 +822,25 @@
           <h2 id="shihab_pm_title" class="shihab_pm_title">${shihab_esc(proj.title)}</h2>
           <div class="shihab_pm_meta">
             <span>Stack: <b>${proj.tech.length} technologies</b></span>
-            ${proj.flagship ? `<span class="shihab_pm_live_chip"><i aria-hidden="true"></i> Flagship Open-Source Release</span>` : ''}
+            ${proj.flagship ? `<span class="shihab_pm_live_chip"><i aria-hidden="true"></i> Flagship Build</span>` : ''}
             ${proj.live ? `<span class="shihab_pm_live_chip"><i aria-hidden="true"></i> Live Production</span>` : ''}
           </div>
           <p class="shihab_pm_desc">${shihab_esc(proj.desc)}</p>
           ${
+            hasCaseBlocks
+              ? `
+              <div class="shihab_pm_hl_title">Case Study Breakdown</div>
+              <ul class="shihab_pm_hl_list">
+                ${proj.problem ? `<li><strong>Problem:</strong> ${shihab_esc(proj.problem)}</li>` : ''}
+                ${proj.solution ? `<li><strong>Solution:</strong> ${shihab_esc(proj.solution)}</li>` : ''}
+                ${proj.impact ? `<li><strong>Outcome:</strong> ${shihab_esc(proj.impact)}</li>` : ''}
+              </ul>`
+              : ''
+          }
+          ${
             proj.highlights && proj.highlights.length
               ? `
-              <div class="shihab_pm_hl_title">Key Features &amp; Engineering Highlights</div>
+              <div class="shihab_pm_hl_title">Architecture &amp; Engineering Highlights</div>
               <ul class="shihab_pm_hl_list">
                 ${proj.highlights.map((h) => `<li>${shihab_esc(h)}</li>`).join('')}
               </ul>`
@@ -738,6 +850,9 @@
             ${proj.tech.map((t) => `<span class="shihab_tech_badge">${shihab_esc(t)}</span>`).join('')}
           </div>
           <div class="shihab_pm_actions">
+            <a href="${shihab_esc(quoteHref(proj))}" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm">
+              <span>Build something like this &rarr;</span>
+            </a>
             ${
               proj.live
                 ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm">${shihab_svgExternal(14)}<span>${shihab_esc(proj.liveModalLabel || 'Visit Live Platform')}</span></a>`
@@ -751,7 +866,7 @@
             ${(proj.extraLinks || [])
               .map(
                 (xl) =>
-                  `<a href="${shihab_esc(xl.url)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm">${shihab_svgExternal(14)}<span>${shihab_esc(xl.label)}</span></a>`
+                  `<a href="${shihab_esc(xl.url)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm">${shihab_svgExternal(14)}<span>${shihab_esc(xl.label)}</span></a>`
               )
               .join('')}
           </div>
@@ -897,11 +1012,11 @@
       const list = getFiltered();
       gridEl.innerHTML = list
         .map((proj, pIdx) => {
-          const shownTags = proj.tech.slice(0, 5);
+          const shownTags = proj.tech.slice(0, 4);
           const extraCount = proj.tech.length - shownTags.length;
           return `
             <article class="shihab_project_card" data-proj-id="${shihab_esc(proj.id)}" style="--i:${pIdx};">
-              <button type="button" class="shihab_proj_media" data-open-proj="${shihab_esc(proj.id)}" aria-label="View details for ${shihab_esc(proj.title)}" style="--pc:${shihab_esc(proj.c)};">
+              <button type="button" class="shihab_proj_media" data-open-proj="${shihab_esc(proj.id)}" aria-label="View case study for ${shihab_esc(proj.title)}" style="--pc:${shihab_esc(proj.c)};">
                 <div class="shihab_proj_dots" aria-hidden="true"></div>
                 <div class="shihab_proj_icon_box" style="--pc:${shihab_esc(proj.c)};">
                   ${shihab_svgProjectIcon(proj.iconKey, proj.c, 42)}
@@ -909,29 +1024,35 @@
                 <span class="shihab_proj_cat">${shihab_esc(catLabels[proj.cat] || proj.cat)}</span>
                 ${proj.flagship ? '<span class="shihab_proj_flagship_pill">Flagship</span>' : ''}
                 <span class="shihab_proj_overlay" aria-hidden="true">
-                  <span class="shihab_proj_peek">${shihab_svgEye()} View details</span>
+                  <span class="shihab_proj_peek">${shihab_svgEye()} View case study</span>
                 </span>
               </button>
 
               <div class="shihab_proj_body">
                 <h3 class="shihab_proj_title"><span>${shihab_esc(proj.title)}</span></h3>
-                <p class="shihab_proj_desc">${shihab_esc(proj.desc)}</p>
+                <p class="shihab_proj_desc">${shihab_esc(proj.problem ? `${proj.solution}` : proj.desc)}</p>
+                ${
+                  proj.impact
+                    ? `<p class="shihab_proj_desc" style="margin-top:-6px;font-size:0.82rem;color:var(--shihab-text);"><strong>Outcome:</strong> ${shihab_esc(proj.impact)}</p>`
+                    : ''
+                }
                 <div class="shihab_proj_tags">
                   ${shownTags.map((t, bIdx) => `<span class="shihab_tech_badge" style="--b:${bIdx};">${shihab_esc(t)}</span>`).join('')}
                   ${extraCount > 0 ? `<span class="shihab_tech_badge" style="--b:${shownTags.length};">+${extraCount}</span>` : ''}
                 </div>
                 <div class="shihab_proj_actions">
-                  ${
-                    proj.github
-                      ? `<a href="${shihab_esc(proj.github)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm shihab_rip_btn">${shihab_svgGithub(15)}<span>GitHub</span><span class="shihab_rip" aria-hidden="true"></span></a>`
-                      : ''
-                  }
-                  <button type="button" data-open-proj="${shihab_esc(proj.id)}" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm shihab_rip_btn">${shihab_svgInfo(15)}<span>Details</span><span class="shihab_rip" aria-hidden="true"></span></button>
+                  <button type="button" data-open-proj="${shihab_esc(proj.id)}" class="shihab_pill_btn shihab_pill_btn--primary shihab_pill_btn--sm shihab_rip_btn">${shihab_svgInfo(15)}<span>Case Study</span><span class="shihab_rip" aria-hidden="true"></span></button>
                   ${
                     proj.live
                       ? `<a href="${shihab_esc(proj.live)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--live shihab_pill_btn--sm shihab_rip_btn">${shihab_svgExternal(14)}<span>${shihab_esc(proj.liveLabel || 'Live')}</span><span class="shihab_rip" aria-hidden="true"></span></a>`
                       : ''
                   }
+                  ${
+                    proj.github
+                      ? `<a href="${shihab_esc(proj.github)}" target="_blank" rel="noopener noreferrer" class="shihab_pill_btn shihab_pill_btn--outline shihab_pill_btn--sm shihab_rip_btn">${shihab_svgGithub(15)}<span>GitHub</span><span class="shihab_rip" aria-hidden="true"></span></a>`
+                      : ''
+                  }
+                  <a href="${shihab_esc(quoteHref(proj))}" class="shihab_svc_link" style="margin-top:4px;font-size:0.82rem;">Build something like this &rarr;</a>
                 </div>
               </div>
             </article>
@@ -954,7 +1075,7 @@
 
     barEl.querySelectorAll('[data-proj-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const nextCat = btn.getAttribute('data-proj-tab') || 'all';
+        const nextCat = btn.getAttribute('data-proj-tab') || 'featured';
         if (nextCat === currentCat) return;
         currentCat = nextCat;
         barEl.querySelectorAll('[data-proj-tab]').forEach((b) => {
@@ -969,9 +1090,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     10. Section 7: Live Web Tools Grid & Live Iframe Sandbox Modal
+     10. Live Web Tools Grid & Live Iframe Sandbox Modal
      ------------------------------------------------------------------------ */
   function shihab_initTools() {
+    if (!shihab_data) return;
     const barEl = document.getElementById('shihab_tools_pf_bar');
     const gridEl = document.getElementById('shihab_tools_grid');
     const modalRoot = document.getElementById('shihab_tool_modal_root');
@@ -1174,7 +1296,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     11. Section 8: Certifications Tilt
+     11. Certifications Tilt & Badge Lightbox Modal
      ------------------------------------------------------------------------ */
   function shihab_initCertifications() {
     const sec = document.getElementById('certifications');
@@ -1197,7 +1319,7 @@
         tags: Array.from(card.querySelectorAll('.shihab_cert_tag')).map((t) => t.textContent.trim()),
         imgSrc: img?.getAttribute('src') || '',
         imgAlt: img?.getAttribute('alt') || '',
-        verifyUrl: card.querySelector('.shihab_cert_link')?.getAttribute('href') || 'https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet',
+        verifyUrl: card.querySelector('.shihab_cert_link')?.getAttribute('href') || 'https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet'
       };
     });
 
@@ -1314,7 +1436,10 @@
   }
 
   /* ------------------------------------------------------------------------
-     12. Section 9: Contact Form Validation, Confetti & Mailto Dispatch
+     12. Unified Resilient Inquiry Form (index.html#contact + front/contact.html)
+         Supports optional serverless POST (Web3Forms/Formspree) + zero-data-loss
+         fallback (Copy Brief, Gmail Web, mailto:, Copy Email). Never resets
+         user inputs before confirmed delivery!
      ------------------------------------------------------------------------ */
   function shihab_initContact() {
     const form = document.getElementById('shihab_contact_form');
@@ -1323,8 +1448,12 @@
     const honey = document.getElementById('shihab_cf_honey');
     const nameIn = document.getElementById('shihab_cf_name');
     const emailIn = document.getElementById('shihab_cf_email');
+    const serviceIn = document.getElementById('shihab_cf_service');
+    const budgetIn = document.getElementById('shihab_cf_budget');
+    const timelineIn = document.getElementById('shihab_cf_timeline');
     const subjIn = document.getElementById('shihab_cf_subject');
     const msgIn = document.getElementById('shihab_cf_msg');
+    const refNoteEl = document.getElementById('shihab_cf_ref_note');
 
     const fName = document.getElementById('shihab_cf_field_name');
     const fEmail = document.getElementById('shihab_cf_field_email');
@@ -1341,22 +1470,83 @@
     const confettiColors = ['#3B82F6', '#A855F7', '#10B981', '#F59E0B', '#EC4899', '#0EA5E9'];
     let triedSubmit = false;
     let status = 'idle';
+    let referralContext = '';
+
+    // Pre-fill service & referrer from query string (?service=ai-voice-agents&from=audio-to-text&ref=prj-gemini-ielts)
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qService = shihab_resolveServiceSlug(params.get('service'));
+      const qFrom = (params.get('from') || '').trim();
+      const qRef = (params.get('ref') || '').trim();
+
+      if (qService && serviceIn && Array.from(serviceIn.options).some((opt) => opt.value === qService)) {
+        serviceIn.value = qService;
+        if (subjIn && !subjIn.value.trim()) {
+          subjIn.value = `Project Inquiry: ${SERVICE_LABELS[qService] || qService}`;
+        }
+      }
+      if (qFrom || qRef) {
+        referralContext = [qFrom ? `Tool: ${qFrom}` : '', qRef ? `Case Study: ${qRef}` : ''].filter(Boolean).join(' | ');
+        if (refNoteEl) {
+          refNoteEl.textContent = `Context attached: ${referralContext}`;
+          refNoteEl.hidden = false;
+        }
+      }
+    } catch (err) {
+      /* ignore malformed URL params */
+    }
 
     function validate() {
-      const nameVal = (nameIn.value || '').trim();
-      const emailVal = (emailIn.value || '').trim();
-      const subjVal = (subjIn.value || '').trim();
-      const msgVal = (msgIn.value || '').trim();
+      const nameVal = (nameIn ? nameIn.value : '').trim();
+      const emailVal = (emailIn ? emailIn.value : '').trim();
+      const serviceVal = serviceIn ? serviceIn.value : '';
+      const serviceLabel = SERVICE_LABELS[serviceVal] || serviceVal || 'Not specified';
+      const budgetVal = budgetIn ? budgetIn.value : '';
+      const timelineVal = timelineIn ? timelineIn.value : '';
+      const subjVal = (subjIn ? subjIn.value : '').trim();
+      const msgVal = (msgIn ? msgIn.value : '').trim();
 
       const validName = nameVal.length >= 2;
       const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
       const validMsg = msgVal.length >= 10;
       const readyCount = [validName, validEmail, validMsg].filter(Boolean).length;
 
-      return { nameVal, emailVal, subjVal, msgVal, validName, validEmail, validMsg, readyCount };
+      return {
+        nameVal,
+        emailVal,
+        serviceVal,
+        serviceLabel,
+        budgetVal,
+        timelineVal,
+        subjVal,
+        msgVal,
+        validName,
+        validEmail,
+        validMsg,
+        readyCount
+      };
     }
 
-    function showAlert(kind, text) {
+    function buildBrief(v) {
+      const subjectLine = v.subjVal || `${v.serviceLabel} Inquiry from ${v.nameVal}`;
+      const lines = [
+        `Name: ${v.nameVal}`,
+        `Email: ${v.emailVal}`,
+        `Service: ${v.serviceLabel}`,
+        v.budgetVal ? `Budget: ${v.budgetVal}` : null,
+        v.timelineVal ? `Timeline: ${v.timelineVal}` : null,
+        referralContext ? `Referrer: ${referralContext}` : null,
+        '',
+        'Project Details:',
+        v.msgVal
+      ].filter((line) => line !== null);
+      return {
+        subjectLine,
+        bodyText: lines.join('\n')
+      };
+    }
+
+    function clearAlert() {
       if (!alertSlot) return;
       alertSlot.innerHTML = '';
       [nameIn, emailIn, msgIn].forEach((inp) => {
@@ -1365,13 +1555,78 @@
         if (base) inp.setAttribute('aria-describedby', base);
         else inp.removeAttribute('aria-describedby');
       });
-      if (!kind) return;
+    }
+
+    function showAlert(kind, text) {
+      clearAlert();
+      if (!alertSlot || !kind) return;
       const box = document.createElement('div');
       box.id = 'shihab_cf_alert_msg';
       box.className = `shihab_cf_alert ${kind === 'ok' ? 'shihab_cf_alert--ok' : 'shihab_cf_alert--warn'}`;
       box.setAttribute('role', kind === 'ok' ? 'status' : 'alert');
       box.textContent = text;
       alertSlot.appendChild(box);
+    }
+
+    function showZeroLossDeliveryBar(brief, v, noteText) {
+      clearAlert();
+      if (!alertSlot) return;
+
+      const encSubj = encodeURIComponent(brief.subjectLine);
+      const encBody = encodeURIComponent(brief.bodyText);
+      const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${encSubj}&body=${encBody}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encSubj}&body=${encBody}`;
+
+      const box = document.createElement('div');
+      box.id = 'shihab_cf_alert_msg';
+      box.className = 'shihab_cf_alert shihab_cf_alert--ok';
+      box.setAttribute('role', 'status');
+      box.innerHTML = `
+        <p style="margin:0 0 10px;font-weight:600;">${shihab_esc(noteText)}</p>
+        <div class="shihab_cf_fallback_actions">
+          <button type="button" class="shihab_copy_btn" data-action="copy-brief">Copy Full Brief</button>
+          <a href="${shihab_esc(gmailUrl)}" target="_blank" rel="noopener noreferrer" class="shihab_copy_btn" data-action="open-gmail">Open in Gmail Web</a>
+          <a href="${shihab_esc(mailtoUrl)}" class="shihab_copy_btn" data-action="open-mailto">Open Email App (mailto)</a>
+          <button type="button" class="shihab_copy_btn" data-action="copy-email">Copy ${shihab_esc(CONTACT_EMAIL)}</button>
+        </div>
+      `;
+      alertSlot.appendChild(box);
+
+      box.querySelector('[data-action="copy-brief"]')?.addEventListener('click', async (ev) => {
+        const btn = ev.currentTarget;
+        const ok = await shihab_copyText(`To: ${CONTACT_EMAIL}\nSubject: ${brief.subjectLine}\n\n${brief.bodyText}`);
+        btn.textContent = ok ? 'Full Brief Copied!' : 'Select & Copy Brief';
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact_brief_copy', { service: v.serviceVal || 'unspecified' });
+        }
+        window.setTimeout(() => {
+          btn.textContent = 'Copy Full Brief';
+        }, 2400);
+      });
+
+      box.querySelector('[data-action="copy-email"]')?.addEventListener('click', async (ev) => {
+        const btn = ev.currentTarget;
+        const ok = await shihab_copyText(CONTACT_EMAIL);
+        btn.textContent = ok ? `Copied ${CONTACT_EMAIL}` : CONTACT_EMAIL;
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact_email_copy', { email: CONTACT_EMAIL });
+        }
+        window.setTimeout(() => {
+          btn.textContent = `Copy ${CONTACT_EMAIL}`;
+        }, 2400);
+      });
+
+      box.querySelector('[data-action="open-gmail"]')?.addEventListener('click', () => {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact_gmail_open', { service: v.serviceVal || 'unspecified' });
+        }
+      });
+
+      box.querySelector('[data-action="open-mailto"]')?.addEventListener('click', () => {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact_mailto_open', { service: v.serviceVal || 'unspecified' });
+        }
+      });
     }
 
     function syncUI() {
@@ -1423,18 +1678,19 @@
       }, 1100);
     }
 
-    [nameIn, emailIn, subjIn, msgIn].forEach((input) => {
+    [nameIn, emailIn, serviceIn, budgetIn, timelineIn, subjIn, msgIn].forEach((input) => {
       if (!input) return;
-      input.addEventListener('input', () => {
-        if (status === 'error' || status === 'sent') {
+      const evtName = input.tagName === 'SELECT' ? 'change' : 'input';
+      input.addEventListener(evtName, () => {
+        if (status === 'error') {
           status = 'idle';
-          showAlert(null, '');
+          clearAlert();
         }
         syncUI();
       });
     });
 
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (honey && honey.value.trim().length > 0) return;
 
@@ -1445,9 +1701,9 @@
       if (!v.validName || !v.validEmail || !v.validMsg) {
         status = 'error';
         if (!v.validEmail && v.emailVal.length > 0) {
-          showAlert('warn', 'Please enter a valid email address so Mehedi can reply to you.');
+          showAlert('warn', 'Please enter a valid email address so Mehedi can reply to you within 24 hours.');
         } else {
-          showAlert('warn', 'Please complete your name (2+ chars), a valid email, and a message (10+ characters).');
+          showAlert('warn', 'Please complete your name (2+ chars), a valid email, and project details (10+ characters).');
         }
         if (!v.validName && nameIn) {
           nameIn.setAttribute('aria-describedby', 'shihab_cf_alert_msg');
@@ -1462,35 +1718,99 @@
         return;
       }
 
-      const subject = encodeURIComponent(v.subjVal || `Portfolio Inquiry from ${v.nameVal}`);
-      const body = encodeURIComponent(`Name: ${v.nameVal}\nEmail: ${v.emailVal}\n\nMessage:\n${v.msgVal}`);
+      const brief = buildBrief(v);
+      const endpoint = (form.getAttribute('data-endpoint') || CONTACT_FORM_ENDPOINT || '').trim();
+      const keyInput = form.querySelector('input[name="access_key"]');
+      const accessKey = ((keyInput && keyInput.value) || WEB3FORMS_ACCESS_KEY || '').trim();
 
-      status = 'sent';
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.classList.add('is-sent');
+      if (endpoint && /^https:\/\//i.test(endpoint)) {
+        const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
+        const origSubmitText = submitLabel ? submitLabel.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.setAttribute('aria-busy', 'true');
+        }
+        if (submitLabel) submitLabel.textContent = 'Sending...';
+
+        let errorReason = '';
+        try {
+          const res = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify({
+              access_key: accessKey,
+              from_name: 'Mehedi Hasan Shihab Portfolio',
+              replyto: v.emailVal,
+              botcheck: '',
+              name: v.nameVal,
+              email: v.emailVal,
+              service: v.serviceLabel,
+              budget: v.budgetVal || 'Not specified',
+              timeline: v.timelineVal || 'Flexible',
+              subject: brief.subjectLine,
+              referrer: referralContext || 'direct',
+              page_url: window.location.href,
+              message: v.msgVal
+            })
+          });
+
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data.success === true) {
+            status = 'sent';
+            if (submitBtn) {
+              submitBtn.classList.add('is-sent');
+              window.setTimeout(() => submitBtn.classList.remove('is-sent'), 1150);
+            }
+            showAlert('ok', 'Inquiry sent! Mehedi received your brief and will reply directly within 24 hours.');
+            spawnBurst();
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'generate_lead', {
+                method: 'web3forms',
+                event_category: 'contact',
+                service: v.serviceVal || 'unspecified',
+                has_budget: Boolean(v.budgetVal),
+                referrer: referralContext || 'direct'
+              });
+            }
+            triedSubmit = false;
+            form.reset();
+            syncUI();
+            return;
+          }
+          errorReason =
+            typeof data.message === 'string' && data.message.trim()
+              ? data.message.trim()
+              : `HTTP ${res.status}`;
+        } catch (err) {
+          errorReason = 'network error';
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.removeAttribute('aria-busy');
+          }
+          if (submitLabel) submitLabel.textContent = origSubmitText;
+        }
+
+        status = 'ready';
+        showZeroLossDeliveryBar(
+          brief,
+          v,
+          `Direct email delivery could not complete right now (${errorReason}). Your project brief is safely preserved below — send instantly to sshihabb007@gmail.com:`
+        );
+        return;
       }
-      showAlert('ok', 'Opening email draft for sshihabb007@gmail.com — thank you for reaching out!');
+
+      // Static fallback when no endpoint is configured (inputs NEVER cleared!)
+      status = 'ready';
+      showZeroLossDeliveryBar(
+        brief,
+        v,
+        'Your project brief is ready (all details kept intact below). Send directly to sshihabb007@gmail.com via Gmail, your email app, or 1-click copy:'
+      );
       spawnBurst();
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'generate_lead', {
-          method: 'contact_form_mailto',
-          event_category: 'contact',
-          subject_provided: Boolean(v.subjVal)
-        });
-      }
-
-      window.setTimeout(() => {
-        window.location.href = `mailto:sshihabb007@gmail.com?subject=${subject}&body=${body}`;
-        triedSubmit = false;
-        form.reset();
-        syncUI();
-        if (submitBtn) submitBtn.disabled = false;
-      }, 320);
-
-      window.setTimeout(() => {
-        if (submitBtn) submitBtn.classList.remove('is-sent');
-      }, 1150);
     });
 
     syncUI();
@@ -1503,9 +1823,9 @@
       if (!target) return;
       const href = target.getAttribute('href') || '';
       if (href.includes('shihabCV.pdf')) {
-        window.gtag('event', 'cv_download', { source_page: 'home', file_name: 'shihabCV.pdf' });
+        window.gtag('event', 'cv_download', { source_page: document.body.dataset.bgSection || 'home', file_name: 'shihabCV.pdf' });
       } else if (href.includes('GamesPark')) {
-        window.gtag('event', 'gamespark_click', { source_page: 'home', destination_url: href });
+        window.gtag('event', 'gamespark_click', { source_page: document.body.dataset.bgSection || 'home', destination_url: href });
       } else if (target.classList.contains('shihab_svc_link')) {
         const card = target.closest('.shihab_svc_card');
         const svcTitle = card ? (card.querySelector('h3')?.textContent?.trim() || 'Service') : 'Service';
@@ -1527,6 +1847,7 @@
      ------------------------------------------------------------------------ */
   function shihab_bootHomepage() {
     shihab_initReveals();
+    shihab_initCopyButtons();
     shihab_initHero();
     shihab_initEducation();
     shihab_initSkills();

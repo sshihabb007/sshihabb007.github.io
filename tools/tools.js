@@ -8,27 +8,27 @@
     'gamespark': {
       id: 'gamespark',
       title: 'GamesPark — MHS Arcade',
-      subtitle: 'Unified 30-Game HTML5 Canvas Arcade, 31 Standalone Offline Phone PWAs, Play Theatre & 3 Signed Android APKs',
+      subtitle: 'Unified 30-Game HTML5 Canvas Arcade, 31 Standalone Offline Phone PWAs, Play Theatre & Signed Android APKs',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship PWA Game Hub',
       icon: 'fas fa-gamepad',
       accent: 'orange',
-      version: '30 Games · v2.0.0',
+      version: '30 Games · v2.1.0',
       license: 'MIT License',
-      runtime: 'Desktop, iPhone & Android · 31 Offline PWAs · 3 Android APKs',
+      runtime: 'Desktop, iPhone & Android · Landscape + Circle D-Pad · 31 Offline PWAs · Signed APKs',
       overview:
-        'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres, 31 individually installable phone PWAs (Hub + all 30 games with 93 raster PNG icons and 31 scoped offline Service Workers), ergonomic iPhone & Android touch controls, Built-in Fullscreen Play Theatre, 4-layer Save Vault persistence, and 3 v2-signed offline Android APKs.',
+        'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres, mobile landscape mode across 26 games, ergonomic phone Circle D-Pad with vibration toggle, 31 individually installable phone PWAs (93 raster PNG icons and 31 scoped offline Service Workers), Fullscreen Play Theatre, 4-layer Save Vault persistence, and v2-signed offline Android APKs.',
       specs: [
-        { label: 'Game Library', value: '30 Playable Titles across 7 Genres (Action, Platformer, Metroidvania, Puzzle, Endless, Arcade Math, Driving)' },
-        { label: 'PWA & Mobile Touch', value: '31 Scoped Manifests & Offline Service Workers · 93 Raster PNG Icons · Verified iPhone & Android Touch Controls' },
+        { label: 'Game Library', value: '30 Playable Titles across 7 Genres (Action, Platformer, Metroidvania, Puzzle, Endless, Arcade Math, Adventure)' },
+        { label: 'Mobile Touch & PWA', value: 'Landscape Mode (26 games) · Phone Circle D-Pad + Vibration Toggle · 31 Scoped Offline PWAs' },
         { label: 'Persistence Layer', value: '4-Layer Sync: localStorage + IndexedDB (gamespark_cache_v1) + Android WebView Bridge + Save Vault JSON Export/Import' },
-        { label: 'Signed Android APKs', value: 'Super Mario: Prism Kingdom (2.57 MB) · SpaceShootMath (2.67 MB) · Dhaka 999: N3 Ambulance Rush (0.17 MB)' }
+        { label: 'Signed Android APKs', value: 'Super Mario: Prism Kingdom (2.57 MB) · SpaceShootMath (2.67 MB)' }
       ],
       capabilities: [
         {
           lead: '30 Complete Desktop & Mobile HTML5 Games',
-          detail: 'Includes flagship originals (Super Mario: Prism Kingdom, SpaceShootMath, Dhaka 999 EN/বাংলা) plus 27 high-graphics titles including Block Buster, Color Arrow Escape, Lost Crown, GRIS, Leo’s Fortune, Alto’s Adventure, Yomi Blade, Ninja Arashi, Dead Cells, Grimvalor, and HAAK.'
+          detail: 'Includes flagship originals (Super Mario: Prism Kingdom, SpaceShootMath) plus 28 high-graphics titles including Block Buster, Color Arrow Escape, Lost Crown, GRIS, Leo’s Fortune, Alto’s Adventure, Yomi Blade, Ninja Arashi, Dead Cells, Grimvalor, and HAAK.'
         },
         {
           lead: 'Add Any Individual Game to Phone Home Screen',
@@ -40,7 +40,7 @@
         },
         {
           lead: '4-Layer Save Vault & Signed Offline APKs',
-          detail: 'Preserves stage unlocks, high scores, and mid-board puzzle progress across browser clears via IndexedDB mirroring, portable JSON save export/import, and 3 standalone v2-signed Android APKs (API 24–35).'
+          detail: 'Preserves stage unlocks, high scores, and mid-board puzzle progress across browser clears via IndexedDB mirroring, portable JSON save export/import, and standalone v2-signed Android APKs (API 24–35).'
         }
       ],
       downloads: [
@@ -58,11 +58,6 @@
           label: 'SpaceShootMath APK',
           meta: 'SpaceShootMath-v1.0.0.apk (2.67 MB · v2-Signed Offline Android)',
           url: 'https://sshihabb007.github.io/GamesPark/downloads/SpaceShootMath-v1.0.0.apk'
-        },
-        {
-          label: 'Dhaka 999: N3 Ambulance Rush APK',
-          meta: 'Dhaka999-AmbulanceRush.apk (0.17 MB · EN / বাংলা Offline Android)',
-          url: 'https://sshihabb007.github.io/GamesPark/downloads/Dhaka999-AmbulanceRush.apk'
         }
       ],
       snippetLabel: 'Quick Launch & Local Self-Hosting',
@@ -84,21 +79,21 @@
     'mhs-download-manager': {
       id: 'mhs-download-manager',
       title: 'MHS Download Manager',
-      subtitle: 'High-Speed Windows x64 Download Accelerator, Smart Browser Stream Sniffer & Lossless Media Muxer',
+      subtitle: 'Rust Edition v2.1.0 & C# .NET Edition v1.2.4 Windows x64 Download Accelerator, Stream Sniffer & Lossless Muxer',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Software',
       icon: 'fas fa-bolt',
       accent: 'blue',
-      version: 'v1.0.7',
+      version: 'Rust v2.1.0 · C# v1.2.4',
       license: 'MIT License',
-      runtime: 'Windows 10/11 x64 · Chrome/Brave/Edge/Opera/Firefox MV3',
+      runtime: 'Windows 10/11 x64 · Native Rust & C# .NET · 14 Browsers MV3',
       overview:
-        'Clean-room, open-source Windows x64 download accelerator (mdm.exe) paired with a Manifest V3 Chromium and Firefox browser extension suite. Engineered in pure C# (.NET Framework 4.8) and vanilla JavaScript with zero external NuGet packages, zero third-party DLLs, and a built-in lossless ISO-BMFF/Matroska container muxer that requires no external ffmpeg.exe installation.',
+        'Clean-room, open-source Windows x64 download accelerator shipping in both a high-performance Rust Edition (v2.1.0) and a pure zero-NuGet C# (.NET Framework 4.8) Edition (v1.2.4), paired with a 14-browser Manifest V3 extension suite and built-in lossless ISO-BMFF/Matroska container muxing.',
       specs: [
         { label: 'Platforms', value: 'Windows 10 / 11 (x64 Setup & Portable) + 14 Browsers (9 Chromium, 5 Firefox)' },
-        { label: 'Core Engine', value: 'Pure C# (.NET Framework 4.8 csc.exe) · 1–128 Sparse NTFS Segments' },
-        { label: 'Protocols & Media', value: 'HTTP/HTTPS, FTP/FTPS, BitTorrent/Magnet (BEP-3/9/10/15/19), HLS, InnerTube HD/4K' },
+        { label: 'Editions & Engine', value: 'Native Rust Edition v2.1.0 + Pure C# .NET v1.2.4 · 1–128 Sparse NTFS Segments' },
+        { label: 'Protocols & Media', value: 'HTTP/HTTPS, FTP/FTPS, BitTorrent/Magnet (BEP-3/9/10/15/19), HLS, HD/4K Lossless Muxer' },
         { label: 'Security & Privacy', value: 'DoH, SOCKS5/PAC Relay, VPN Kill-Switch, Windows DPAPI Vault, SHA-256 Updater' }
       ],
       capabilities: [
@@ -129,38 +124,89 @@
       ],
       downloads: [
         {
-          label: 'Setup Installer (x64)',
-          meta: 'MHS-Download-Manager-Setup-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Setup-1.0.7-x64.exe'
+          label: 'Rust Edition Latest Release (v2.1.0)',
+          meta: 'MHS-DOWNLOAD-MANAGER-RUST- · Native x64 Setup & Portable',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest'
         },
         {
-          label: 'Portable Executable (x64)',
-          meta: 'MHS-Download-Manager-Portable-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Portable-1.0.7-x64.exe'
-        },
-        {
-          label: 'Browser Extension Archive',
-          meta: 'MHS-Browser-Extension-1.0.7.zip (MV3)',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Browser-Extension-1.0.7.zip'
-        },
-        {
-          label: 'All Releases & SHA-256 Sums',
-          meta: 'v1.0.7 → v1.0.0 on GitHub Releases',
+          label: 'C# .NET Edition Latest Release (v1.2.4)',
+          meta: 'MHS-DOWNLOAD-MANAGER · Zero-NuGet Windows x64 & MV3 Extension',
           url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest'
+        },
+        {
+          label: 'Rust Source Repository',
+          meta: 'github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-'
+        },
+        {
+          label: 'C# Source Repository',
+          meta: 'github.com/sshihabb007/MHS-DOWNLOAD-MANAGER',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER'
         }
       ],
       snippetLabel: 'CLI & Automation Examples',
       snippet: 'mdm.exe /d <URL> /p <LocalPath> /n\nmdm.exe --cli get <URL>\nmdm.exe --cli status --json\nmdm.exe --headless\nmdm.exe --mcp',
       primaryAction: {
-        label: 'Download v1.0.7',
+        label: 'Download Rust v2.1.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest',
+        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest',
         external: true
       },
       secondaryAction: {
-        label: 'GitHub Repository',
+        label: 'C# v1.2.4 Repo',
         icon: 'fab fa-github',
         url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER',
+        external: true
+      }
+    },
+
+    'rea-enhanced': {
+      id: 'rea-enhanced',
+      title: 'REA Enhanced (enhanced007)',
+      subtitle: 'rea-agents v7.1.0 Local Reverse-Engineering MCP Platform & 69-Plugin Antigravity Companion Pack',
+      group: 'flagship',
+      category: 'flagship',
+      categoryLabel: 'Flagship AI & Security Suite',
+      icon: 'fas fa-brain',
+      accent: 'purple',
+      version: 'v7.1.0',
+      license: 'MIT License',
+      runtime: 'Node.js CLI/MCP · 289 MCP Tools · 69 Plugins · 16 MCP Servers',
+      overview:
+        'Local-first reverse-engineering and AI agent engineering platform combining rea-agents v7.1.0 with the 69-plugin Antigravity companion ecosystem. Exposes 289 MCP tools, 231 CLI commands, 535 skills, 283 specialist subagents, and 16 coordinated MCP servers with strict Evidence provenance and ephemeral read-only Ghidra/IDA sessions.',
+      specs: [
+        { label: 'Toolchain Surface', value: '289 MCP Tools · 231 CLI Commands · Shared Local Session Semantics' },
+        { label: 'Companion Ecosystem', value: '69 Plugins · 535 Domain Skills · 283 Specialist Subagents · 16 MCP Servers' },
+        { label: 'Target Coverage', value: 'Native PE/ELF/Mach-O, .NET/Java, Electron/JS, Android APK, Firmware & Browser Apps' },
+        { label: 'Safety & Onboarding', value: 'Read-Only Ephemeral Ghidra/IDA · Self-Healing npx rea-agents@latest setup' }
+      ],
+      capabilities: [
+        {
+          lead: '289 Unified MCP Tools & 231 CLI Commands',
+          detail: 'Drives reproducible artifact inspection, decompilation, binary diffing, web/browser capture, and evidence-backed reconstruction from both terminal and AI agent IDEs.'
+        },
+        {
+          lead: '69-Plugin Antigravity Companion Pack',
+          detail: 'Ships 535 curated skills and 283 specialist subagents coordinated across 16 MCP servers for security audits, reverse engineering, and production software delivery.'
+        },
+        {
+          lead: 'Evidence-First Read-Only Analysis',
+          detail: 'Separates direct observations from inferences while keeping Ghidra databases ephemeral and IDA sessions strictly read-only without mutating target executables.'
+        }
+      ],
+      downloads: [
+        {
+          label: 'REA Enhanced Branch (enhanced007)',
+          meta: 'github.com/sshihabb007/READ/tree/enhanced007 — rea-agents v7.1.0',
+          url: 'https://github.com/sshihabb007/READ/tree/enhanced007'
+        }
+      ],
+      snippetLabel: 'Quick Setup Command',
+      snippet: 'npx rea-agents@latest setup\n# Launches idempotent MCP & skill registration with automatic repair',
+      primaryAction: {
+        label: 'Explore REA Enhanced v7.1.0',
+        icon: 'fab fa-github',
+        url: 'https://github.com/sshihabb007/READ/tree/enhanced007',
         external: true
       }
     },
@@ -323,16 +369,16 @@
       categoryLabel: 'Flagship Suite',
       icon: 'fas fa-shield-alt',
       accent: 'green',
-      version: 'v1.3.1',
+      version: 'v1.4.0',
       license: 'MIT License',
-      runtime: 'Windows 10/11 · Chrome & Brave MV3 · Android 8.0–14+ APK',
+      runtime: 'Windows 10/11 C# · Chrome & Brave MV3 · Android 8.0–14+ APK · SLSA Attested',
       overview:
-        'Unified open-source multi-platform VPN and privacy shield spanning Windows Desktop (Setup & ~310 KB AnyCPU Portable), Chrome & Brave Manifest V3 Extension (.zip & signed .crx3), and Android 8.0–14+ Signed APK (com.shihab.shieldvpn). Connects to 70+ country open relay feeds and user-owned private servers with zero telemetry, zero ads, and zero resident background services when closed.',
+        'Unified open-source multi-platform VPN and privacy shield spanning Windows Desktop (Setup & Portable), Chrome & Brave Manifest V3 Extension, and Android Signed APK (com.shihab.shieldvpn). Features a 250-ISO country catalog, 3D Cyber Shield dashboard, SOCKS5 & authenticated loopback relay, and SLSA build attestations with zero telemetry and zero ads.',
       specs: [
-        { label: 'Platforms', value: 'Windows 10/11 (x64/ARM64/x86) · Chrome & Brave MV3 · Android 8.0–14+ APK' },
-        { label: 'Supported Protocols', value: 'MS-SSTP, IKEv2/IPsec (MOBIKE), L2TP, PPTP, WireGuard (.conf), OpenVPN (.ovpn), HTTP/HTTPS/SOCKS5' },
-        { label: 'Gateway Discovery', value: '70+ Countries · Parallel Direct-IP 1-RTT Race (28-way TCP / 18-way SSTP / 16-thread Android)' },
-        { label: 'Security Guarantees', value: 'Windows DPAPI Secret Store · Origin-Locked 127.0.0.1:38195 Bridge · Tunnel-Scoped Secure DNS · Kill-Switch' }
+        { label: 'Platforms', value: 'Windows 10/11 C# (Setup & Portable) · Chrome & Brave MV3 · Android 8.0–14+ APK' },
+        { label: 'Supported Protocols', value: 'MS-SSTP, IKEv2/IPsec (MOBIKE), L2TP, WireGuard (.conf), OpenVPN (.ovpn), SOCKS5 & Loopback Auth Relay' },
+        { label: 'Gateway Catalog', value: '250-ISO Country Catalog · 3D Cyber Shield Dashboard · Parallel Direct-IP 1-RTT Race' },
+        { label: 'Security Guarantees', value: 'SLSA Build Attestations · Windows DPAPI Store · Tunnel-Scoped Secure DNS · Kill-Switch' }
       ],
       capabilities: [
         {
@@ -358,30 +404,20 @@
       ],
       downloads: [
         {
-          label: 'Windows Setup Wizard',
-          meta: 'MASTER-VPN-PRO-Setup-1.3.1.exe',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Setup-1.3.1.exe'
+          label: 'Latest Release v1.4.0 (All Platforms)',
+          meta: 'Windows Setup/Portable, Chrome/Brave MV3 Extension & Signed Android APK + SLSA Attestations',
+          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest'
         },
         {
-          label: 'Windows Portable (~310 KB)',
-          meta: 'MASTER-VPN-PRO-Portable-1.3.1.exe (AnyCPU)',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Portable-1.3.1.exe'
-        },
-        {
-          label: 'Chrome & Brave Extension',
-          meta: 'MASTER-VPN-PRO-Browser-Extension-1.3.1.zip',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Browser-Extension-1.3.1.zip'
-        },
-        {
-          label: 'Android Signed APK (8.0–14+)',
-          meta: 'MASTER-VPN-PRO-Android-1.3.1.apk',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Android-1.3.1.apk'
+          label: 'Source Repository & Security Docs',
+          meta: 'github.com/sshihabb007/MASTER-VPN-PRO',
+          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO'
         }
       ],
       snippetLabel: 'Windows Desktop CLI Automation',
       snippet: '.\\MasterVpnPro.exe --status\n.\\MasterVpnPro.exe --connect-auto\n.\\MasterVpnPro.exe --disconnect\n.\\MasterVpnPro.exe --minimized\n.\\MasterVpnPro.exe --self-test',
       primaryAction: {
-        label: 'Download v1.3.1',
+        label: 'Download v1.4.0',
         icon: 'fas fa-download',
         url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest',
         external: true
@@ -397,7 +433,7 @@
     'tax-calculator': {
       id: 'tax-calculator',
       title: 'NBR Bangladesh e-Return Tax Tool',
-      subtitle: 'Assessment Year 2025–2026 Income Tax Estimator, Schedule 1/5, IT-10BB/IT-10B & Rebate Optimizer',
+      subtitle: 'Assessment Years 2025–26 & 2026–27 (Finance Ordinance 2025) Income Tax Estimator, Schedule 1/5, IT-10BB & Rebate Optimizer',
       group: 'web',
       category: 'finance',
       categoryLabel: 'Finance & Bangladesh',
@@ -405,12 +441,12 @@
       accent: 'green',
       runtime: '100% Client-Side · Offline PWA',
       overview:
-        'A guided 5-step Bangladesh Income Tax estimator modeled directly on NBR e-Return schedules under the Income Tax Act, 2023 (Assessment Year 2025–2026). All figures are computed locally in your browser with en-IN lakh/crore BDT formatting and zero server uploads.',
+        'A guided 5-step Bangladesh Income Tax estimator supporting both AY 2025–26 (Finance Act 2024) and AY 2026–27 (Finance Ordinance 2025) NBR e-Return schedules. All figures are computed locally in your browser with en-IN lakh/crore BDT formatting and zero server uploads.',
       specs: [
-        { label: 'Assessment Year', value: 'Bangladesh AY 2025–2026 (Income Tax Act, 2023)' },
+        { label: 'Assessment Years', value: 'AY 2026–27 (Finance Ordinance 2025) & AY 2025–26 (Finance Act 2024)' },
         { label: 'Forms Covered', value: 'IT-11GA Profile · Schedule 1 · Schedule 5 · IT-10BB · IT-10B' },
         { label: 'Privacy & Execution', value: '100% Client-Side Vanilla JS · Zero data leaves your browser' },
-        { label: 'Key Optimizer', value: 'Dynamic 1-click Auto-Maximize Tax Rebate calculator' }
+        { label: 'Key Optimizer', value: 'Dynamic 1-click Auto-Maximize Tax Rebate calculator (1.2L DPS cap)' }
       ],
       capabilities: [
         {
@@ -431,7 +467,7 @@
         }
       ],
       primaryAction: {
-        label: 'Launch Tax Calculator',
+        label: 'Open Bangladesh Income Tax Calculator',
         icon: 'fas fa-arrow-right',
         url: '../tax-calculator/',
         external: false
@@ -475,7 +511,7 @@
         }
       ],
       primaryAction: {
-        label: 'Launch Land Calculator',
+        label: 'Open Land Calculator (Shotok, Katha, Bigha)',
         icon: 'fas fa-arrow-right',
         url: '../land-calculator/',
         external: false
@@ -491,12 +527,12 @@
       categoryLabel: 'Finance & Bangladesh',
       icon: 'fas fa-money-bill-wave',
       accent: 'blue',
-      runtime: 'Live ExchangeRate-API v6 + Offline Fallback',
+      runtime: 'Live Open Exchange Rates API + Offline Fallback',
       overview:
-        'Fast global currency converter covering USD, EUR, GBP, BDT, INR, and 160+ world currencies. Pulls live exchange rates via ExchangeRate-API v6 with an automatic 45-currency offline fallback table so conversions continue seamlessly even without connectivity.',
+        'Fast global currency converter covering USD, BDT, EUR, GBP, AUD, SAR, INR, and 160+ world currencies. Pulls keyless live exchange rates via open.er-api.com with an automatic 45-currency offline fallback table so conversions continue seamlessly even without connectivity.',
       specs: [
         { label: 'Coverage', value: '160+ Global Currencies (14 Popular Priority + Alphabetical Country List)' },
-        { label: 'Live Rate Source', value: 'ExchangeRate-API v6 (USD base) with live/offline source indicator' },
+        { label: 'Live Rate Source', value: 'Keyless open.er-api.com v6 (USD base) with live/offline source indicator' },
         { label: 'Resilience', value: 'Built-in 45-currency offline reference rate fallback table' },
         { label: 'Interaction', value: 'Instant keystroke recalculation + animated 180° currency swap' }
       ],
@@ -515,7 +551,7 @@
         }
       ],
       primaryAction: {
-        label: 'Launch Currency Converter',
+        label: 'Open Live Currency Converter',
         icon: 'fas fa-arrow-right',
         url: '../currency-converter/',
         external: false
@@ -608,8 +644,8 @@
 
     'universal-downloader': {
       id: 'universal-downloader',
-      title: 'Universal Downloader',
-      subtitle: 'Ad-Free Lossless Video, Image Slideshow & 320 kbps MP3 Stream Extractor',
+      title: 'Universal Media Extractor',
+      subtitle: 'Ad-Free Lossless Public Video, Image Carousel & 320 kbps MP3 Stream Utility',
       group: 'web',
       category: 'media-ai',
       categoryLabel: 'Media & AI',
@@ -617,11 +653,11 @@
       accent: 'blue',
       runtime: 'Client Frontend + Cloudflare Worker & Multi-Instance Failover',
       overview:
-        'Clean, ad-free web media stream extractor built for extracting original-quality videos, multi-image slideshows, and 320 kbps MP3 audio from TikTok, YouTube, Instagram, Twitter/X, Facebook, and more using smart platform routing and automatic multi-instance failover.',
+        'Clean, ad-free browser media stream utility for saving public, creator-authorized videos, multi-image carousels, and 320 kbps MP3 audio from supported web links using smart CORS routing and automatic multi-node failover.',
       specs: [
-        { label: 'Supported Platforms', value: 'TikTok, YouTube, Instagram Reels/Posts, Twitter/X, Facebook & Cobalt-supported hosts' },
+        { label: 'Supported Workflows', value: 'Public video links, photo carousels & direct audio streams on supported web hosts' },
         { label: 'Output Modes', value: 'Video / Image Galleries (up to 1080p auto) & Audio-Only (MP3 320 kbps)' },
-        { label: 'Routing Pipeline', value: 'TikWM API (TikTok HD no-watermark) · Personal Cloudflare Worker + 6 Cobalt v10 Failover Nodes' },
+        { label: 'Routing Pipeline', value: 'Dedicated Cloudflare Worker CORS Bridge + 6 Automatic Failover Nodes' },
         { label: 'UI Features', value: 'Live monospace extraction terminal, inline HTML5 preview & slide gallery saver' }
       ],
       capabilities: [

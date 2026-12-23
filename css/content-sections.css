@@ -1,0 +1,882 @@
+/* ==========================================================================
+   Additive Content Sections Stylesheet (css/content-sections.css)
+   Strictly styles ONLY new additive classes without overriding :root, body,
+   html, h1-h6, .navbar, .btn-*, .cursor-*, or any HEAD selector.
+   Inherits existing Dark/Light/10-Mode CSS custom properties natively.
+   ========================================================================== */
+
+/* 1. Skip Link on Non-v6 Pages (tools/index.html, 11 tools, 404.html) */
+body:not(.shihab-home-v6) .shihab_skip_link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 10000;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--primary-color);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+body:not(.shihab-home-v6) .shihab_skip_link:focus,
+body:not(.shihab-home-v6) .shihab_skip_link:focus-visible {
+  top: 14px;
+  outline: 2px solid var(--text-main);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--bg-dark);
+}
+
+/* 2. Hero Availability Pill & 4-Column Buyer Stats Modifier */
+.shihab_avail_pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 16px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: color-mix(in srgb, var(--shihab-accent-3, #10B981) 12%, var(--shihab-surface, var(--bg-card)));
+  border: 1px solid color-mix(in srgb, var(--shihab-accent-3, #10B981) 34%, var(--shihab-border, var(--border-color)));
+  color: var(--shihab-text, var(--text-main));
+}
+
+.shihab_avail_dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--shihab-accent-3, #10B981);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--shihab-accent-3, #10B981) 26%, transparent);
+  flex-shrink: 0;
+}
+
+.shihab_hero_stats--4col {
+  max-width: 1180px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* 3. GEO "At a Glance" Summary Card */
+.shihab_geo_summary {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: var(--shihab-surface, var(--bg-card));
+  border: 1px solid var(--shihab-border, var(--border-color));
+  border-left: 4px solid var(--shihab-accent, var(--primary-color));
+  box-shadow: var(--shihab-card-shadow, none);
+}
+
+.shihab_geo_summary_head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.shihab_geo_summary h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--shihab-text, var(--text-main));
+  margin: 0;
+}
+
+.shihab_geo_summary time {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--shihab-muted, var(--text-muted));
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--shihab-surface-2, var(--bg-hover));
+  border: 1px solid var(--shihab-border, var(--border-color));
+}
+
+.shihab_geo_summary p {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--shihab-muted, var(--text-muted));
+  margin: 0 0 12px;
+}
+
+.shihab_geo_summary p:last-child {
+  margin-bottom: 0;
+}
+
+.shihab_geo_summary strong {
+  color: var(--shihab-text, var(--text-main));
+}
+
+.shihab_geo_summary a {
+  color: var(--shihab-accent-text, var(--primary-color));
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 4. Services & Reference Comparison Table */
+.shihab_compare_table {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+}
+
+.shihab_compare_table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.shihab_compare_table th,
+.shihab_compare_table td {
+  text-align: left;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+.shihab_compare_table thead th {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-main);
+  background: var(--bg-hover);
+}
+
+.shihab_compare_table tbody tr:last-child td,
+.shihab_compare_table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+.shihab_compare_table tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--bg-hover) 45%, transparent);
+}
+
+body.shihab-home-v6 .shihab_compare_table {
+  margin: 28px 0 32px;
+  border-radius: 18px;
+  border: 1px solid var(--shihab-border);
+  background: var(--shihab-surface);
+  box-shadow: var(--shihab-card-shadow);
+}
+
+body.shihab-home-v6 .shihab_compare_table table {
+  min-width: 640px;
+  color: var(--shihab-text);
+  font-size: 0.9rem;
+}
+
+body.shihab-home-v6 .shihab_compare_table th,
+body.shihab-home-v6 .shihab_compare_table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--shihab-border);
+}
+
+body.shihab-home-v6 .shihab_compare_table thead th {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--shihab-accent-text);
+  background: var(--shihab-surface-2);
+}
+
+body.shihab-home-v6 .shihab_compare_table tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--shihab-surface-2) 55%, transparent);
+}
+
+/* 5. 4-Step Process & Engagement Strip */
+.shihab_process_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.shihab_process_card,
+.shihab_process_grid > article,
+.shihab_process_grid > div {
+  position: relative;
+  padding: 24px 22px;
+  border-radius: 18px;
+  background: var(--shihab-surface, var(--bg-card));
+  border: 1px solid var(--shihab-border, var(--border-color));
+  box-shadow: var(--shihab-card-shadow, none);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.shihab_process_card:hover,
+.shihab_process_grid > article:hover,
+.shihab_process_grid > div:hover {
+  border-color: color-mix(in srgb, var(--shihab-accent, var(--primary-color)) 52%, var(--shihab-border, var(--border-color)));
+  transform: translateY(-3px);
+  box-shadow: var(--shihab-card-shadow-hover, none);
+}
+
+.shihab_process_step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  background: var(--shihab-accent-fill, var(--primary-color));
+  margin-bottom: 4px;
+}
+
+.shihab_process_grid h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--shihab-text, var(--text-main));
+  margin: 0;
+}
+
+.shihab_process_grid p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--shihab-muted, var(--text-muted));
+  margin: 0;
+}
+
+/* 6. FAQ Accordion */
+.shihab_faq_list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 16px 0 22px;
+}
+
+.shihab_faq_list details {
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.shihab_faq_list details[open] {
+  border-color: var(--primary-color);
+}
+
+.shihab_faq_list summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 15px 18px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.shihab_faq_list summary::-webkit-details-marker {
+  display: none;
+}
+
+.shihab_faq_list summary::after {
+  content: "+";
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.shihab_faq_list details[open] summary::after {
+  content: "\2212";
+}
+
+.shihab_faq_list summary:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: -2px;
+}
+
+.shihab_faq_list details > :not(summary) {
+  padding: 0 18px 16px;
+  font-size: 0.91rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+body.shihab-home-v6 .shihab_faq_list {
+  max-width: 920px;
+  margin: 0 auto;
+  gap: 12px;
+}
+
+body.shihab-home-v6 .shihab_faq_list details {
+  border-radius: 16px;
+  background: var(--shihab-surface);
+  border: 1px solid var(--shihab-border);
+  box-shadow: var(--shihab-card-shadow);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.shihab-home-v6 .shihab_faq_list details[open] {
+  border-color: color-mix(in srgb, var(--shihab-accent) 60%, var(--shihab-border));
+  box-shadow: var(--shihab-card-shadow-hover);
+}
+
+body.shihab-home-v6 .shihab_faq_list summary {
+  padding: 18px 22px;
+  font-size: 1rem;
+  color: var(--shihab-text);
+}
+
+body.shihab-home-v6 .shihab_faq_list summary::after {
+  color: var(--shihab-accent-text);
+}
+
+body.shihab-home-v6 .shihab_faq_list details > :not(summary) {
+  padding: 0 22px 18px;
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--shihab-muted);
+}
+
+/* 7. Contact Form Qualification Row, Zero-Loss Fallback Bar & 1-Click Copy Buttons */
+.shihab_cf_row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.shihab_cf_field select {
+  appearance: auto;
+  cursor: pointer;
+}
+
+.shihab_cf_alert--err {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.42);
+}
+
+.shihab_cf_alert--info {
+  background: color-mix(in srgb, var(--shihab-accent, var(--primary-color)) 11%, var(--shihab-surface-2, var(--bg-hover)));
+  border: 1px solid color-mix(in srgb, var(--shihab-accent, var(--primary-color)) 36%, var(--shihab-border, var(--border-color)));
+}
+
+.shihab_cf_feedback {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shihab_cf_fallback_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.shihab_copy_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_copy_btn:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.shihab_copy_btn.is-copied {
+  background: var(--tag-green-bg);
+  border-color: var(--tag-green-text);
+  color: var(--tag-green-text);
+}
+
+body.shihab-home-v6 .shihab_copy_btn {
+  border-color: var(--shihab-border);
+  background: var(--shihab-surface-2);
+  color: var(--shihab-text);
+}
+
+body.shihab-home-v6 .shihab_copy_btn:hover {
+  border-color: var(--shihab-accent);
+  color: var(--shihab-accent-text);
+}
+
+body.shihab-home-v6 .shihab_copy_btn.is-copied {
+  background: var(--tag-green-bg);
+  border-color: var(--shihab-accent-3);
+  color: var(--shihab-accent-3);
+}
+
+/* 8. front/contact.html Additive Page & Badges Strip Layout */
+.contact-page-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 8px 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact-hero-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 3px solid var(--shihab-accent, var(--primary-color));
+  margin: 0 auto 16px;
+  display: block;
+  box-shadow: 0 10px 26px -8px color-mix(in srgb, var(--primary-color) 45%, transparent);
+}
+
+.contact-badges-box {
+  margin-top: 22px;
+  padding: 18px 16px;
+  background: var(--shihab-surface-2, var(--bg-hover));
+  border: 1px solid var(--shihab-border, var(--border-color));
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-badges-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4285F4 0 25%, #EA4335 25% 50%, #FBBC05 50% 75%, #34A853 75% 100%);
+}
+
+.contact-badges-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.contact-badges-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--shihab-text, var(--text-main));
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.contact-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.contact-badge-plaque {
+  background: #FFFFFF;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 10px;
+  padding: 6px 8px;
+  aspect-ratio: 24 / 11;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-badge-plaque:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-color);
+}
+
+.contact-badge-plaque img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* 9. Below-the-Fold 11-Tool Editorial Guides, Reference Tables, Related Links & Tool-to-Hire CTA */
+.shihab_tool_guide {
+  width: 100%;
+  max-width: 960px;
+  margin: 40px auto 24px;
+  padding: 28px 30px;
+  border-radius: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  line-height: 1.68;
+}
+
+.shihab_tool_guide_meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--primary-color);
+}
+
+.shihab_tool_guide_meta > span:last-child {
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+
+.shihab_tool_guide h2 {
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 12px;
+  line-height: 1.3;
+}
+
+.shihab_tool_guide h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 22px 0 10px;
+  line-height: 1.35;
+}
+
+.shihab_tool_guide p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  margin: 0 0 14px;
+}
+
+.shihab_tool_guide_intro {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--text-muted);
+}
+
+.shihab_tool_guide ol,
+.shihab_tool_guide ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.shihab_tool_guide ol {
+  list-style: decimal;
+}
+
+.shihab_tool_guide ul {
+  list-style: disc;
+}
+
+.shihab_tool_guide li {
+  margin-bottom: 6px;
+}
+
+.shihab_tool_guide strong {
+  color: var(--text-main);
+}
+
+.shihab_tool_guide a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.shihab_table_wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+}
+
+.shihab_guide_table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+  font-size: 0.88rem;
+  color: var(--text-main);
+}
+
+.shihab_guide_table th,
+.shihab_guide_table td {
+  text-align: left;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+.shihab_guide_table thead th {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-main);
+  background: var(--bg-hover);
+}
+
+.shihab_guide_table tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--bg-hover) 45%, transparent);
+}
+
+.shihab_guide_table tbody tr:last-child td,
+.shihab_guide_table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+.shihab_related_tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.shihab_related_tools a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_related_tools a:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+.shihab_tool_cta {
+  width: 100%;
+  max-width: 960px;
+  margin: 24px auto 36px;
+  padding: 24px 28px;
+  border-radius: 18px;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--primary-color) 11%, var(--bg-card)),
+    var(--bg-card)
+  );
+  border: 1px solid color-mix(in srgb, var(--primary-color) 38%, var(--border-color));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.shihab_tool_cta_content {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.shihab_tool_cta_eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary-color);
+  margin-bottom: 6px;
+}
+
+.shihab_tool_cta_heading {
+  font-size: 1.22rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.shihab_tool_cta_body {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.58;
+}
+
+.shihab_tool_cta_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.shihab_tool_cta_btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.shihab_tool_cta_btn--primary {
+  background: var(--primary-color);
+  color: #FFFFFF;
+}
+
+.shihab_tool_cta_btn--primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.shihab_tool_cta_btn--outline {
+  background: transparent;
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+.shihab_tool_cta_btn--outline:hover {
+  background: var(--bg-hover);
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+body.shihab-home-v6 .shihab_tool_guide {
+  background: var(--shihab-surface);
+  border-color: var(--shihab-border);
+  box-shadow: var(--shihab-card-shadow);
+  color: var(--shihab-text);
+}
+
+body.shihab-home-v6 .shihab_tool_cta {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--shihab-accent) 12%, var(--shihab-surface)),
+    var(--shihab-surface)
+  );
+  border-color: color-mix(in srgb, var(--shihab-accent) 40%, var(--shihab-border));
+  box-shadow: var(--shihab-card-shadow);
+}
+
+body.shihab-home-v6 .shihab_tool_cta_eyebrow {
+  color: var(--shihab-accent-text);
+}
+
+body.shihab-home-v6 .shihab_tool_cta_heading {
+  color: var(--shihab-text);
+}
+
+body.shihab-home-v6 .shihab_tool_cta_body {
+  color: var(--shihab-muted);
+}
+
+body.shihab-home-v6 .shihab_tool_cta_btn--primary {
+  background: var(--shihab-accent-fill);
+  color: #FFFFFF;
+}
+
+body.shihab-home-v6 .shihab_tool_cta_btn--outline {
+  color: var(--shihab-text);
+  border-color: var(--shihab-border);
+}
+
+/* 10. Sketch Mode Harmony for New Additive Cards */
+html[data-animation-mode="sketch"] .shihab_geo_summary,
+html[data-animation-mode="sketch"] .shihab_process_card,
+html[data-animation-mode="sketch"] .shihab_compare_table,
+html[data-animation-mode="sketch"] .shihab_faq_list details {
+  border: 2px solid #8c8174;
+  box-shadow: 3px 4px rgba(35, 31, 25, 0.14);
+}
+
+/* 11. Responsive & Reduced-Motion Refinements */
+@media (max-width: 640px) {
+  .shihab_hero_stats--4col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .shihab_hero_stats--4col > .shihab_hero_stat:nth-child(3)::before {
+    display: none;
+  }
+
+  .shihab_geo_summary {
+    padding: 20px 18px;
+    border-radius: 16px;
+  }
+
+  .shihab_cf_row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page-wrap {
+    padding: 8px 16px 64px;
+  }
+
+  .contact-badges-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shihab_tool_guide,
+  .shihab_tool_cta {
+    padding: 20px 16px;
+  }
+
+  .shihab_tool_cta_actions {
+    width: 100%;
+  }
+
+  .shihab_tool_cta_btn {
+    flex: 1 1 140px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shihab_process_card:hover,
+  .shihab_process_grid > article:hover,
+  .shihab_process_grid > div:hover,
+  .shihab_related_tools a:hover,
+  .shihab_tool_cta_btn:hover,
+  .contact-badge-plaque:hover {
+    transform: none !important;
+  }
+}

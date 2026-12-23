@@ -4,29 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image &amp; Audio Converter Online | Video to MP3, WEBP</title>
+    <title>Image &amp; Audio Converter Online | Video to MP3, WebP</title>
     <meta name="description"
-        content="Compress and convert PNG, JPG, WEBP, MP4, and MOV or extract MP3, WAV, and AAC audio locally in your browser with FFmpeg WASM. By Mehedi Hasan Shihab.">
+        content="Compress and convert PNG, JPG, WebP images or extract and trim MP3, WAV, AAC, and OGG audio from videos locally with FFmpeg WASM. Zero uploads.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/compressor/">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://sshihabb007.github.io/llms-full.txt">
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Image &amp; Audio Converter Online | Video to MP3, WEBP">
+    <meta property="og:title" content="Image &amp; Audio Converter Online | Video to MP3, WebP">
     <meta property="og:description"
-        content="Compress and convert PNG, JPG, WEBP, MP4, and MOV or extract MP3, WAV, and AAC audio locally in your browser with FFmpeg WASM. By Mehedi Hasan Shihab.">
+        content="Compress and convert PNG, JPG, WebP images or extract and trim MP3, WAV, AAC, and OGG audio from videos locally with FFmpeg WASM. Zero uploads.">
     <meta property="og:url" content="https://sshihabb007.github.io/compressor/">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Image and Audio Converter Online by Mehedi Hasan Shihab">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Image &amp; Audio Converter Online | Video to MP3, WEBP">
+    <meta name="twitter:title" content="Image &amp; Audio Converter Online | Video to MP3, WebP">
     <meta name="twitter:description"
-        content="Compress and convert PNG, JPG, WEBP, MP4, and MOV or extract MP3, WAV, and AAC audio locally in your browser with FFmpeg WASM. By Mehedi Hasan Shihab.">
+        content="Compress and convert PNG, JPG, WebP images or extract and trim MP3, WAV, AAC, and OGG audio from videos locally with FFmpeg WASM. Zero uploads.">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta name="twitter:image:alt" content="Image and Audio Converter Online by Mehedi Hasan Shihab">
 
@@ -65,86 +69,112 @@
           "@id": "https://sshihabb007.github.io/#website",
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab",
-          "publisher": {
-            "@id": "https://sshihabb007.github.io/#person"
-          }
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
         },
         {
           "@type": "WebPage",
           "@id": "https://sshihabb007.github.io/compressor/#webpage",
           "url": "https://sshihabb007.github.io/compressor/",
-          "name": "Image & Audio Converter Online | Video to MP3, WEBP",
-          "description": "Compress and convert PNG, JPG, WEBP, MP4, and MOV or extract MP3, WAV, and AAC audio locally in your browser with FFmpeg WASM.",
+          "name": "Image & Audio Converter Online | Video to MP3, WebP",
+          "description": "Compress and convert PNG, JPG, WebP images or extract and trim MP3, WAV, AAC, and OGG audio from videos locally in your browser with FFmpeg WASM.",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
+          "dateModified": "2026-12-21",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/compressor/#breadcrumb" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/compressor/#app" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
           },
-          "breadcrumb": {
-            "@id": "https://sshihabb007.github.io/compressor/#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://sshihabb007.github.io/compressor/#app"
-          },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".shihab_tool_guide_intro"]
+          }
         },
         {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/compressor/#app",
           "name": "Image & Audio Converter",
           "url": "https://sshihabb007.github.io/compressor/",
-          "description": "Compress and convert PNG, JPG, WEBP, MP4, and MOV or extract MP3, WAV, and AAC audio locally in your browser with FFmpeg WASM.",
+          "description": "Zero-upload browser media workstation for batch PNG/JPG/WebP image compression and FFmpeg.wasm video-to-audio extraction & trimming.",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript and WebAssembly",
           "isAccessibleForFree": true,
+          "featureList": [
+            "Batch PNG, JPEG, and WebP image compression with live 0-100% quality slider and 2000px dimension cap",
+            "100% client-side FFmpeg.wasm video-to-audio extraction (MP4, MOV, WebM, TS, M4A to MP3, AAC, WAV, OGG)",
+            "Interactive WaveSurfer.js v7 visual audio waveform preview and HH:MM:SS trimming",
+            "Granular 64k-320k bitrate, VBR Qscale (0-9), 44.1/48 kHz sample rate, and Mono/Stereo controls",
+            "Zero server uploads using Cross-Origin Isolation (SharedArrayBuffer) in the browser"
+          ],
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/OnlineOnly"
           },
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
-          },
-          "author": {
-            "@id": "https://sshihabb007.github.io/#person"
-          },
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "author": { "@id": "https://sshihabb007.github.io/#person" },
           "image": "https://sshihabb007.github.io/asset/og-card.jpg",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "mainEntityOfPage": {
-            "@id": "https://sshihabb007.github.io/compressor/#webpage"
-          }
+          "dateModified": "2026-12-21",
+          "mainEntityOfPage": { "@id": "https://sshihabb007.github.io/compressor/#webpage" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sshihabb007.github.io/compressor/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are my images, audio clips, or videos uploaded to any external server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Never. Image compression runs locally via the browser HTML5 Canvas API, and audio/video conversion executes inside your browser using FFmpeg compiled to WebAssembly (FFmpeg.wasm). Your files never leave your computer or phone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which video and audio formats can be converted to MP3, AAC, WAV, or OGG?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can drop MP4, MOV, WebM, TS, MKV, MP3, WAV, AAC, and M4A files up to 200 MB and extract or re-encode them into MP3, AAC, WAV, or OGG with custom start/end trim timestamps and 64-320 kbps bitrate control."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does the page reload once on the very first visit?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "FFmpeg.wasm relies on SharedArrayBuffer, which browsers only unlock under Cross-Origin Isolation (COOP/COEP headers). Our lightweight coi-serviceworker activates those headers cleanly on static hosting with a single one-time reload."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I batch-convert multiple PNG or JPG photos to WebP at once?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Select or drag multiple image files into the drop zone, choose WebP (or JPEG/PNG), adjust the quality slider and optional 2000px resize cap, preview file size savings, and download all converted images in one click."
+              }
+            }
+          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/compressor/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://sshihabb007.github.io/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tools",
-              "item": "https://sshihabb007.github.io/tools/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Image & Audio Converter",
-              "item": "https://sshihabb007.github.io/compressor/"
-            }
-          ],
-          "@id": "https://sshihabb007.github.io/compressor/#breadcrumb"
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "Image & Audio Converter", "item": "https://sshihabb007.github.io/compressor/" }
+          ]
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -157,45 +187,12 @@
     }
     </script>
     <link rel="stylesheet" href="../css/style.css?v=3.0">
+    <link rel="stylesheet" href="../css/tools-tailwind.min.css?v=1.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
+    <!-- Must remain synchronous so Cross-Origin Isolation enables SharedArrayBuffer for FFmpeg.wasm -->
     <script src="coi-serviceworker.js"></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false },
-            theme: {
-                extend: {
-                    colors: {
-                        gray: {
-                            900: 'var(--bg-dark)',
-                            800: 'var(--bg-card)',
-                            750: 'var(--bg-card)',
-                            700: 'var(--border-color)',
-                            600: 'var(--border-color)',
-                            500: 'var(--text-muted)',
-                            400: 'var(--text-muted)',
-                            300: 'var(--text-main)',
-                            200: 'var(--text-main)',
-                        },
-                        zinc: {
-                            950: 'var(--bg-dark)',
-                            900: 'var(--bg-card)',
-                            800: 'var(--bg-hover)',
-                            700: 'var(--border-color)',
-                            600: 'var(--border-color)',
-                        },
-                        blue: {
-                            400: 'var(--primary-color)',
-                            500: 'var(--primary-color)',
-                            600: 'var(--primary-color)',
-                            900: 'var(--bg-hover)',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         input[type="text"],
         select {
@@ -211,10 +208,31 @@
         .from-black\/90 .text-white {
             color: #ffffff !important;
         }
-    </style>
-    <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js"></script>
-    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js"></script>
 
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Theme-variable parity for compressor gray, zinc, and blue tokens */
+        .bg-gray-900, .bg-zinc-950 { background-color: var(--bg-dark); }
+        .bg-gray-900\/30 { background-color: color-mix(in srgb, var(--bg-dark) 30%, transparent); }
+        .bg-gray-800, .bg-gray-750, .bg-zinc-900 { background-color: var(--bg-card); }
+        .bg-gray-700, .bg-zinc-800 { background-color: var(--bg-hover); }
+        .bg-zinc-800\/50 { background-color: color-mix(in srgb, var(--bg-hover) 50%, transparent); }
+        .bg-zinc-800\/30 { background-color: color-mix(in srgb, var(--bg-hover) 30%, transparent); }
+        .hover\:bg-gray-700\/50:hover { background-color: color-mix(in srgb, var(--border-color) 50%, transparent); }
+        .hover\:bg-gray-600:hover, .hover\:bg-zinc-700:hover { background-color: var(--bg-hover); }
+        .border-gray-700, .border-gray-600, .border-zinc-700, .border-zinc-600, .border-zinc-800 { border-color: var(--border-color); }
+        .text-gray-500, .text-gray-400 { color: var(--text-muted); }
+        .text-gray-300, .text-gray-200 { color: var(--text-main); }
+        .text-blue-400, .text-blue-500, .text-blue-600 { color: var(--primary-color); }
+        .hover\:border-blue-500:hover, .border-blue-500 { border-color: var(--primary-color); }
+        .bg-blue-900\/30 { background-color: color-mix(in srgb, var(--bg-hover) 70%, transparent); }
+        .accent-blue-500, .hover\:accent-blue-400:hover { accent-color: var(--primary-color); }
+    </style>
+    <script src="https://unpkg.com/wavesurfer.js@7/dist/wavesurfer.min.js" defer></script>
+    <script src="https://unpkg.com/@ffmpeg/ffmpeg@0.11.6/dist/ffmpeg.min.js" defer></script>
 </head>
 
 <body class="flex flex-col min-h-screen">
@@ -224,30 +242,75 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
-    </div>
+    <a href="#main-content" class="shihab_skip_link">Skip to main content</a>
 
-    <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col items-center justify-center px-4 py-10">
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
+    </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
+
+    <main id="main-content" class="w-full max-w-7xl mx-auto flex-grow flex flex-col items-center justify-center px-4 py-10">
         <div
             class="max-w-4xl w-full p-4 sm:p-6 md:p-8 space-y-4 sm:space-y-8 bg-gray-800 rounded-2xl shadow-2xl border border-gray-700 relative mx-auto">
             <!-- Header -->
             <div class="text-center space-y-2">
                 <h1
                     class="text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500">
-                    Image & Audio Converter
+                    Image &amp; Audio Converter
                 </h1>
                 <p class="font-medium" style="color: var(--text-muted)">Local, private, and lightning-fast format
                     conversion by <a href="../" class="hover:underline" style="color: var(--primary-color); font-weight: 600;">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="hover:underline" style="color: var(--primary-color); font-weight: 600;">All Tools</a></p>
@@ -261,15 +324,13 @@
                     accept="image/*, audio/*, .m4a, video/*, .ts">
                 <div class="space-y-4 group-hover:scale-105 transition-transform duration-300">
                     <svg class="mx-auto h-20 w-20 text-gray-400 group-hover:text-blue-500 transition-colors duration-300 peer-focus:text-blue-500"
-                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
                     </svg>
                     <p class="text-xl text-gray-300 font-medium"><span
-                            class="text-blue-400 font-semibold peer-focus:underline">Click to upload</span> or drag and
-                        drop</p>
-                    <p class="text-sm text-gray-500">Supports PNG, JPG, WEBP, MP3, WAV, AAC, MP4, WEBM, MOV, TS (up to
-                        200MB)</p>
+                            class="text-blue-400 font-semibold peer-focus:underline">Click to upload</span> or drag and drop</p>
+                    <p class="text-sm text-gray-500">Supports PNG, JPG, WEBP, MP3, WAV, AAC, MP4, WEBM, MOV, TS (up to 200MB)</p>
                 </div>
             </div>
 
@@ -277,8 +338,7 @@
             <div id="Shihab_settingsPanelId"
                 class="hidden grid-cols-1 md:grid-cols-2 gap-8 bg-gray-750 border border-gray-700 p-6 rounded-xl transition-opacity duration-300 bg-gray-900/30">
                 <div class="space-y-3">
-                    <label for="Mehedi_formatSelectId" class="block text-sm font-semibold text-gray-300 uppercase tracking-wider">Output
-                        Format</label>
+                    <label for="Mehedi_formatSelectId" class="block text-sm font-semibold text-gray-300 uppercase tracking-wider">Output Format</label>
                     <select id="Mehedi_formatSelectId"
                         class="w-full bg-gray-800 border border-gray-600 rounded-lg shadow-inner py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-white transition-all">
                         <option value="jpeg">JPEG</option>
@@ -314,7 +374,7 @@
                 class="hidden items-center justify-between p-4 bg-zinc-900 rounded-xl border border-gray-700 shadow-inner">
                 <div class="flex items-center space-x-4">
                     <div class="bg-gray-800 p-3 rounded-lg border border-gray-600">
-                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3">
                             </path>
@@ -337,9 +397,9 @@
                             <option value="ogg" class="bg-gray-800">OGG</option>
                         </select>
                     </div>
-                    <button id="Shihab_audioOptionsBtnId"
+                    <button type="button" id="Shihab_audioOptionsBtnId"
                         class="px-4 py-2 bg-gray-700 hover:bg-gray-600 text-white rounded-lg flex items-center space-x-2 transition border border-gray-600">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4">
                             </path>
@@ -380,30 +440,28 @@
                             <div
                                 class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 to-transparent pt-8 pb-3 px-4 text-sm text-center flex justify-between items-end opacity-90 text-white">
                                 <span id="Shihab_convertedSizeId"
-                                    class="font-mono text-green-400 font-bold bg-green-900/30 px-2 py-1 rounded border border-green-500/30">0
-                                    KB</span>
-                                <span id="sshihabb007_convertedDimensionsId" class="font-mono text-white">0 x
-                                    0</span>
+                                    class="font-mono text-green-400 font-bold bg-green-900/30 px-2 py-1 rounded border border-green-500/30">0 KB</span>
+                                <span id="sshihabb007_convertedDimensionsId" class="font-mono text-white">0 x 0</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <button id="Mehedi_downloadBtnId"
+            <button type="button" id="Mehedi_downloadBtnId"
                 class="hidden w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold py-4 px-6 rounded-xl shadow-[0_0_20px_rgba(59,130,246,0.4)] transform transition duration-200 hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(59,130,246,0.6)] focus:outline-none focus:ring-4 focus:ring-blue-500/50 flex justify-center items-center space-x-3 text-lg mt-4 animate-[fadeIn_0.5s_ease-out]"
                 style="color: #ffffff !important;">
-                <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                         d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                 </svg>
                 <span id="Shihab_downloadBtnTextId">Download Converted Image</span>
             </button>
 
-            <button id="Shihab_convertAudioBtnId"
+            <button type="button" id="Shihab_convertAudioBtnId"
                 class="hidden w-full bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-400 text-white font-bold py-4 px-6 rounded-xl shadow-[0_0_20px_rgba(220,38,38,0.4)] transform transition duration-200 hover:-translate-y-1 focus:outline-none flex justify-center items-center space-x-3 text-lg mt-4"
                 style="color: #ffffff !important;">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                         d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15">
                     </path>
@@ -432,14 +490,14 @@
                     class="bg-zinc-900 rounded-2xl w-full max-w-2xl border border-zinc-700 shadow-2xl overflow-hidden transform transition-all">
                     <div class="flex justify-between items-center p-5 border-b border-zinc-700 bg-zinc-800/50">
                         <h2 class="text-xl font-bold text-white flex items-center"><svg
-                                class="w-5 h-5 mr-2 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                class="w-5 h-5 mr-2 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4">
                                 </path>
                             </svg> Audio Options</h2>
-                        <button id="sshihabb007_closeModalBtnId" aria-label="Close Audio Options"
+                        <button type="button" id="sshihabb007_closeModalBtnId" aria-label="Close Audio Options"
                             class="text-gray-400 hover:text-white transition bg-zinc-800 hover:bg-zinc-700 rounded-lg p-1.5">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M6 18L18 6M6 6l12 12"></path>
                             </svg>
@@ -450,14 +508,13 @@
                         <!-- Trimming / Waveform -->
                         <div class="space-y-3">
                             <div class="flex items-center justify-between">
-                                <label class="block text-sm font-semibold text-gray-300 uppercase tracking-wider">Trim
-                                    Audio</label>
+                                <label class="block text-sm font-semibold text-gray-300 uppercase tracking-wider">Trim Audio</label>
                                 <div class="flex items-center gap-3">
                                     <span id="Shihab_waveformTimeId" class="text-xs font-mono text-gray-400">00:00:00 / 00:00:00</span>
                                     <button type="button" id="Shihab_playPauseAudioBtnId"
                                         class="px-3 py-1 bg-red-600 hover:bg-red-500 rounded-lg text-xs font-bold flex items-center gap-1.5 transition shadow"
                                         style="color: #ffffff !important;">
-                                        <i class="fas fa-play" id="Shihab_playPauseIconId"></i>
+                                        <i class="fas fa-play" id="Shihab_playPauseIconId" aria-hidden="true"></i>
                                         <span id="Shihab_playPauseTextId">Play Preview</span>
                                     </button>
                                 </div>
@@ -465,19 +522,16 @@
                             <div id="Mehedi_waveformContainerId"
                                 class="w-full h-28 bg-zinc-950 rounded-lg border border-zinc-700 overflow-hidden relative shadow-inner cursor-pointer"
                                 title="Click on waveform to seek">
-                                <!-- WaveSurfer mounts here -->
                             </div>
                             <div class="flex space-x-4">
                                 <div class="flex-1">
-                                    <label for="Shihab_trimStartId" class="block text-xs text-gray-500 mb-1 font-medium">Start Time
-                                        (HH:MM:SS)</label>
+                                    <label for="Shihab_trimStartId" class="block text-xs text-gray-500 mb-1 font-medium">Start Time (HH:MM:SS)</label>
                                     <input type="text" id="Shihab_trimStartId"
                                         class="w-full bg-zinc-800 border border-zinc-600 rounded-lg px-3 py-2 text-white text-sm focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition-colors"
                                         placeholder="00:00:00">
                                 </div>
                                 <div class="flex-1">
-                                    <label for="sshihabb007_trimEndId" class="block text-xs text-gray-500 mb-1 font-medium">End Time
-                                        (HH:MM:SS)</label>
+                                    <label for="sshihabb007_trimEndId" class="block text-xs text-gray-500 mb-1 font-medium">End Time (HH:MM:SS)</label>
                                     <input type="text" id="sshihabb007_trimEndId"
                                         class="w-full bg-zinc-800 border border-zinc-600 rounded-lg px-3 py-2 text-white text-sm focus:outline-none focus:border-red-500 focus:ring-1 focus:ring-red-500 transition-colors"
                                         placeholder="00:00:00">
@@ -538,11 +592,11 @@
                     </div>
 
                     <div class="p-5 border-t border-zinc-700 bg-zinc-800/50 flex justify-end space-x-3">
-                        <button id="Mehedi_cancelOptionsBtnId"
+                        <button type="button" id="Mehedi_cancelOptionsBtnId"
                             class="px-6 py-2.5 rounded-lg font-medium text-gray-300 bg-transparent border border-gray-600 hover:text-white hover:bg-zinc-700 transition">
                             Cancel
                         </button>
-                        <button id="Mehedi_saveOptionsBtnId"
+                        <button type="button" id="Mehedi_saveOptionsBtnId"
                             class="bg-red-600 hover:bg-red-500 text-white px-8 py-2.5 rounded-lg font-bold shadow-[0_0_15px_rgba(220,38,38,0.3)] hover:shadow-[0_0_20px_rgba(220,38,38,0.5)] transition-all"
                             style="color: #ffffff !important;">
                             Save Options
@@ -552,151 +606,150 @@
             </div>
         </div>
 
-        <!-- User Guide & Features — Accordion -->
-        <div class="max-w-4xl w-full mt-8 sm:mt-12 mx-auto" style="display:flex; flex-direction:column; gap:12px;">
-
-            <div class="shihab-accordion-item rounded-xl overflow-hidden" style="border: none !important; box-shadow: none !important; outline: none !important;">
-                <button id="Shihab_accordionBtn1" aria-expanded="false"
-                    onclick="sshihabb007_toggleAccordion('Shihab_accordionPanel1', 'Shihab_accordionIcon1', this)"
-                    class="shihab-accordion-btn w-full flex items-center justify-between px-5 py-4 text-left">
-                    <span class="flex items-center gap-3">
-                        <svg class="w-5 h-5 flex-shrink-0" style="color:#3B82F6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-                        </svg>
-                        <span class="text-base font-semibold" style="color:var(--text-main)">How to Use the Converter</span>
-                    </span>
-                    <svg id="Shihab_accordionIcon1" class="w-5 h-5 flex-shrink-0 shihab-accordion-chevron"
-                        style="color:var(--text-muted)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </button>
-                <div id="Shihab_accordionPanel1"
-                    style="max-height:0; overflow:hidden; transition:max-height 0.35s ease; border-top:none;">
-                    <div style="padding:16px 20px 20px;">
-                        <ol style="list-style:decimal; padding-left:18px; display:flex; flex-direction:column; gap:10px; font-size:0.875rem; line-height:1.6; color:var(--text-muted);">
-                            <li><strong style="color:var(--text-main)">Upload your file:</strong> Drag and drop your image, audio, or video file into the dashed box above, or click it to browse.</li>
-                            <li><strong style="color:var(--text-main)">Select format:</strong> Choose your desired output format from the dropdown (e.g., JPEG, PNG, WEBP for images; MP3, WAV, AAC for audio/video extraction).</li>
-                            <li><strong style="color:var(--text-main)">Adjust settings:</strong> For images, set the compression quality. For audio/video, click "Options" to trim the file, change bitrate, or adjust sample rate.</li>
-                            <li><strong style="color:var(--text-main)">Convert &amp; Download:</strong> Click the convert button. Once processed, click the download icon to save your file.</li>
-                        </ol>
-                    </div>
+        <!-- Visible Editorial Guide & Formats Privacy Matrix -->
+        <div class="max-w-4xl w-full mt-10 mx-auto">
+            <section class="shihab_tool_guide" aria-labelledby="compressor_guide_heading">
+                <div class="shihab_tool_guide_meta">
+                    <span>Zero-Upload Browser Media Studio</span>
+                    <span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span>
                 </div>
-            </div>
+                <h2 id="compressor_guide_heading">Private Client-Side Image Compression &amp; FFmpeg.wasm Video-to-Audio Extraction</h2>
+                <p class="shihab_tool_guide_intro">
+                    Most online file converters upload your personal photos and confidential recordings to remote cloud servers. This browser-native studio processes every byte locally on your machine using the <strong>HTML5 Canvas API</strong> for batch PNG/JPEG/WebP optimization and <strong>FFmpeg.wasm + WaveSurfer.js v7</strong> for lossless audio extraction, waveform trimming, and bitrate tuning—with zero upload wait times and complete privacy.
+                </p>
 
-            <div class="shihab-accordion-item rounded-xl overflow-hidden" style="border: none !important; box-shadow: none !important; outline: none !important;">
-                <button id="Shihab_accordionBtn2" aria-expanded="false"
-                    onclick="sshihabb007_toggleAccordion('Shihab_accordionPanel2', 'Shihab_accordionIcon2', this)"
-                    class="shihab-accordion-btn w-full flex items-center justify-between px-5 py-4 text-left">
-                    <span class="flex items-center gap-3">
-                        <svg class="w-5 h-5 flex-shrink-0" style="color:#A855F7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
-                        <span class="text-base font-semibold" style="color:var(--text-main)">Key Features</span>
-                    </span>
-                    <svg id="Shihab_accordionIcon2" class="w-5 h-5 flex-shrink-0 shihab-accordion-chevron"
-                        style="color:var(--text-muted)" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </button>
-                <div id="Shihab_accordionPanel2"
-                    style="max-height:0; overflow:hidden; transition:max-height 0.35s ease; border-top:none;">
-                    <div style="padding:16px 20px 20px;">
-                        <ul style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; font-size:0.875rem; color:var(--text-muted);">
-                            <li style="display:flex; align-items:flex-start; gap:10px;">
-                                <svg style="width:16px;height:16px;color:#10B981;flex-shrink:0;margin-top:2px" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                </svg>
-                                <span><strong style="color:var(--text-main)">100% Private:</strong> All processing happens completely inside your browser. No files are uploaded to any server.</span>
-                            </li>
-                            <li style="display:flex; align-items:flex-start; gap:10px;">
-                                <svg style="width:16px;height:16px;color:#10B981;flex-shrink:0;margin-top:2px" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                </svg>
-                                <span><strong style="color:var(--text-main)">Blazing Fast:</strong> Uses WebAssembly (FFmpeg) to convert your media instantly without network delays.</span>
-                            </li>
-                            <li style="display:flex; align-items:flex-start; gap:10px;">
-                                <svg style="width:16px;height:16px;color:#10B981;flex-shrink:0;margin-top:2px" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                </svg>
-                                <span><strong style="color:var(--text-main)">Advanced Audio Trimming:</strong> Features a visual waveform editor to easily trim specific sections of your audio.</span>
-                            </li>
-                            <li style="display:flex; align-items:flex-start; gap:10px;">
-                                <svg style="width:16px;height:16px;color:#10B981;flex-shrink:0;margin-top:2px" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
-                                </svg>
-                                <span><strong style="color:var(--text-main)">High Compatibility:</strong> Supports PNG, JPG, WEBP, MP3, WAV, AAC, M4A, MP4, WEBM, MOV, and TS formats.</span>
-                            </li>
-                        </ul>
-                    </div>
+                <h3>How to Compress Images or Extract Audio in 4 Steps</h3>
+                <ol>
+                    <li><strong>Drop or choose files:</strong> Drag single or multiple PNG, JPG, or WebP images—or an audio/video file (MP4, MOV, WebM, TS, M4A, WAV up to 200 MB)—into the upload area above.</li>
+                    <li><strong>Select target format:</strong> Pick WebP, JPEG, or PNG for images, or choose MP3, AAC, WAV, or OGG for audio extraction.</li>
+                    <li><strong>Fine-tune quality &amp; trimming:</strong> Slide the 0–100% quality bar and optional 2000px resize cap for images, or open <em>Options</em> to trim audio visually on the waveform and pick 64k–320k bitrate, Qscale, sample rate, and channels.</li>
+                    <li><strong>Export directly to disk:</strong> Compare Original vs. Converted sizes side by side and click Download to save instantly without any server round-trip.</li>
+                </ol>
+
+                <h3>Supported Formats, Engines &amp; Privacy Matrix</h3>
+                <div class="shihab_table_wrap">
+                    <table class="shihab_guide_table">
+                        <thead>
+                            <tr>
+                                <th>Workflow</th>
+                                <th>Input Formats</th>
+                                <th>Output Formats</th>
+                                <th>Local Execution Engine</th>
+                                <th>Server Upload?</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Image Batch Compression</strong></td>
+                                <td>PNG, JPG/JPEG, WebP</td>
+                                <td>WebP, JPEG, PNG</td>
+                                <td>HTML5 Canvas 2D API</td>
+                                <td>Zero (100% Local)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Video to Audio Extraction</strong></td>
+                                <td>MP4, MOV, WebM, TS, MKV (≤200 MB)</td>
+                                <td>MP3, AAC, WAV, OGG</td>
+                                <td>FFmpeg.wasm (SharedArrayBuffer)</td>
+                                <td>Zero (100% Local)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Audio Trimming &amp; Re-Encode</strong></td>
+                                <td>MP3, WAV, AAC, M4A</td>
+                                <td>MP3, AAC, WAV, OGG (64k–320k)</td>
+                                <td>WaveSurfer.js v7 + FFmpeg.wasm</td>
+                                <td>Zero (100% Local)</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-            </div>
 
+                <h3>Frequently Asked Questions</h3>
+                <div class="shihab_faq_list">
+                    <details open>
+                        <summary>Are my images, audio clips, or videos uploaded to any external server?</summary>
+                        <p>Never. Image compression runs locally via the browser HTML5 Canvas API, and audio/video conversion executes inside your browser using FFmpeg compiled to WebAssembly (FFmpeg.wasm). Your files never leave your computer or phone.</p>
+                    </details>
+                    <details>
+                        <summary>Which video and audio formats can be converted to MP3, AAC, WAV, or OGG?</summary>
+                        <p>You can drop MP4, MOV, WebM, TS, MKV, MP3, WAV, AAC, and M4A files up to 200 MB and extract or re-encode them into MP3, AAC, WAV, or OGG with custom start/end trim timestamps and 64-320 kbps bitrate control.</p>
+                    </details>
+                    <details>
+                        <summary>Why does the page reload once on the very first visit?</summary>
+                        <p>FFmpeg.wasm relies on SharedArrayBuffer, which browsers only unlock under Cross-Origin Isolation (COOP/COEP headers). Our lightweight coi-serviceworker activates those headers cleanly on static hosting with a single one-time reload.</p>
+                    </details>
+                    <details>
+                        <summary>Can I batch-convert multiple PNG or JPG photos to WebP at once?</summary>
+                        <p>Yes. Select or drag multiple image files into the drop zone, choose WebP (or JPEG/PNG), adjust the quality slider and optional 2000px resize cap, preview file size savings, and download all converted images in one click.</p>
+                    </details>
+                </div>
+
+                <h3>Related Free Media &amp; AI Tools</h3>
+                <div class="shihab_related_tools">
+                    <a href="../audio-to-text/">ScribeAI Audio to Text Transcriber</a>
+                    <a href="../universal-downloader/">Universal Media &amp; Audio Extractor</a>
+                    <a href="../qr-generator/">Custom QR Code Generator with Logo</a>
+                    <a href="../tools/">Browse All 17 Free Tools</a>
+                </div>
+            </section>
+
+            <!-- @component:tool-cta:start slug="compressor" -->
+<aside class="shihab_tool_cta" data-tool-cta="compressor" aria-label="Custom software engineering services">
+    <div class="shihab_tool_cta_content">
+        <span class="shihab_tool_cta_eyebrow">Need a Custom Web App, AI Tool, or Automation?</span>
+        <h2 class="shihab_tool_cta_heading">Need a Browser Media Pipeline, Chrome Extension, or Desktop Utility?</h2>
+        <p class="shihab_tool_cta_body">From zero-upload FFmpeg.wasm studios to Manifest V3 Chrome/Brave extensions (MediaMan) and native Rust/C# Windows tools — engineered for speed and privacy.</p>
+    </div>
+    <div class="shihab_tool_cta_actions">
+        <a href="../front/contact?service=browser-desktop-tools&from=compressor" class="shihab_tool_cta_btn shihab_tool_cta_btn--primary" data-tool-cta="compressor" data-cta-kind="primary">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Start a Project
+        </a>
+        <a href="../#services" class="shihab_tool_cta_btn shihab_tool_cta_btn--outline" data-tool-cta="compressor" data-cta-kind="secondary">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> View Portfolio
+        </a>
+    </div>
+</aside>
+            <!-- @component:tool-cta:end -->
         </div>
-        <style>
-            @keyframes fadeIn {
-                from { opacity: 0; transform: translateY(10px); }
-                to   { opacity: 1; transform: translateY(0); }
-            }
-            .shihab-accordion-item {
-                background: var(--bg-card);
-                border: 0 !important;
-                outline: none !important;
-                box-shadow: none !important;
-            }
-            .shihab-accordion-btn {
-                background: transparent;
-                cursor: pointer;
-                width: 100%;
-                transition: background 0.2s;
-                border: 0 !important;
-                outline: none !important;
-                box-shadow: none !important;
-            }
-            .shihab-accordion-btn:hover {
-                background: var(--bg-hover);
-            }
-            .shihab-accordion-chevron {
-                transition: transform 0.3s ease;
-            }
-        </style>
-        <script src="script.js"></script>
+
+        <script src="script.js" defer></script>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
     <!-- Custom Cursor -->
     <div class="cursor-dot" aria-hidden="true"></div>
     <div class="cursor-outline" aria-hidden="true"></div>
 
     <!-- Scripts -->
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=2.9"></script>
-    <script src="../js/shihab-security.js"></script>
-    <script>
-        function sshihabb007_toggleAccordion(panelId, iconId, btnEl) {
-            const panel = document.getElementById(panelId);
-            const icon  = document.getElementById(iconId);
-            const isOpen = panel.style.maxHeight && panel.style.maxHeight !== '0px';
-            if (isOpen) {
-                panel.style.maxHeight = '0px';
-                if (icon) icon.style.transform = 'rotate(0deg)';
-                if (btnEl) btnEl.setAttribute('aria-expanded', 'false');
-            } else {
-                panel.style.maxHeight = panel.scrollHeight + 'px';
-                if (icon) icon.style.transform = 'rotate(180deg)';
-                if (btnEl) btnEl.setAttribute('aria-expanded', 'true');
-            }
-        }
-    </script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
 </body>
 
 </html>

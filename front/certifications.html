@@ -10,8 +10,10 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#070B14">
     <link rel="canonical" href="https://sshihabb007.github.io/front/certifications">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Technical Context" href="https://sshihabb007.github.io/llms-full.txt">
     <link rel="manifest" href="../manifest.json">
 
     <meta property="og:type" content="website">
@@ -41,10 +43,11 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
     <link rel="stylesheet" href="../css/style.css?v=3.0">
-    <link rel="stylesheet" href="../css/home-structure.css?v=1.2">
-    <link rel="stylesheet" href="../css/ayan-animations.css?v=1.4">
-    <link rel="stylesheet" href="../css/inner-theme.css?v=1.1">
-    <link rel="stylesheet" href="../css/certifications.css?v=1.2">
+    <link rel="stylesheet" href="../css/home-structure.css?v=3.0">
+    <link rel="stylesheet" href="../css/ayan-animations.css?v=3.0">
+    <link rel="stylesheet" href="../css/inner-theme.css?v=3.0">
+    <link rel="stylesheet" href="../css/certifications.css?v=3.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript>
@@ -95,11 +98,20 @@
           "url": "https://sshihabb007.github.io/front/certifications",
           "name": "Google Certifications & Verified Badges — Mehedi Hasan Shihab",
           "description": "Official showcase of 5 verified Google for Education and Gemini AI certifications earned by Mehedi Hasan Shihab, verifiable via Google Accredible.",
-          "dateModified": "2026-12-18",
+          "dateModified": "2026-12-21",
           "inLanguage": "en",
           "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
           "breadcrumb": { "@id": "https://sshihabb007.github.io/front/certifications#breadcrumb" },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/badges/gemini-certified-educator.png",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [".shihab_certs_hero h1", ".shihab_certs_hero_sub"]
+          },
           "about": { "@id": "https://sshihabb007.github.io/#person" },
           "mainEntity": {
             "@type": "ItemList",
@@ -186,6 +198,8 @@
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
+          "identifier": "sshihabb007",
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -210,21 +224,64 @@
     <a href="#main-content" class="shihab_skip_link">Skip to certifications</a>
 
     <!-- Shared Navbar -->
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications" aria-current="page">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
     </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
 
     <main id="main-content" tabindex="-1" class="shihab_certs_page">
         <!-- Hero Banner -->
@@ -257,11 +314,16 @@
                     <i class="fas fa-shield-alt" aria-hidden="true"></i>
                     <span>Verify on Google Accredible Wallet</span>
                 </a>
+                <a href="contact?service=ai" class="shihab_pill_btn shihab_pill_btn--outline">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>Hire for Gemini AI / Web Build</span>
+                </a>
                 <a href="../#certifications" class="shihab_pill_btn shihab_pill_btn--outline">
                     <i class="fas fa-arrow-left" aria-hidden="true"></i>
                     <span>Back to Home Portfolio</span>
                 </a>
             </div>
+            <p style="margin-top:14px;font-size:0.8rem;color:var(--muted, var(--text-muted));"><time datetime="2026-12-21">Last updated: December 21, 2026</time></p>
         </header>
 
         <!-- Category Filter Pills -->
@@ -471,7 +533,7 @@
     <!-- Native Accessible Badge Lightbox Dialog -->
     <dialog id="shihab_badge_dialog" class="shihab_badge_dialog" aria-labelledby="shihab_dlg_title" aria-describedby="shihab_dlg_desc">
         <div class="shihab_dialog_stage">
-            <img id="shihab_dlg_img" src="../asset/badges/gemini-certified-educator.png" alt="" width="480" height="220">
+            <img id="shihab_dlg_img" src="../asset/badges/gemini-certified-educator.png" alt="Google Gemini Certified Educator official digital badge earned by Mehedi Hasan Shihab" width="480" height="220">
             <button type="button" id="shihab_dlg_close" class="shihab_dialog_close" aria-label="Close badge preview">&times;</button>
         </div>
         <div class="shihab_dialog_body">
@@ -496,14 +558,31 @@
     </dialog>
 
     <!-- Shared Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
     <!-- Custom Cursor -->
     <div class="cursor-dot" aria-hidden="true"></div>
@@ -643,8 +722,8 @@
         })();
     </script>
 
-    <script src="../js/load-components.js?v=3.1" defer></script>
-    <script src="../js/theme.js?v=2.9" defer></script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
     <script src="../js/shihab-security.js" defer></script>
     <script type="module" src="../js/anim/index.js?v=1.5"></script>
     <script>

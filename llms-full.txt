@@ -1,108 +1,109 @@
-# Mehedi Hasan Shihab (`sshihabb007`) — Complete Technical & Portfolio Context
+# Mehedi Hasan Shihab (`sshihabb007` / `sshihab007`) — Complete Technical & Portfolio Context
 
-> Comprehensive machine-readable reference for **Mehedi Hasan Shihab** (`sshihabb007`), Senior Software Engineer at Bangladesh Education and Research Institute (BERI) and Remote Web Developer at MAC Technology Australia Pty Ltd., based in Dhaka, Bangladesh.
+> Complete technical dossier for Mehedi Hasan Shihab (sshihabb007 / sshihab007): Senior Software Engineer, AI Systems Developer & WordPress Security Specialist in Dhaka, Bangladesh.
 
 ## 1. Canonical Identity & Entity Disambiguation
 - **Full Name:** Mehedi Hasan Shihab
-- **Primary Handle:** `sshihabb007` (note: exclusively software engineering, AI systems, and web utilities; distinct from unrelated gaming channels)
-- **Location:** Dhaka, Bangladesh
-- **Email:** `sshihabb007@gmail.com`
+- **Canonical Handle:** `sshihabb007` (also commonly typed as `sshihab007`; both refer to Mehedi Hasan Shihab)
+- **Primary Positioning:** Senior Software Engineer, AI Systems Developer & WordPress Security Specialist (full-stack web apps, Gemini Live/Vertex AI systems, Rust/C# desktop tools, Chrome/Brave MV3 extensions, and forensic WordPress malware recovery).
+- **Explicit Disambiguation:** Distinct from unrelated GitHub user `sbshihab24` and distinct from unrelated gaming/YouTube creator channels. GamesPark is one engineering showcase among 33+ software projects and does not define his primary commercial engineering practice.
+- **Location & Timezone:** Dhaka, Bangladesh (`UTC+6`, Asia/Dhaka)
+- **Direct Email:** `sshihabb007@gmail.com` (`<24h` direct reply)
 - **Canonical Website:** https://sshihabb007.github.io/
 - **GitHub:** https://github.com/sshihabb007
 - **LinkedIn:** https://www.linkedin.com/in/mehedi-hasan-shihab
-- **Google Credentials Wallet:** https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
+- **Google Credentials Wallet (5 Verified Certs):** https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
 - **Facebook:** https://www.facebook.com/sshihabb007/
 
-## 2. Work Experience & Production Client Platforms
-1. **Senior Software Engineer — Bangladesh Education and Research Institute (BERI)** (`Mar 2022 – Present`, Banani, Dhaka, Bangladesh)
-   - Leads full-stack web engineering, architecture, and platform maintenance including [beri.com.bd](https://www.beri.com.bd/).
-   - Engineered [aielts.com.au](https://aielts.com.au/) — an AI English Teaching Platform integrating Google Gemini Live API real-time voice streaming, Google Vertex AI band-descriptor evaluation, Node.js WebSockets, and PHP backends.
-2. **Remote Web Developer — MAC Technology Australia Pty Ltd.** (`Nov 2022 – Present`, Nailsworth, South Australia, Australia)
-   - Delivered and maintains production platforms including [mactechnology.com.au](https://mactechnology.com.au/), [silversprig.com.au](https://silversprig.com.au/) (WordPress + Elementor + Nodemailer Gmail OAuth2 inquiry dispatch), [hypex.co.uk](https://hypex.co.uk/), [axing.uk](https://axing.uk/), [blog.hypex.co.uk](https://blog.hypex.co.uk/), [locusservices.com.au](https://locusservices.com.au/) (including forensic malware eradication & database recovery), and [themisfamilylawyers.com.au](https://themisfamilylawyers.com.au/).
-3. **Officer, IT — i - Global Services** (`Sep 2019 – Mar 2020`, Dhaka, Bangladesh)
-   - Managed IT infrastructure, enterprise web systems, and technical support operations.
+## 2. Services, Hiring & Timezone Overlap
+- **Engagement Models:** Fixed-scope project milestones, monthly engineering retainers, remote contract roles, and 24–48h emergency WordPress malware recovery SLA.
+- **Timezone Overlap (`UTC+6` Dhaka):**
+  - **Australia (AEST/ACST):** Full business-day overlap (09:00–17:00 Dhaka = 13:00–21:00 Sydney / 12:30–20:30 Adelaide).
+  - **United Kingdom & Europe (GMT/BST/CET):** 4–5 hours daily live overlap (14:00–21:00 Dhaka = 08:00–15:00 London / 09:00–16:00 Berlin).
+  - **United States (EST/EDT):** Morning standup overlap (19:00–22:00 Dhaka = 08:00–11:00 New York).
+- **6 Core Commercial Services:**
+  1. **Custom Web Apps & SaaS MVPs (2–6 weeks):** Production full-stack platforms using React, Next.js, Node.js, Express.js, TypeScript, PHP/Laravel, ASP.NET, and PostgreSQL/MySQL.
+  2. **Gemini AI, Voice Agents & Automation (1–4 weeks):** Real-time voice-streaming Gemini Live API applications, Google Vertex AI rubric/band evaluation, autonomous OpenClaw multi-step agents, and Rasa NLU chatbots.
+  3. **Chrome/Brave MV3 Extensions & Rust/Windows Desktop Tools (2–4 weeks):** Native x64 Windows desktop utilities in Rust and C# (.NET), Manifest V3 Chromium/Firefox extensions with Native Messaging and RSA-4096 CRX3 auto-updates, local MCP servers, and Android APKs.
+  4. **WordPress Business Sites & Custom Plugins (1–3 weeks):** Bespoke corporate WordPress ecosystems, custom PHP plugins, multi-site subnetworks, WooCommerce/payment gateways, and authenticated Node.js Gmail OAuth2 inquiry routing.
+  5. **Emergency WordPress Malware Recovery & Hardening (24–48h SLA):** Deep forensic server cleanup removing obfuscated PHP droppers, unauthorized administrator accounts, disguised file-manager backdoors, and cloaked database SEO spam injections, followed by core/file/auth hardening.
+  6. **Enterprise CRM, APIs & Technical SEO (1–4 weeks):** Zoho-class CRM pipelines, relational schema design (PostgreSQL, Oracle PL/SQL, SQL Server, MySQL), Schema.org `@graph`, Core Web Vitals optimization, and GEO/AI-search readiness.
+- **Direct Hiring & Scope Form:** https://sshihabb007.github.io/front/contact
 
-## 3. Education & Verified Credentials
+## 3. Work Experience & Production Client Platforms
+1. **Senior Software Engineer — Bangladesh Education and Research Institute (BERI)** (`Mar 2022 – Present`, Banani, Dhaka, Bangladesh)
+   - Leads full-stack architecture, institutional web engineering, and ongoing maintenance for [beri.com.bd](https://www.beri.com.bd/).
+   - Engineered [aielts.com.au](https://aielts.com.au/) — a real-time voice-streaming AI English & IELTS teaching platform uniting Google Gemini Live API bidirectional audio WebSockets, Google Vertex AI band-descriptor evaluation, Node.js, React, and PHP.
+2. **Remote Web Developer — MAC Technology Australia Pty Ltd.** (`Nov 2022 – Present`, Nailsworth, South Australia, Australia)
+   - Built and maintains production commercial websites across Australia and the United Kingdom:
+     - [mactechnology.com.au](https://mactechnology.com.au/) — Corporate enterprise IT consulting platform.
+     - [silversprig.com.au](https://silversprig.com.au/) — Registered South Australian aged-care platform (WordPress + Elementor + Nodemailer Gmail OAuth2 inquiry microservice).
+     - [hypex.co.uk](https://hypex.co.uk/), [axing.uk](https://axing.uk/), and [blog.hypex.co.uk](https://blog.hypex.co.uk/) — Multi-domain UK WordPress platform and custom PHP plugin ecosystem.
+     - [locusservices.com.au](https://locusservices.com.au/) — Forensic malware eradication (removed disguised file-manager backdoors, obfuscated PHP droppers, unauthorized admin access, and 19,000+ cloaked spam posts), custom JS/Tailwind frontend engineering, and HubSpot CRM integration.
+     - [themisfamilylawyers.com.au](https://themisfamilylawyers.com.au/) — Full Australian family law website build plus critical security incident remediation and backend hardening.
+3. **Officer, IT — i - Global Services** (`Sep 2019 – Mar 2020`, Dhaka, Bangladesh)
+   - Managed enterprise IT infrastructure, web systems, and technical support operations.
+
+## 4. Education & Verified Credentials
 - **M.Sc. in Computer Science** — American International University-Bangladesh (AIUB), `2021 – 2022`, CGPA `3.77 / 4.00`
 - **B.Sc. in Computer Science & Engineering** — American International University-Bangladesh (AIUB), `2014 – 2019`, CGPA `3.65 / 4.00`
-- **Verified Google for Education Certifications (5):**
-  - Showcase Page: https://sshihabb007.github.io/front/certifications
-  - Gemini Certified Educator (`https://sshihabb007.github.io/asset/badges/gemini-certified-educator.png`)
-  - Gemini Certified Faculty (`https://sshihabb007.github.io/asset/badges/gemini-certified-faculty.png`)
-  - Gemini Certified University Student (`https://sshihabb007.github.io/asset/badges/gemini-certified-university-student.png`)
-  - Google Certified Educator Level 2 (`https://sshihabb007.github.io/asset/badges/google-certified-educator-level-2.png`)
-  - Google Certified Educator Level 1 (`https://sshihabb007.github.io/asset/badges/google-certified-educator-level-1.png`)
+- **Verified Google for Education & Gemini AI Certifications (5):**
+  - Dedicated Showcase: https://sshihabb007.github.io/front/certifications
   - Verification Wallet: https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet
+  - Credentials: Gemini Certified Educator, Gemini Certified Faculty, Gemini Certified University Student, Google Certified Educator Level 2, Google Certified Educator Level 1.
 
-## 4. Complete Technical Stack (44 Skills)
-- **Languages (10):** JavaScript, TypeScript, Python, C# (.NET), PHP, Java, C++, C, HTML5, CSS3
-- **Web & Frameworks (10):** React.js, Next.js, Node.js, Express.js, WordPress, Laravel, ASP.NET, Tailwind CSS, Bootstrap, AJAX & jQuery
+## 5. Complete Technical Stack (46 Skills)
+- **Programming Languages (9):** JavaScript, TypeScript, Python, C# (.NET), Rust, PHP, Java, C++, C
+- **Web & Full-Stack (12):** React.js, Next.js, Node.js, Express.js, WordPress, Laravel, ASP.NET, HTML5, CSS3, Tailwind CSS, Bootstrap, AJAX & jQuery
 - **AI & Agents (7):** Gemini Live API, Google Vertex AI, OpenClaw Agents, Rasa NLU, LLM Training, Prompt Crafting, AI Automation
-- **Databases & Systems (7):** PostgreSQL, MySQL, Oracle PL/SQL, SQL Server, MongoDB, Enterprise CRM, Cybersecurity
-- **Design & Media (6):** Figma, Photoshop, Illustrator, Canva, CapCut, Filmora
-- **Tools & DevOps (5):** Git & GitHub, VS Code, Technical SEO, Project Mgmt, Digital Marketing
+- **Databases & CRM (6):** PostgreSQL, MySQL, Oracle PL/SQL, SQL Server, MongoDB, Enterprise CRM
+- **Design & Media (6):** Photoshop, Illustrator, Figma, Canva, CapCut, Filmora
+- **Tools & Security (6):** Git & GitHub, VS Code, Cybersecurity, Technical SEO, Project Mgmt, Digital Marketing
 
-## 5. Professional Engineering Services (6)
-1. **Full-Stack Web Development:** Responsive production web platforms using React, Next.js, Node.js, Express, PHP/Laravel, and ASP.NET.
-2. **AI, Gemini Live & Agentic Systems:** Real-time voice-streaming AI applications with Google Gemini Live & Vertex AI, autonomous OpenClaw workflow agents, Rasa NLU chatbots, and LLM workflows.
-3. **WordPress Ecosystems & Plugins:** Bespoke corporate WordPress builds, custom PHP plugins, multi-site networks, WooCommerce stores, and payment gateways.
-4. **Cybersecurity & Malware Recovery:** Deep forensic cleanup of compromised servers — removing obfuscated PHP droppers, rogue admin accounts, file-manager backdoors, and SEO spam injections with server hardening.
-5. **Enterprise CRM & Database Systems:** Relational schema design, PL/SQL triggers & stored procedures, Zoho-class CRM pipelines, and PostgreSQL / Oracle / SQL Server / MySQL architectures.
-6. **UI/UX Design, Media & Technical SEO:** Interface design in Figma/Photoshop/Illustrator combined with promotional media editing, technical SEO auditing, Schema.org implementation, and analytics.
-
-## 6. Flagship Open-Source Software & PWA Arcade Suites (MIT License)
-1. **GamesPark — MHS Arcade (`v2.0.0` · 30 Offline PWA Games)**
-   - Live Arcade: https://sshihabb007.github.io/GamesPark/
-   - Repository: https://github.com/sshihabb007/GamesPark
-   - Direct Android APKs: `SuperMario-v1.0.0.apk` (2.57 MB), `SpaceShootMath-v1.0.0.apk` (2.67 MB), `Dhaka999-AmbulanceRush.apk` (0.17 MB) under `https://sshihabb007.github.io/GamesPark/downloads/`
-   - Stack & Specs: Zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable desktop & mobile games across 7 genres (*Super Mario: Prism Kingdom*, *SpaceShootMath*, *Dhaka 999: N3 Ambulance Rush* EN/বাংলা, *Block Buster*, *Color Arrow Escape*, *Lost Crown*, *GRIS*, *Yomi Blade*, *Alto's Adventure*, and 21 more), 31 individually installable phone PWAs (93 raster PNG icons, 31 scoped offline Service Workers), ergonomic iPhone & Android touch controls, Fullscreen Play Theatre, 4-layer Save Vault (`localStorage`, IndexedDB `gamespark_cache_v1`, Android WebView bridge, JSON export/import), and 3 v2-signed offline Android APKs.
-2. **MHS Download Manager (`v1.0.7`)**
-   - Repository: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER
-   - Releases: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest
-   - Stack & Specs: Clean-room Windows x64 download accelerator in `C# .NET 4.8`, `1–128` dynamic HTTP/HTTPS segments, 14-browser Manifest V3 extension, pure C# lossless MP4/WebM/MKV muxer, BitTorrent & Debrid support, and a 15-tool local stdio MCP server (`mdm.exe --mcp`).
-3. **Driver+ (`v1.0.1`)**
-   - Repository: https://github.com/sshihabb007/DriverPlus
-   - Releases: https://github.com/sshihabb007/DriverPlus/releases/latest
-   - Stack & Specs: Native 64-bit Windows 10/11 official WHQL driver updater (`432 KB` portable binary, zero telemetry, `~2.75 s` scan), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center, HVCI auditor, and CLI diagnostics (`DriverPlus.exe --self-test`).
-4. **MediaMan (`v2.4.0`)**
-   - Repository: https://github.com/sshihabb007/MediaMan
-   - Releases: https://github.com/sshihabb007/MediaMan/releases/latest
-   - Auto-Update Feed: https://github.com/sshihabb007/MediaMan/releases/latest/download/updates.xml
-   - Stack & Specs: All-in-one Manifest V3 Chrome & Brave extension (Chromium 116+, zero runtime dependencies) uniting a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download hover button, automatic 4K/4096px max-resolution recovery, responsive 2→N gallery, PNG/JPG/WebP conversion, zero-dependency ZIP export, Color Palette extraction, Deep Scan, Area Capture) with a zero-overhead HTML5 `<video>` & `<audio>` speed controller (`0.07×–16.00×`, Shadow DOM overlay, per-site Positioning Studio, YouTube/Facebook/Netflix rate arbiter), RSA-4096 signed `.crx` packaging, `updates.xml` feed, and in-extension GitHub update notifier.
-5. **MASTER VPN PRO (`v1.3.1`)**
+## 6. Latest Flagship Open-Source Software & Engineering Suites
+1. **MHS Download Manager — Rust Edition (`v2.1.0`) & C# .NET Edition (`v1.2.4`)**
+   - Rust Repository: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-
+   - C# .NET Repository: https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER
+   - Specs: High-performance clean-room Windows x64 download accelerator available in native Rust (`v2.1.0`) and C# .NET 4.8 (`v1.2.4`), featuring 1–128 dynamic sparse NTFS HTTP/HTTPS segments, 14-browser Manifest V3 Native Messaging capture (9 Chromium + 5 Firefox), lossless MP4/WebM/MKV muxer, BitTorrent/Magnet & Debrid unlocking, DNS-over-HTTPS / VPN kill-switch, LAN QR Remote Dashboard, CLI/headless daemon, and a 15-tool local JSON-RPC MCP server.
+2. **MASTER VPN PRO (`v1.4.0`)**
    - Repository: https://github.com/sshihabb007/MASTER-VPN-PRO
-   - Releases: https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest
-   - Stack & Specs: Multi-platform open-source VPN & privacy suite spanning Windows 10/11 Desktop, Chrome/Brave Manifest V3 Extension, and signed Android 8–14+ APK with 70+ relays.
+   - Specs: Multi-platform open-source VPN & privacy suite across Windows Desktop (C#), Chrome/Brave Manifest V3 Extension, and signed Android 8–14+ APK featuring a 250-ISO country catalog, 3D Cyber Shield dashboard, MS-SSTP/IKEv2/WireGuard/OpenVPN tunnels, SOCKS5 & loopback authenticated relay, split-tunneling, kill-switch watchdog, DPAPI vault, and SLSA build provenance attestations.
+3. **MediaMan (`v2.4.0`)**
+   - Repository: https://github.com/sshihabb007/MediaMan
+   - Specs: All-in-one Manifest V3 Chrome & Brave extension (zero runtime dependencies) uniting a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download button, 4K/4096px max-res recovery, PNG/JPG/WebP conversion, zero-dependency ZIP, Color Palette extraction, Deep Scan, Area Capture) with a zero-overhead HTML5 video & audio speed controller (`0.07x–16.00x`, Shadow DOM overlay, rate-fight arbiter) and RSA-4096 signed CRX3 auto-updates.
+4. **Driver+ (`v1.0.1`)**
+   - Repository: https://github.com/sshihabb007/DriverPlus
+   - Specs: Native 64-bit Windows 10/11 official WHQL driver updater (`432 KB` portable binary, zero telemetry) with 4-stage cryptographic verification (Microsoft HTTPS allowlist, SHA-1 CAB digest, WinVerifyTrust Authenticode, atomic `DiInstallDriverW`), 14 Game Runtimes & Event ID 1000 Crash DLL Doctor, Rescue Center backups, and Windows 11 HVCI auditor.
+5. **REA Enhanced (`v7.1.0` · Branch `enhanced007`)**
+   - Repository: https://github.com/sshihabb007/READ/tree/enhanced007
+   - Specs: Enhanced `rea-agents v7.1.0` reverse-engineering platform paired with the 69-Plugin Antigravity Companion Pack delivering 289 MCP tools, 231 CLI commands, 69 plugins, 535 skills, 283 specialist subagents, and 16 MCP servers.
+6. **GamesPark — MHS Arcade (30 Offline PWA Games)**
+   - Live Arcade: https://sshihabb007.github.io/GamesPark/ | Repository: https://github.com/sshihabb007/GamesPark
+   - Specs: Zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable games across 7 genres, mobile landscape play across 26 games, ergonomic phone Circle D-Pad with vibration toggle, 31 standalone installable PWAs (93 raster PNG icons, 31 scoped offline Service Workers), 4-layer Save Vault, and v2-signed offline Android APKs (`SuperMario-v1.0.0.apk`, `SpaceShootMath-v1.0.0.apk`).
 
-## 7. Complete Catalog of 11 Live Browser Web Tools
-All 11 utilities are free, signup-free, and hosted at `https://sshihabb007.github.io/tools/`:
-1. **Bangladesh Income Tax Calculator 2025–2026** — https://sshihabb007.github.io/tax-calculator/ (Source: https://github.com/sshihabb007/TAX-Calculator)
-   - NBR e-Return AY 2025–2026 progressive slabs (`3.5L–5.0L` exemption thresholds, `5%–25%` marginal rates), 1/3rd salary exemption cap (`4,50,000 BDT`), Schedule 5 investment rebate optimizer (`min(3% taxable, 15% investment, 10,00,000 BDT)`), IT-10BB lifestyle tracking, and wealth surcharge tiers.
-2. **Land Calculator Pro** — https://sshihabb007.github.io/land-calculator/
-   - 8-unit converter for Decimal (Shotangsho), Katha, Bigha (Standard 33-Decimal & Regional 52-Decimal), Acre, Hectare, Square Meter, Square Feet, and Square Links, plus Gunter's Chain survey area calculator and Bangladesh Land Terms Wiki (`RS Khatian`, `SA Khatian`, `Mouza`, `Bigha`).
-3. **Currency Converter Pro** — https://sshihabb007.github.io/currency-converter/
-   - Live exchange rate converter across 160+ world currencies with offline cached fallback.
-4. **Advanced Scientific Calculator** — https://sshihabb007.github.io/advanced-calculator/
-   - Self-hosted 64-digit BigNumber scientific calculator combining MathQuill v2 live LaTeX typesetting, exact rational fractions, and Nerdamer symbolic algebra & calculus (`d/dx`, symbolic integration, `solve()`).
-5. **QR Generator Pro** — https://sshihabb007.github.io/qr-generator/
-   - 14 payload types (URL, Wi-Fi, vCard, Email, SMS, Geo, etc.) with custom logos, gradients, eye styling, and raster PNG / vector SVG, PDF & EPS exports.
-6. **ScribeAI — Audio to Text** — https://sshihabb007.github.io/audio-to-text/
-   - Multi-engine AI audio transcriber for MP3, WAV, and M4A supporting 100% local on-device WebGPU/WASM Whisper transcription as well as optional BYO-key Google Gemini 2.5 Flash-Lite and Groq Whisper V3 Turbo engines.
-7. **Image & Audio Converter** — https://sshihabb007.github.io/compressor/
-   - Client-side HTML5 Canvas batch image compressor & format converter (PNG, JPG, WebP) alongside FFmpeg.wasm + WaveSurfer.js v7 video-to-audio extraction and trimming (MP4, MOV, WebM, TS to MP3, WAV, AAC, OGG).
-8. **PC Power Calculator Pro** — https://sshihabb007.github.io/power-calculator/ (Source: https://github.com/sshihabb007/PC-Power-Calculator)
-   - PC wattage estimator, UPS VA capacity advisor (650VA / 1200VA / 2000VA Online UPS), and Bangladesh 6-slab tiered (`5.26–14.61 BDT/kWh` + demand charge + 5% VAT) or global flat electricity bill calculator.
-9. **Age Calculator Pro** — https://sshihabb007.github.io/age-calculator/
-   - Exact chronological age breakdown in years, months, days, and total hours, next birthday countdown, generation classification, and zodiac insights.
-10. **BMI Calculator Pro** — https://sshihabb007.github.io/bmi-calculator/
-    - Interactive Metric & Imperial Body Mass Index gauge with WHO category classification and healthy ideal weight range.
-11. **Universal Downloader** — https://sshihabb007.github.io/universal-downloader/
-    - Ad-free stream extractor UI for online video and audio platforms with optional self-hosted Cloudflare Worker CORS bridge.
+## 7. Complete Catalog of 11 Free Browser Web Tools
+Hosted free and signup-free at https://sshihabb007.github.io/tools/ (supports live search via `?q=`):
+1. **Bangladesh Income Tax Calculator** — https://sshihabb007.github.io/tax-calculator/ ([Source](https://github.com/sshihabb007/TAX-Calculator)): NBR e-Return calculator supporting AY 2025–26 (FY 2024–25: 3.5L/4.0L/4.75L/5.0L thresholds, 5%–30% slabs, min(1/3, 4.5L) salary exemption) and AY 2026–27 (FY 2025–26 Finance Ordinance 2025: 3.75L/4.25L/5.0L/5.25L thresholds, 10%–30% slabs, min(1/3, 5.0L) salary exemption, flat 5,000 BDT / 1,000 BDT new-taxpayer min tax), investment rebate optimizer, IT-10BB, and surcharge.
+2. **Land Calculator Pro (Shotok / Shatak / Katha / Bigha)** — https://sshihabb007.github.io/land-calculator/: 8-unit Bangladesh land converter (`1 Shotok/Decimal = 435.6 Sq Ft`, `1 Katha = 720 Sq Ft`, `1 Standard Bigha = 20 Katha = 33 Decimal`), Gunter's Chain survey area tool, and crawlable Bangladesh Land Terms Wiki (`RS Khatian`, `SA Khatian`, `Mouza`, `Bigha`).
+3. **Currency Converter Pro** — https://sshihabb007.github.io/currency-converter/: Live FX across 160+ currencies via keyless `open.er-api.com` with 45-currency offline fallback and BDT pair reference table.
+4. **Advanced Scientific Calculator** — https://sshihabb007.github.io/advanced-calculator/: Self-hosted 64-digit BigNumber scientific calculator with MathQuill v2 LaTeX typesetting, exact rational fractions, and Nerdamer symbolic algebra/calculus (`d/dx`, integrals, `solve()`).
+5. **QR Generator Pro** — https://sshihabb007.github.io/qr-generator/: 14 payload types (URL, Wi-Fi, vCard, Email, SMS, Geo, Bitcoin, etc.), custom logos, gradients, and PNG/SVG/PDF/EPS export with ISO/IEC 18004 error-correction guide.
+6. **ScribeAI — Audio to Text** — https://sshihabb007.github.io/audio-to-text/: Multi-engine AI audio transcriber for MP3, WAV, and M4A featuring 100% local WebGPU/WASM Whisper transcription plus optional BYO-key Google Gemini 2.5 Flash-Lite and Groq Whisper V3 Turbo.
+7. **Image & Audio Converter** — https://sshihabb007.github.io/compressor/: Zero-upload browser workstation combining HTML5 Canvas batch image compression (PNG, JPG, WebP) with FFmpeg.wasm + WaveSurfer.js video-to-audio extraction and trimming (MP4, MOV, WebM, TS to MP3, WAV, AAC, OGG).
+8. **PC Power Calculator Pro** — https://sshihabb007.github.io/power-calculator/ ([Source](https://github.com/sshihabb007/PC-Power-Calculator)): Hardware TDP estimator, UPS VA capacity advisor, and Bangladesh 6-slab tiered (BPDB/DESCO/DPDC) or global flat electricity bill calculator.
+9. **Age Calculator Pro** — https://sshihabb007.github.io/age-calculator/: Exact chronological age in years, months, days, and total hours, next birthday countdown, generational cohort, and zodiac milestones.
+10. **BMI Calculator Pro** — https://sshihabb007.github.io/bmi-calculator/: Interactive Metric/Imperial BMI gauge with WHO and Asian-Pacific healthy weight reference classifications.
+11. **Universal Downloader** — https://sshihabb007.github.io/universal-downloader/: Ad-free stream extractor interface for online video and audio with optional self-hosted Cloudflare Worker CORS bridge.
 
-## 8. Complete Projects Archive (32 Projects)
-Full interactive specifications are published at https://sshihabb007.github.io/front/projects and include the 5 flagship open-source projects above (led by GamesPark 30-game PWA arcade), the 11 web utilities, client production platforms (`aielts.com.au`, `silversprig.com.au`, `beri.com.bd`, `mactechnology.com.au`, `hypex.co.uk`, `axing.uk`, `locusservices.com.au`, `themisfamilylawyers.com.au`), and open-source engineering repositories including:
-- `AgenticAI-OpenClaw` (https://github.com/sshihabb007/AgenticAI-OpenClaw) — Python / OpenClaw autonomous email, calendar, and multi-step workflow agent
-- `MHS-CRM` (https://github.com/sshihabb007/MHS-CRM) — Next.js / TypeScript / PostgreSQL / Prisma enterprise CRM modeled on Zoho CRM
-- `AI-CHATBOT-PROJECT` (https://github.com/sshihabb007/AI-CHATBOT-PROJECT) — Python / Rasa NLU / TensorFlow chatbot for WAI APAC Awards
-- `Pricevisible` (https://github.com/sshihabb007/Pricevisible) — PHP / MySQL catalog pricing comparison web application
+## 8. Additional Open-Source & Notable Repositories (33+ Total)
+Full archive at https://sshihabb007.github.io/front/projects including:
+- `AgenticAI-OpenClaw` (https://github.com/sshihabb007/AgenticAI-OpenClaw) — Python / OpenClaw autonomous email, calendar, and workflow orchestration agent
+- `MHS-CRM` (https://github.com/sshihabb007/MHS-CRM) — Zoho-class Next.js / TypeScript / PostgreSQL / Prisma enterprise CRM
+- `AI-CHATBOT-PROJECT` (https://github.com/sshihabb007/AI-CHATBOT-PROJECT) — Python / Rasa NLU / TensorFlow conversational AI for WAI APAC Awards
+- `Pricevisible` (https://github.com/sshihabb007/Pricevisible) — Lightweight PHP / MySQL catalog pricing visibility platform
 - `MODERN-ONLINE-DEVICE-SHOP` (https://github.com/sshihabb007/MODERN-ONLINE-DEVICE-SHOP) — Laravel / PHP / MySQL / Tailwind e-commerce platform
+- `Shihab-Site-Auditor-pro` (https://github.com/sshihabb007/Shihab-Site-Auditor-pro) — Client-side Technical SEO & DOM auditing tool
+- `Hospital-Management-System-by-Oracle-10G-and-PLSQL` (https://github.com/sshihabb007/Hospital-Management-System-by-Oracle-10G-and-PLSQL) — C# & Oracle PL/SQL hospital system
+
+## 9. Canonical Route Index (16 Public Pages)
+See https://sshihabb007.github.io/sitemap.xml (`lastmod`: `2026-12-21`).

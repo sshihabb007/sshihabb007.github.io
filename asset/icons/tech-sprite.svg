@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none">
+  <!-- Programming (9) -->
+  <symbol id="tech-js" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="8" fill="#F7DF1E"/>
+    <text x="27" y="29" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="16" fill="#1E293B">JS</text>
+  </symbol>
+  <symbol id="tech-ts" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="8" fill="#3178C6"/>
+    <text x="27" y="29" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">TS</text>
+  </symbol>
+  <symbol id="tech-py" viewBox="0 0 38 38">
+    <path d="M18.8 4C12.8 4 13.2 6.6 13.2 6.6V9.8H19.1V10.8H10.9C10.9 10.8 7 10.4 7 16.5C7 22.6 10.4 22.4 10.4 22.4H12.5V19.1C12.5 19.1 12.4 15.7 15.9 15.7H21.7C21.7 15.7 25 15.8 25 12.5V7.3C25 7.3 25.5 4 18.8 4ZM15.7 6C16.4 6 17 6.6 17 7.3C17 8 16.4 8.6 15.7 8.6C15 8.6 14.4 8 14.4 7.3C14.4 6.6 15 6 15.7 6Z" fill="#3776AB"/>
+    <path d="M19.2 34C25.2 34 24.8 31.4 24.8 31.4V28.2H18.9V27.2H27.1C27.1 27.2 31 27.6 31 21.5C31 15.4 27.6 15.6 27.6 15.6H25.5V18.9C25.5 18.9 25.6 22.3 22.1 22.3H16.3C16.3 22.3 13 22.2 13 25.5V30.7C13 30.7 12.5 34 19.2 34ZM22.3 32C21.6 32 21 31.4 21 30.7C21 30 21.6 29.4 22.3 29.4C23 29.4 23.6 30 23.6 30.7C23.6 31.4 23 32 22.3 32Z" fill="#FFD43B"/>
+  </symbol>
+  <symbol id="tech-cs" viewBox="0 0 38 38">
+    <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#68217A"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="14" fill="#FFFFFF">C#</text>
+  </symbol>
+  <symbol id="tech-rust" viewBox="0 0 38 38">
+    <circle cx="19" cy="19" r="15.5" fill="#1E293B" stroke="#DEA584" stroke-width="2.6" stroke-dasharray="4 2"/>
+    <circle cx="19" cy="19" r="11.5" fill="#DEA584"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="14" fill="#0F172A">Rs</text>
+  </symbol>
+  <symbol id="tech-php" viewBox="0 0 38 38">
+    <ellipse cx="19" cy="19" rx="17" ry="12" fill="#777BB4"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="12" fill="#FFFFFF">PHP</text>
+  </symbol>
+  <symbol id="tech-java" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#EA580C"/>
+    <path d="M14 25h11a3 3 0 0 0 0-6h-1v-4H13v7a3 3 0 0 0 1 3z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M16 11c0-2 2-2 2-4M21 11c0-2 2-2 2-4M12 29h14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tech-cpp" viewBox="0 0 38 38">
+    <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#00599C"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="12.5" fill="#FFFFFF">C++</text>
+  </symbol>
+  <symbol id="tech-c" viewBox="0 0 38 38">
+    <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#475569"/>
+    <text x="19" y="24.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="16" fill="#FFFFFF">C</text>
+  </symbol>
+
+  <!-- Web & Full-Stack (12) -->
+  <symbol id="tech-react" viewBox="0 0 38 38">
+    <g fill="none" stroke="#38BDF8" stroke-width="2.1">
+      <ellipse cx="19" cy="19" rx="15" ry="6"/>
+      <ellipse cx="19" cy="19" rx="15" ry="6" transform="rotate(60 19 19)"/>
+      <ellipse cx="19" cy="19" rx="15" ry="6" transform="rotate(120 19 19)"/>
+    </g>
+    <circle cx="19" cy="19" r="3" fill="#38BDF8"/>
+  </symbol>
+  <symbol id="tech-next" viewBox="0 0 38 38">
+    <circle cx="19" cy="19" r="16" fill="#0F172A" stroke="#94A3B8" stroke-width="1.5"/>
+    <path d="M13 26V12l13.5 17.5M25 12v10" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-node" viewBox="0 0 38 38">
+    <polygon points="19,2 34,10.5 34,27.5 19,36 4,27.5 4,10.5" fill="#16A34A"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="12" fill="#FFFFFF">JS</text>
+  </symbol>
+  <symbol id="tech-express" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="14" fill="#34D399">Ex</text>
+  </symbol>
+  <symbol id="tech-wp" viewBox="0 0 38 38">
+    <circle cx="19" cy="19" r="16" fill="#21759B"/>
+    <path d="M9 14l4.5 13 4.5-11 4.5 11L27 14" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-laravel" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#EF4444"/>
+    <path d="M11 10v16l10 3 6-4v-7l-6-3-4 2v-7z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-aspnet" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#512BD4"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="11.5" fill="#FFFFFF">.NET</text>
+  </symbol>
+  <symbol id="tech-html" viewBox="0 0 38 38">
+    <polygon points="6,4 32,4 29.5,31 19,35 8.5,31" fill="#E34F26"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="15" fill="#FFFFFF">5</text>
+  </symbol>
+  <symbol id="tech-css" viewBox="0 0 38 38">
+    <polygon points="6,4 32,4 29.5,31 19,35 8.5,31" fill="#1572B6"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="15" fill="#FFFFFF">3</text>
+  </symbol>
+  <symbol id="tech-tw" viewBox="0 0 38 38">
+    <path d="M19 10c-4.5 0-7.3 2.2-8.4 6.6 1.7-2.2 3.6-3 5.9-2.4 1.3.3 2.2 1.3 3.2 2.3 1.7 1.7 3.6 3.7 7.9 3.7 4.5 0 7.3-2.2 8.4-6.6-1.7 2.2-3.6 3-5.9 2.4-1.3-.3-2.2-1.3-3.2-2.3-1.7-1.7-3.6-3.7-7.9-3.7zM10.6 19.8c-4.5 0-7.3 2.2-8.4 6.6 1.7-2.2 3.6-3 5.9-2.4 1.3.3 2.2 1.3 3.2 2.3 1.7 1.7 3.6 3.7 7.9 3.7 4.5 0 7.3-2.2 8.4-6.6-1.7 2.2-3.6 3-5.9 2.4-1.3-.3-2.2-1.3-3.2-2.3-1.7-1.7-3.6-3.7-7.9-3.7z" fill="#06B6D4"/>
+  </symbol>
+  <symbol id="tech-bs" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#7952B3"/>
+    <text x="19" y="25" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18" fill="#FFFFFF">B</text>
+  </symbol>
+  <symbol id="tech-jq" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#0769AD"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="14" fill="#FFFFFF">jQ</text>
+  </symbol>
+
+  <!-- AI & Agents (7) -->
+  <symbol id="tech-gemini" viewBox="0 0 38 38">
+    <path d="M19 3C19 11.8 11.8 19 3 19c8.8 0 16 7.2 16 16 0-8.8 7.2-16 16-16-8.8 0-16-7.2-16-16z" fill="#A855F7"/>
+  </symbol>
+  <symbol id="tech-vertex" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#2563EB"/>
+    <polygon points="19,8 29,26 9,26" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle cx="19" cy="21" r="2.5" fill="#93C5FD"/>
+  </symbol>
+  <symbol id="tech-openclaw" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#DB2777"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF">OC</text>
+  </symbol>
+  <symbol id="tech-rasa" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#5A17EE"/>
+    <path d="M10 13h18v11h-6l-5 4v-4h-7z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-llm" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#DC2626"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="11.5" fill="#FFFFFF">LLM</text>
+  </symbol>
+  <symbol id="tech-prompt" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#059669"/>
+    <path d="M11 14l6 5-6 5M20 24h7" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-auto" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#D97706"/>
+    <polygon points="21,7 11,21 19,21 17,31 27,17 19,17" fill="#FFFFFF"/>
+  </symbol>
+
+  <!-- Databases & CRM (6) -->
+  <symbol id="tech-pg" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#336791"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF">PG</text>
+  </symbol>
+  <symbol id="tech-mysql" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#00758F"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="11.5" fill="#FFFFFF">SQL</text>
+  </symbol>
+  <symbol id="tech-oracle" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#C74634"/>
+    <rect x="8" y="13" width="22" height="12" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.8"/>
+  </symbol>
+  <symbol id="tech-mssql" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#B91C1C"/>
+    <ellipse cx="19" cy="12" rx="9" ry="3.5" fill="none" stroke="#FFFFFF" stroke-width="2.1"/>
+    <path d="M10 12v14c0 2 4 3.5 9 3.5s9-1.5 9-3.5V12M10 19c0 2 4 3.5 9 3.5s9-1.5 9-3.5" fill="none" stroke="#FFFFFF" stroke-width="2.1"/>
+  </symbol>
+  <symbol id="tech-mongo" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#15803D"/>
+    <path d="M19 7c5 5 6.5 10.5 6.5 14.5 0 4.5-3 7.5-6.5 9.5-3.5-2-6.5-5-6.5-9.5C12.5 17.5 14 12 19 7z" fill="#86EFAC"/>
+    <path d="M19 12v18" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tech-crm" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#2563EB"/>
+    <text x="19" y="23.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="11.5" fill="#FFFFFF">CRM</text>
+  </symbol>
+
+  <!-- Design & Media (6) -->
+  <symbol id="tech-ps" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#001E36" stroke="#31A8FF" stroke-width="2"/>
+    <text x="19" y="24.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="15" fill="#31A8FF">Ps</text>
+  </symbol>
+  <symbol id="tech-ai" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#330000" stroke="#FF9A00" stroke-width="2"/>
+    <text x="19" y="24.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="15" fill="#FF9A00">Ai</text>
+  </symbol>
+  <symbol id="tech-figma" viewBox="0 0 38 38">
+    <rect x="11" y="5" width="8" height="9" rx="4" fill="#F24E1E"/>
+    <rect x="19" y="5" width="8" height="9" rx="4" fill="#FF7262"/>
+    <rect x="11" y="14" width="8" height="9" rx="4" fill="#A259FF"/>
+    <circle cx="23" cy="18.5" r="4.5" fill="#1ABCFE"/>
+    <rect x="11" y="23" width="8" height="9" rx="4" fill="#0ACF83"/>
+  </symbol>
+  <symbol id="tech-canva" viewBox="0 0 38 38">
+    <circle cx="19" cy="19" r="16" fill="#00C4CC"/>
+    <text x="19" y="25" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="19" fill="#FFFFFF">C</text>
+  </symbol>
+  <symbol id="tech-capcut" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#0284C7"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF">CC</text>
+  </symbol>
+  <symbol id="tech-filmora" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#0D9488"/>
+    <polygon points="15,11 27,19 15,27" fill="#FFFFFF"/>
+  </symbol>
+
+  <!-- Tools & Security (6) -->
+  <symbol id="tech-git" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#24292E"/>
+    <circle cx="14" cy="12" r="2.6" fill="#FFFFFF"/>
+    <circle cx="14" cy="26" r="2.6" fill="#FFFFFF"/>
+    <circle cx="25" cy="18" r="2.6" fill="#A855F7"/>
+    <path d="M14 14.6v8.8M14 15c0 3 11 0 11 3" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tech-vscode" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#007ACC"/>
+    <path d="M26 9l-14 10 14 10V9zM12 19l-4-3v6l4-3z" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-sec" viewBox="0 0 38 38">
+    <path d="M19 4l13 5v9c0 8-5.5 13.5-13 16-7.5-2.5-13-8-13-16V9l13-5z" fill="#059669"/>
+    <path d="M14 19l3.5 3.5L25 15" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="tech-seo" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#D97706"/>
+    <circle cx="17" cy="17" r="6.5" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+    <path d="M22 22l6 6" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="tech-pm" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#7E22CE"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF">PM</text>
+  </symbol>
+  <symbol id="tech-dm" viewBox="0 0 38 38">
+    <rect x="2" y="2" width="34" height="34" rx="9" fill="#BE185D"/>
+    <text x="19" y="24" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="13.5" fill="#FFFFFF">DM</text>
+  </symbol>
+</svg>

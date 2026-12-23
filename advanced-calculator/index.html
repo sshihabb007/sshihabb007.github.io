@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Advanced Scientific Calculator Online | Algebra &amp; Calculus</title>
-    <meta name="description" content="Free 64-digit scientific calculator with MathQuill LaTeX input, exact fractions, and symbolic algebra &amp; calculus (d/dx, integrals) by Mehedi Hasan Shihab.">
+    <title>Advanced Scientific Calculator Online | Algebra &amp; CAS</title>
+    <meta name="description" content="Free 64-digit BigNumber scientific calculator with MathQuill LaTeX typesetting, exact fractions, and Nerdamer symbolic calculus (d/dx, integrals).">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/advanced-calculator/">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://sshihabb007.github.io/llms-full.txt">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Advanced Scientific Calculator Online | Algebra &amp; Calculus">
-    <meta property="og:description" content="Free 64-digit scientific calculator with MathQuill LaTeX input, exact fractions, and symbolic algebra &amp; calculus (d/dx, integrals) by Mehedi Hasan Shihab.">
+    <meta property="og:title" content="Advanced Scientific Calculator Online | Algebra &amp; CAS">
+    <meta property="og:description" content="Free 64-digit BigNumber scientific calculator with MathQuill LaTeX typesetting, exact fractions, and Nerdamer symbolic calculus (d/dx, integrals).">
     <meta property="og:url" content="https://sshihabb007.github.io/advanced-calculator/">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta property="og:image:width" content="1200">
@@ -26,8 +28,8 @@
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Advanced Scientific Calculator Online | Algebra &amp; Calculus">
-    <meta name="twitter:description" content="Free 64-digit scientific calculator with MathQuill LaTeX input, exact fractions, and symbolic algebra &amp; calculus (d/dx, integrals) by Mehedi Hasan Shihab.">
+    <meta name="twitter:title" content="Advanced Scientific Calculator Online | Algebra &amp; CAS">
+    <meta name="twitter:description" content="Free 64-digit BigNumber scientific calculator with MathQuill LaTeX typesetting, exact fractions, and Nerdamer symbolic calculus (d/dx, integrals).">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta name="twitter:image:alt" content="Advanced Scientific Calculator by Mehedi Hasan Shihab">
 
@@ -66,28 +68,29 @@
           "@id": "https://sshihabb007.github.io/#website",
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab",
-          "publisher": {
-            "@id": "https://sshihabb007.github.io/#person"
-          }
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
         },
         {
           "@type": "WebPage",
           "@id": "https://sshihabb007.github.io/advanced-calculator/#webpage",
           "url": "https://sshihabb007.github.io/advanced-calculator/",
-          "name": "Advanced Scientific Calculator Online | Algebra & Calculus",
+          "name": "Advanced Scientific Calculator Online | Algebra & CAS",
           "description": "Self-hosted 64-digit BigNumber scientific calculator with MathQuill v2 LaTeX input, exact rational fractions, and Nerdamer symbolic algebra & calculus.",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
+          "dateModified": "2026-12-21",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/advanced-calculator/#breadcrumb" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/advanced-calculator/#app" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
           },
-          "breadcrumb": {
-            "@id": "https://sshihabb007.github.io/advanced-calculator/#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://sshihabb007.github.io/advanced-calculator/#app"
-          },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".shihab_tool_guide_intro"]
+          }
         },
         {
           "@type": "WebApplication",
@@ -99,53 +102,78 @@
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
+          "featureList": [
+            "64-digit internal BigNumber floating-point precision powered by math.js",
+            "Live textbook LaTeX math typesetting via MathQuill v2 with full physical keyboard input",
+            "Symbolic derivatives (derive/diff), indefinite integrals (integrate), and algebraic equation solving (solve) via Nerdamer CAS",
+            "Instant DECIMAL and EXACT (FRACTION) output toggle plus RAD / DEG angle switch",
+            "100% self-hosted offline PWA with Store/Ans variable x memory"
+          ],
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/OnlineOnly"
           },
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
-          },
-          "author": {
-            "@id": "https://sshihabb007.github.io/#person"
-          },
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "author": { "@id": "https://sshihabb007.github.io/#person" },
           "image": "https://sshihabb007.github.io/asset/og-card.jpg",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "mainEntityOfPage": {
-            "@id": "https://sshihabb007.github.io/advanced-calculator/#webpage"
-          }
+          "dateModified": "2026-12-21",
+          "mainEntityOfPage": { "@id": "https://sshihabb007.github.io/advanced-calculator/#webpage" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sshihabb007.github.io/advanced-calculator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I compute symbolic derivatives and integrals in this calculator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open the Scientific pad or type directly with your keyboard: use derive(x^3 + 2*x, x) or diff(sin(x), x) for differentiation, integrate(3*x^2, x) for symbolic integration, and solve(x^2 - 9 = 0, x) for algebraic roots."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does this scientific calculator use 64-digit BigNumber precision?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard IEEE-754 JavaScript floats suffer from rounding errors like 0.1 + 0.2 = 0.30000000000000004. Evaluating expressions with 64-digit BigNumber arithmetic eliminates binary floating-point drift in engineering and physics calculations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I switch between Exact Fractions and Decimals or Radians and Degrees?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Click the DECIMAL pill at the top-left of the math display to toggle EXACT (FRACTION) ratio mode, and click the RAD pill at the top-right to switch trigonometry functions between Radians and Degrees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the Advanced Scientific Calculator work completely offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. MathQuill, math.js, and all four Nerdamer CAS modules are self-hosted locally with zero external computation APIs, so you can solve algebra and calculus problems offline."
+              }
+            }
+          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/advanced-calculator/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://sshihabb007.github.io/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tools",
-              "item": "https://sshihabb007.github.io/tools/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Advanced Scientific Calculator",
-              "item": "https://sshihabb007.github.io/advanced-calculator/"
-            }
-          ],
-          "@id": "https://sshihabb007.github.io/advanced-calculator/#breadcrumb"
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "Advanced Scientific Calculator", "item": "https://sshihabb007.github.io/advanced-calculator/" }
+          ]
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -160,48 +188,24 @@
 
     <!-- Global CSS -->
     <link rel="stylesheet" href="../css/style.css?v=3.0">
+    <link rel="stylesheet" href="../css/tools-tailwind.min.css?v=1.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     
     <!-- Vendor CSS -->
     <link rel="stylesheet" href="vendor/mathquill/mathquill.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
 
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false },
-            theme: {
-                extend: {
-                    colors: {
-                        dark: 'var(--bg-dark)',
-                        card: 'var(--bg-card)',
-                        hover: 'var(--bg-hover)',
-                        brd: 'var(--border-color)',
-                        primary: 'var(--primary-color)',
-                        txtmain: 'var(--text-main)',
-                        txtmuted: 'var(--text-muted)'
-                    },
-                    boxShadow: {
-                        'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.15)',
-                        'inset-glass': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.1)'
-                    }
-                }
-            }
-        }
-    </script>
-
-    <!-- Vendor Scripts -->
-    <script src="vendor/jquery.min.js"></script>
-    <script src="vendor/mathquill/mathquill.min.js"></script>
-    <script src="vendor/math.js"></script>
-    <script src="vendor/nerdamer/nerdamer.core.js"></script>
-    <script src="vendor/nerdamer/Algebra.js"></script>
-    <script src="vendor/nerdamer/Calculus.js"></script>
-    <script src="vendor/nerdamer/Solve.js"></script>
+    <!-- Vendor Scripts (strict ordered defer execution before script.js) -->
+    <script src="vendor/jquery.min.js" defer></script>
+    <script src="vendor/mathquill/mathquill.min.js" defer></script>
+    <script src="vendor/math.js" defer></script>
+    <script src="vendor/nerdamer/nerdamer.core.js" defer></script>
+    <script src="vendor/nerdamer/Algebra.js" defer></script>
+    <script src="vendor/nerdamer/Calculus.js" defer></script>
+    <script src="vendor/nerdamer/Solve.js" defer></script>
 
     <style>
-        /* Tool-specific overrides for adaptive UI */
         .glass-panel {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -215,7 +219,7 @@
             background: var(--bg-dark);
             border: 1px solid var(--border-color);
             color: var(--text-main);
-            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
             position: relative;
             overflow: hidden;
             border-radius: 0.75rem;
@@ -254,7 +258,6 @@
             color: var(--text-main);
         }
 
-        /* MathQuill Display Overrides */
         .mq-editable-field {
             border: none !important;
             box-shadow: none !important;
@@ -285,7 +288,6 @@
             50% { opacity: 0; }
         }
 
-        /* Custom Scrollbar for side palette */
         .custom-scroll::-webkit-scrollbar {
             width: 6px;
         }
@@ -319,31 +321,76 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
-    </div>
+    <a href="#main-content" class="shihab_skip_link">Skip to main content</a>
 
-    <main class="w-full max-w-7xl mx-auto flex-grow px-4 py-4 md:py-8 flex flex-col space-y-4 md:space-y-6">
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
+    </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
+
+    <main id="main-content" class="w-full max-w-7xl mx-auto flex-grow px-4 py-4 md:py-8 flex flex-col space-y-4 md:space-y-6">
         
         <!-- Header -->
-        <div class="text-center space-y-1 md:space-y-2 mb-2 md:mb-4" data-aos="fade-down">
+        <div class="text-center space-y-1 md:space-y-2 mb-2 md:mb-4">
             <h1 class="text-xl sm:text-2xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
                 Advanced Scientific Calculator
             </h1>
-            <p class="font-medium text-txtmuted hidden md:block">
-                High-precision computational engine developed by <a href="../" class="text-primary hover:underline font-semibold">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="text-primary hover:underline font-semibold">All Tools</a>
+            <p class="font-medium text-txtmuted text-xs sm:text-sm md:text-base">
+                High-precision 64-digit &amp; symbolic CAS engine developed by <a href="../" class="text-primary hover:underline font-semibold">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="text-primary hover:underline font-semibold">All Tools</a>
             </p>
         </div>
 
@@ -354,15 +401,15 @@
             <div class="w-full max-w-3xl flex flex-col space-y-6">
                 
                 <!-- Display Shell -->
-                <div class="glass-panel p-4 md:p-5 flex flex-col justify-end min-h-[110px] md:min-h-[130px] relative shadow-glass overflow-hidden" data-aos="zoom-in">
+                <div class="glass-panel p-4 md:p-5 flex flex-col justify-end min-h-[110px] md:min-h-[130px] relative shadow-glass overflow-hidden">
                     <!-- Format Toggle -->
                     <div class="absolute top-2.5 left-3 flex space-x-2 z-10">
-                        <button id="shihab_formatBtn" class="text-[10px] px-2.5 py-0.5 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition" title="Toggle Exact/Decimal Format">
+                        <button type="button" id="shihab_formatBtn" class="text-[10px] px-2.5 py-0.5 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition" title="Toggle Exact/Decimal Format">
                             DECIMAL
                         </button>
                     </div>
                     <div class="absolute top-2.5 right-3 flex space-x-2 z-10">
-                        <button id="shihab_degRadBtn" class="text-[10px] px-2.5 py-0.5 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition">
+                        <button type="button" id="shihab_degRadBtn" class="text-[10px] px-2.5 py-0.5 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition">
                             RAD
                         </button>
                     </div>
@@ -387,60 +434,60 @@
                         
                         <!-- Toggle Scientific Button -->
                         <div class="flex justify-end mb-3">
-                            <button id="shihab_toggleScientificBtn" class="text-[10px] md:text-xs px-3 py-1 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition flex items-center shadow-sm">
-                                <i id="shihab_scientificIcon" class="fas fa-chevron-down mr-1.5"></i> Scientific
+                            <button type="button" id="shihab_toggleScientificBtn" class="text-[10px] md:text-xs px-3 py-1 rounded-full border border-brd bg-hover text-txtmuted hover:text-primary hover:border-primary transition flex items-center shadow-sm">
+                                <i id="shihab_scientificIcon" class="fas fa-chevron-down mr-1.5" aria-hidden="true"></i> Scientific
                             </button>
                         </div>
 
                         <!-- Advanced Math Pad (Hidden by Default) -->
                         <div id="mehedi_advancedMathPad" class="hidden grid-cols-4 md:grid-cols-6 gap-2 mb-4 transition-all duration-300">
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="sin">sin</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="cos">cos</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="tan">tan</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="log">log</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="ln">ln</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="ans">Ans</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="sin">sin</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="cos">cos</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="tan">tan</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="log">log</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="ln">ln</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="ans">Ans</button>
 
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="pi">π</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="e">e</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="sqrt">√</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="^">x^y</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="!">x!</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="derive">d/dx</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="pi">π</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="e">e</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="sqrt">√</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="^">x^y</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="!">x!</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="derive">d/dx</button>
 
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="(">(</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd=")">)</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="%">%</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="x">x</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="y">y</button>
-                            <button class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="integrate">∫</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="(">(</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd=")">)</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="%">%</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm" data-cmd="x">x</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="y">y</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-2 text-sm hidden md:flex" data-cmd="integrate">∫</button>
                         </div>
 
                         <!-- Numeric Pad -->
                         <div class="grid grid-cols-4 gap-2 md:gap-3">
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 font-semibold" data-cmd="clear" style="color: #ef4444;">AC</button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4" data-cmd="backspace" aria-label="Backspace" style="color: #f59e0b;"><i class="fas fa-backspace"></i></button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 font-semibold text-sm" data-cmd="store">Store</button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="/">÷</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 font-semibold" data-cmd="clear" style="color: #ef4444;">AC</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4" data-cmd="backspace" aria-label="Backspace" style="color: #f59e0b;"><i class="fas fa-backspace" aria-hidden="true"></i></button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 font-semibold text-sm" data-cmd="store">Store</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="/">÷</button>
 
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="7">7</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="8">8</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="9">9</button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="*">×</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="7">7</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="8">8</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="9">9</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="*">×</button>
 
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="4">4</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="5">5</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="6">6</button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="-">−</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="4">4</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="5">5</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="6">6</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="-">−</button>
 
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="1">1</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="2">2</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="3">3</button>
-                            <button class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="+">+</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="1">1</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="2">2</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd="3">3</button>
+                            <button type="button" class="calc-btn calc-btn-secondary py-3 md:py-4 text-xl" data-cmd="+">+</button>
 
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold col-span-2" data-cmd="0">0</button>
-                            <button class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd=".">.</button>
-                            <button class="calc-btn calc-btn-primary py-3 md:py-4 text-2xl" data-cmd="=">=</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold col-span-2" data-cmd="0">0</button>
+                            <button type="button" class="calc-btn py-3 md:py-4 text-xl font-bold" data-cmd=".">.</button>
+                            <button type="button" class="calc-btn calc-btn-primary py-3 md:py-4 text-2xl" data-cmd="=">=</button>
                         </div>
                     </div>
 
@@ -448,12 +495,118 @@
             </div>
 
         </div>
-        
-        <!-- Mobile Subtitle (Bottom) -->
-        <div class="text-center mt-2 md:hidden">
-            <p class="font-medium text-txtmuted text-sm">
-                High-precision computational engine developed by <a href="../" class="text-primary hover:underline font-semibold">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="text-primary hover:underline font-semibold">All Tools</a>
-            </p>
+
+        <!-- Visible Editorial Guide -->
+        <div class="w-full max-w-5xl mx-auto pt-4">
+            <section class="shihab_tool_guide" aria-labelledby="calc_guide_heading">
+                <div class="shihab_tool_guide_meta">
+                    <span>Symbolic CAS &amp; High-Precision Math Reference</span>
+                    <span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span>
+                </div>
+                <h2 id="calc_guide_heading">Symbolic Algebra, Calculus &amp; 64-Digit Scientific Calculation Guide</h2>
+                <p class="shihab_tool_guide_intro">
+                    Built for university engineering, calculus coursework, and numerical verification, this self-hosted Advanced Scientific Calculator combines <strong>MathQuill v2 textbook LaTeX typesetting</strong>, <strong>64-digit BigNumber arithmetic (math.js)</strong>, exact rational fraction conversion, and <strong>Nerdamer Computer Algebra System (CAS)</strong> symbolic differentiation, integration, and equation solving—all executing 100% locally in your browser.
+                </p>
+
+                <h3>How to Evaluate Equations &amp; Symbolic Expressions</h3>
+                <ol>
+                    <li><strong>Type naturally or tap the keypad:</strong> Enter numbers, exponents (<code>^</code>), parentheses, and function names directly from a physical keyboard or open the collapsible <em>Scientific</em> panel.</li>
+                    <li><strong>Toggle Exact Fractions or Angle Mode:</strong> Switch between <code>DECIMAL</code> and <code>EXACT (FRACTION)</code> ratio output at top-left, or flip trigonometry between <code>RAD</code> and <code>DEG</code> at top-right.</li>
+                    <li><strong>Store intermediate answers:</strong> Press <code>Store</code> to bind your last computed result to variable <code>x</code>, or insert <code>Ans</code> to chain multi-step formulas cleanly.</li>
+                    <li><strong>Run symbolic calculus:</strong> Type <code>derive(expr, x)</code>, <code>integrate(expr, x)</code>, or <code>solve(eq, x)</code> for instant symbolic results.</li>
+                </ol>
+
+                <h3>Symbolic CAS &amp; Scientific Function Syntax Reference</h3>
+                <div class="shihab_table_wrap">
+                    <table class="shihab_guide_table">
+                        <thead>
+                            <tr>
+                                <th>Operation</th>
+                                <th>Syntax Example</th>
+                                <th>Output Behavior</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Derivative (d/dx)</strong></td>
+                                <td><code>derive(x^3 + 2*x, x)</code> or <code>diff(sin(x), x)</code></td>
+                                <td>Returns symbolic derivative (<code>3*x^2+2</code>, <code>cos(x)</code>)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Indefinite Integral (∫)</strong></td>
+                                <td><code>integrate(3*x^2, x)</code></td>
+                                <td>Returns symbolic antiderivative (<code>x^3</code>)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Algebraic Equation Solver</strong></td>
+                                <td><code>solve(x^2 - 9 = 0, x)</code></td>
+                                <td>Returns solution set (<code>[-3, 3]</code>)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Exact Rational Fractions</strong></td>
+                                <td>Toggle <code>EXACT (FRACTION)</code> → <code>1/3 + 1/6</code></td>
+                                <td>Displays simplified exact ratio (<code>1/2</code>)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Trigonometry &amp; Logs</strong></td>
+                                <td><code>sin(30)</code> in DEG · <code>log(1000)</code> · <code>ln(e^2)</code></td>
+                                <td>Zero-snapped exact trig, base-10 log, natural log</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Memory Variables</strong></td>
+                                <td><code>Store</code> → <code>2*x + Ans</code></td>
+                                <td>Persists 64-digit BigNumber values in <code>x</code> &amp; <code>Ans</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Frequently Asked Questions</h3>
+                <div class="shihab_faq_list">
+                    <details open>
+                        <summary>How do I compute symbolic derivatives and integrals in this calculator?</summary>
+                        <p>Open the Scientific pad or type directly with your keyboard: use derive(x^3 + 2*x, x) or diff(sin(x), x) for differentiation, integrate(3*x^2, x) for symbolic integration, and solve(x^2 - 9 = 0, x) for algebraic roots.</p>
+                    </details>
+                    <details>
+                        <summary>Why does this scientific calculator use 64-digit BigNumber precision?</summary>
+                        <p>Standard IEEE-754 JavaScript floats suffer from rounding errors like 0.1 + 0.2 = 0.30000000000000004. Evaluating expressions with 64-digit BigNumber arithmetic eliminates binary floating-point drift in engineering and physics calculations.</p>
+                    </details>
+                    <details>
+                        <summary>How do I switch between Exact Fractions and Decimals or Radians and Degrees?</summary>
+                        <p>Click the DECIMAL pill at the top-left of the math display to toggle EXACT (FRACTION) ratio mode, and click the RAD pill at the top-right to switch trigonometry functions between Radians and Degrees.</p>
+                    </details>
+                    <details>
+                        <summary>Does the Advanced Scientific Calculator work completely offline?</summary>
+                        <p>Yes. MathQuill, math.js, and all four Nerdamer CAS modules are self-hosted locally with zero external computation APIs, so you can solve algebra and calculus problems offline.</p>
+                    </details>
+                </div>
+
+                <h3>Related Free Engineering &amp; Utility Tools</h3>
+                <div class="shihab_related_tools">
+                    <a href="../power-calculator/">PC Power &amp; Electricity Bill Calculator</a>
+                    <a href="../bmi-calculator/">BMI Calculator (WHO &amp; Asian Scale)</a>
+                    <a href="../age-calculator/">Exact Chronological Age Calculator</a>
+                    <a href="../tools/">Browse All 17 Free Tools</a>
+                </div>
+            </section>
+
+            <!-- @component:tool-cta:start slug="advanced-calculator" -->
+<aside class="shihab_tool_cta" data-tool-cta="advanced-calculator" aria-label="Custom software engineering services">
+    <div class="shihab_tool_cta_content">
+        <span class="shihab_tool_cta_eyebrow">Need a Custom Web App, AI Tool, or Automation?</span>
+        <h2 class="shihab_tool_cta_heading">Need an Interactive EdTech Tool, STEM Simulator, or Custom Platform?</h2>
+        <p class="shihab_tool_cta_body">I build production learning platforms, interactive math/engineering apps, and AI tutoring systems (like aielts.com.au) with clean performance and accessibility.</p>
+    </div>
+    <div class="shihab_tool_cta_actions">
+        <a href="../front/contact?service=custom-web-apps&from=advanced-calculator" class="shihab_tool_cta_btn shihab_tool_cta_btn--primary" data-tool-cta="advanced-calculator" data-cta-kind="primary">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Start a Project
+        </a>
+        <a href="../#services" class="shihab_tool_cta_btn shihab_tool_cta_btn--outline" data-tool-cta="advanced-calculator" data-cta-kind="secondary">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> View Portfolio
+        </a>
+    </div>
+</aside>
+            <!-- @component:tool-cta:end -->
         </div>
     </main>
 
@@ -462,30 +615,45 @@
     <div class="cursor-outline" aria-hidden="true"></div>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
-    <!-- PWA Registration & Navigation Loaders -->
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=2.9"></script>
-    <script src="../js/shihab-security.js"></script>
+    <!-- PWA Registration & Navigation Loaders (strictly deferred in dependency order) -->
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('../sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
             });
         }
     </script>
     
-    <!-- Calculator Logic -->
-    <script src="script.js"></script>
+    <!-- Calculator Logic (executes after deferred jQuery, MathQuill, math.js & Nerdamer) -->
+    <script src="script.js" defer></script>
 </body>
 </html>

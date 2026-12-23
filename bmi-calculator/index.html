@@ -4,29 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMI Calculator Online | Body Mass Index &amp; Ideal Weight</title>
+    <title>BMI Calculator Online | WHO &amp; Asian Body Mass Index</title>
     <meta name="description"
-        content="Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units. Free private tool by Mehedi Hasan Shihab.">
+        content="Check Body Mass Index (BMI), ideal healthy weight range, and WHO vs South Asian risk thresholds in metric or imperial units. Private offline tool.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/bmi-calculator/">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://sshihabb007.github.io/llms-full.txt">
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="BMI Calculator Online | Body Mass Index &amp; Ideal Weight">
+    <meta property="og:title" content="BMI Calculator Online | WHO &amp; Asian Body Mass Index">
     <meta property="og:description"
-        content="Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units. Free private tool by Mehedi Hasan Shihab.">
+        content="Check Body Mass Index (BMI), ideal healthy weight range, and WHO vs South Asian risk thresholds in metric or imperial units. Private offline tool.">
     <meta property="og:url" content="https://sshihabb007.github.io/bmi-calculator/">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="BMI Calculator Pro Online by Mehedi Hasan Shihab">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="BMI Calculator Online | Body Mass Index &amp; Ideal Weight">
+    <meta name="twitter:title" content="BMI Calculator Online | WHO &amp; Asian Body Mass Index">
     <meta name="twitter:description"
-        content="Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units. Free private tool by Mehedi Hasan Shihab.">
+        content="Check Body Mass Index (BMI), ideal healthy weight range, and WHO vs South Asian risk thresholds in metric or imperial units. Private offline tool.">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta name="twitter:image:alt" content="BMI Calculator Pro Online by Mehedi Hasan Shihab">
 
@@ -64,86 +68,112 @@
           "@id": "https://sshihabb007.github.io/#website",
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab",
-          "publisher": {
-            "@id": "https://sshihabb007.github.io/#person"
-          }
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
         },
         {
           "@type": "WebPage",
           "@id": "https://sshihabb007.github.io/bmi-calculator/#webpage",
           "url": "https://sshihabb007.github.io/bmi-calculator/",
-          "name": "BMI Calculator Online | Body Mass Index & Ideal Weight",
-          "description": "Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units.",
+          "name": "BMI Calculator Online | WHO & Asian Body Mass Index",
+          "description": "Check your Body Mass Index (BMI), healthy weight range, and WHO vs South Asian classification thresholds in metric or imperial units.",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
+          "dateModified": "2026-12-21",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/bmi-calculator/#app" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
           },
-          "breadcrumb": {
-            "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://sshihabb007.github.io/bmi-calculator/#app"
-          },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".shihab_tool_guide_intro"]
+          }
         },
         {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/bmi-calculator/#app",
           "name": "BMI Calculator Pro",
           "url": "https://sshihabb007.github.io/bmi-calculator/",
-          "description": "Check your Body Mass Index (BMI), healthy weight range, and body category instantly in metric or imperial units.",
+          "description": "Interactive Body Mass Index calculator supporting metric (kg + cm or ft/in) and imperial units with visual 4-zone gauge, ideal weight range, and private history log.",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
+          "featureList": [
+            "Metric (kg + cm or ft/in) and Imperial (lbs + ft/in) instant BMI computation",
+            "Animated 4-zone visual BMI needle gauge (Underweight, Healthy, Overweight, Obese)",
+            "Height-matched ideal weight range and actionable gain/lose weight delta",
+            "WHO Global and South Asian / Asian-Pacific BMI risk threshold reference table",
+            "Private browser localStorage 5-entry progress log and 1-click Copy Stats"
+          ],
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/OnlineOnly"
           },
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
-          },
-          "author": {
-            "@id": "https://sshihabb007.github.io/#person"
-          },
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "author": { "@id": "https://sshihabb007.github.io/#person" },
           "image": "https://sshihabb007.github.io/asset/og-card.jpg",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "mainEntityOfPage": {
-            "@id": "https://sshihabb007.github.io/bmi-calculator/#webpage"
-          }
+          "dateModified": "2026-12-21",
+          "mainEntityOfPage": { "@id": "https://sshihabb007.github.io/bmi-calculator/#webpage" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sshihabb007.github.io/bmi-calculator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the exact formula to calculate Body Mass Index (BMI)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In metric units, BMI = weight (kg) ÷ height (m)². In imperial units, BMI = 703 × weight (lbs) ÷ height (inches)². For example, a person weighing 70 kg at 1.75 m tall has a BMI of 70 ÷ (1.75 × 1.75) = 22.9."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why are Asian and South Asian BMI cutoffs lower than standard WHO thresholds?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Clinical studies reviewed by the WHO Western Pacific & South Asian consensus show Asian adults carry higher visceral body fat at lower BMI values, raising type-2 diabetes and cardiovascular risk earlier. Under the Asian-Pacific scale, 18.5-22.9 is healthy, 23.0-24.9 is overweight, and 25.0+ is obese."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I enter my weight in kilograms and height in feet and inches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. In Metric mode, click the CM / FT & IN selector above the Height input to mix kilograms with feet and inches—the most common combination used in Bangladesh, India, and the UK."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does BMI measure body fat percentage or muscle mass directly?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. BMI is a fast population screening index based solely on height and mass. Athletes with dense lean muscle may show an elevated BMI despite low body fat, so pair BMI with waist-to-height ratio or medical advice for clinical decisions."
+              }
+            }
+          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://sshihabb007.github.io/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tools",
-              "item": "https://sshihabb007.github.io/tools/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "BMI Calculator Pro",
-              "item": "https://sshihabb007.github.io/bmi-calculator/"
-            }
-          ],
-          "@id": "https://sshihabb007.github.io/bmi-calculator/#breadcrumb"
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "BMI Calculator Pro", "item": "https://sshihabb007.github.io/bmi-calculator/" }
+          ]
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -156,14 +186,10 @@
     }
     </script>
     <link rel="stylesheet" href="../css/style.css?v=3.0">
+    <link rel="stylesheet" href="../css/tools-tailwind.min.css?v=1.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false }
-        }
-    </script>
 
     <style>
         .sshihabb007-glass {
@@ -175,12 +201,11 @@
             color: var(--text-main) !important;
             background-color: var(--bg-dark) !important;
             border: 1px solid var(--border-color) !important;
-            transition: all 0.3s ease;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
         .mehedi-input:focus {
             border-color: #6366f1 !important;
-            /* Indigo 500 */
             box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
             outline: none;
         }
@@ -206,7 +231,6 @@
             transition: left 0.5s cubic-bezier(0.4, 0, 0.2, 1);
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
             left: 0%;
-            /* Default */
         }
 
         .shihab-needle::after {
@@ -220,7 +244,6 @@
             border-top: 6px solid var(--text-main);
         }
 
-        /* History Items */
         .sshihabb007-history-item {
             display: flex;
             justify-content: space-between;
@@ -246,30 +269,74 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Navbar -->
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
-    </div>
+    <a href="#main-content" class="shihab_skip_link">Skip to main content</a>
 
-    <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-12">
+    <!-- Navbar -->
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
+    </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
+
+    <main id="main-content" class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-12">
         <div class="text-center mb-12">
             <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2 sm:mb-3" style="color: var(--text-main);">
                 BMI Calculator <span class="text-indigo-500">Pro</span>
             </h1>
-            <p style="color: var(--text-muted);" class="font-medium text-lg mb-1">Calculate your Body Mass Index
-                interactively.</p>
+            <p style="color: var(--text-muted);" class="font-medium text-lg mb-1">Calculate your Body Mass Index interactively with WHO &amp; Asian thresholds.</p>
             <p style="color: var(--text-muted);" class="text-sm">Developed by <a href="../"
                     class="font-bold hover:underline" style="color: var(--primary-color);">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="font-bold hover:underline" style="color: var(--primary-color);">All Tools</a></p>
         </div>
@@ -279,15 +346,15 @@
             <div class="sshihabb007-glass p-5 sm:p-8 rounded-3xl shadow-xl flex flex-col justify-between">
                 <div>
                     <h2 class="text-xl font-bold mb-6 flex items-center gap-2" style="color: var(--text-main);">
-                        <i class="fas fa-sliders-h text-indigo-500"></i> Parameters
+                        <i class="fas fa-sliders-h text-indigo-500" aria-hidden="true"></i> Parameters
                     </h2>
 
                     <!-- Unit Toggle -->
                     <div class="flex gap-2 mb-8 bg-[var(--bg-hover)] p-1 rounded-xl border"
                         style="border-color: var(--border-color);">
-                        <button id="mehedi_btnMetric"
+                        <button type="button" id="mehedi_btnMetric"
                             class="flex-1 py-2.5 rounded-lg bg-indigo-600 text-white font-bold shadow-md transition-all">Metric</button>
-                        <button id="mehedi_btnImperial"
+                        <button type="button" id="mehedi_btnImperial"
                             class="flex-1 py-2.5 rounded-lg text-gray-400 font-bold hover:text-gray-200 transition-all">Imperial</button>
                     </div>
 
@@ -307,7 +374,7 @@
                                 <select id="shihab_metricHeightUnit" aria-label="Height Unit"
                                     class="bg-transparent text-indigo-500 font-bold outline-none cursor-pointer text-xs focus:ring-0">
                                     <option value="cm">CM</option>
-                                    <option value="ft">FT & IN</option>
+                                    <option value="ft">FT &amp; IN</option>
                                 </select>
                             </label>
                             <input type="number" id="mehedi_heightCm" placeholder="e.g. 175"
@@ -347,9 +414,9 @@
                 </div>
 
                 <div class="mt-8 pt-6 border-t" style="border-color: var(--border-color);">
-                    <button id="sshihabb007_saveBtn"
+                    <button type="button" id="sshihabb007_saveBtn"
                         class="w-full bg-[var(--bg-hover)] border border-[var(--border-color)] text-[var(--text-main)] hover:border-[var(--primary-color)] py-3 rounded-xl font-bold transition-colors flex items-center justify-center gap-2">
-                        <i class="fas fa-bookmark text-indigo-400"></i> Save Result to History
+                        <i class="fas fa-bookmark text-indigo-400" aria-hidden="true"></i> Save Result to History
                     </button>
                 </div>
             </div>
@@ -361,10 +428,10 @@
                     class="sshihabb007-glass p-5 sm:p-8 rounded-3xl shadow-xl flex flex-col justify-center items-center text-center relative overflow-hidden h-full">
                     <div class="absolute top-0 left-0 w-full h-2 bg-gray-500 opacity-20" id="shihab_statusTopBar"></div>
 
-                    <button id="shihab_copyBmiBtn"
+                    <button type="button" id="shihab_copyBmiBtn"
                         class="absolute top-6 right-6 bg-[var(--bg-hover)] border border-[var(--border-color)] text-[var(--text-main)] hover:border-[var(--primary-color)] rounded-lg px-3 py-1.5 text-xs font-bold backdrop-blur-sm transition-colors shadow flex items-center gap-1.5 z-10"
                         title="Copy BMI Stats">
-                        <i class="fas fa-copy"></i> Copy Stats
+                        <i class="fas fa-copy" aria-hidden="true"></i> Copy Stats
                     </button>
 
                     <h2 class="text-sm font-bold uppercase tracking-widest mb-4 mt-2" style="color: var(--text-muted);">
@@ -397,7 +464,7 @@
                 <div class="sshihabb007-glass p-6 rounded-3xl shadow-xl hidden" id="mehedi_insightsCard">
                     <h3 class="font-bold uppercase tracking-widest text-xs mb-4 flex items-center gap-2"
                         style="color: var(--text-muted);">
-                        <i class="fas fa-lightbulb text-yellow-400"></i> Health Insights
+                        <i class="fas fa-lightbulb text-yellow-400" aria-hidden="true"></i> Health Insights
                     </h3>
                     <div class="space-y-4 text-sm font-medium" style="color: var(--text-main);">
                         <div
@@ -421,37 +488,158 @@
             <div class="p-6 border-b flex justify-between items-center" style="border-color: var(--border-color);">
                 <h3 class="font-bold uppercase tracking-widest text-sm flex items-center gap-2"
                     style="color: var(--text-muted);">
-                    <i class="fas fa-history text-indigo-500"></i> Recent Checks
+                    <i class="fas fa-history text-indigo-500" aria-hidden="true"></i> Recent Checks
                 </h3>
-                <button id="mehedi_clearHistoryBtn"
+                <button type="button" id="mehedi_clearHistoryBtn"
                     class="text-xs text-red-400 hover:text-red-300 font-bold transition-colors">Clear All</button>
             </div>
-            <div id="sshihabb007_historyList" class="flex flex-col">
-                <!-- Items injected via JS -->
-            </div>
+            <div id="sshihabb007_historyList" class="flex flex-col"></div>
+        </div>
+
+        <!-- Visible Editorial Guide -->
+        <div class="max-w-5xl mx-auto w-full mt-10">
+            <section class="shihab_tool_guide" aria-labelledby="bmi_guide_heading">
+                <div class="shihab_tool_guide_meta">
+                    <span>Body Mass Index Clinical Reference</span>
+                    <span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span>
+                </div>
+                <h2 id="bmi_guide_heading">Understanding Your BMI Score: WHO Global vs. South Asian Classification</h2>
+                <p class="shihab_tool_guide_intro">
+                    Body Mass Index (BMI) is a widely adopted health screening ratio comparing body mass against squared height (<code>kg ÷ m²</code> or <code>703 × lbs ÷ in²</code>). BMI Calculator Pro computes your score locally in Metric (including hybrid <code>kg</code> + <code>ft/in</code>) or Imperial units, visualizes where you sit on the 4-zone scale, and provides your height-adjusted healthy weight range without sending health data to any server.
+                </p>
+
+                <h3>How to Check Your BMI &amp; Track Progress</h3>
+                <ol>
+                    <li><strong>Pick your preferred measurement mode:</strong> Choose <em>Metric</em> for kilograms with either centimeters or feet/inches, or switch to <em>Imperial</em> for pounds and feet/inches.</li>
+                    <li><strong>Enter weight and height:</strong> Your BMI score, color-coded needle position, ideal weight range, and exact gain/lose weight target calculate automatically as you type.</li>
+                    <li><strong>Save or copy privately:</strong> Click <em>Save Result to History</em> to log up to 5 snapshots inside your browser’s <code>localStorage</code>, or copy formatted stats in one click.</li>
+                </ol>
+
+                <h3>WHO Global vs. South Asian / Asian-Pacific BMI Categories</h3>
+                <div class="shihab_table_wrap">
+                    <table class="shihab_guide_table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>WHO Global Cutoff (kg/m²)</th>
+                                <th>South Asian / Asian-Pacific Cutoff (kg/m²)</th>
+                                <th>Health Risk Guidance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Underweight</strong></td>
+                                <td>&lt; 18.5</td>
+                                <td>&lt; 18.5</td>
+                                <td>Evaluate nutrition, caloric intake &amp; micronutrient status</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Healthy / Normal</strong></td>
+                                <td>18.5 – 24.9</td>
+                                <td>18.5 – 22.9</td>
+                                <td>Lowest baseline cardiometabolic risk range</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Overweight (At Risk)</strong></td>
+                                <td>25.0 – 29.9</td>
+                                <td>23.0 – 24.9</td>
+                                <td>Increased metabolic risk; prioritize activity &amp; balanced diet</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Obese Class I+</strong></td>
+                                <td>≥ 30.0</td>
+                                <td>≥ 25.0</td>
+                                <td>Elevated diabetes &amp; cardiovascular risk; consult clinician</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Frequently Asked Questions</h3>
+                <div class="shihab_faq_list">
+                    <details open>
+                        <summary>What is the exact formula to calculate Body Mass Index (BMI)?</summary>
+                        <p>In metric units, BMI = weight (kg) ÷ height (m)². In imperial units, BMI = 703 × weight (lbs) ÷ height (inches)². For example, a person weighing 70 kg at 1.75 m tall has a BMI of 70 ÷ (1.75 × 1.75) = 22.9.</p>
+                    </details>
+                    <details>
+                        <summary>Why are Asian and South Asian BMI cutoffs lower than standard WHO thresholds?</summary>
+                        <p>Clinical studies reviewed by the WHO Western Pacific &amp; South Asian consensus show Asian adults carry higher visceral body fat at lower BMI values, raising type-2 diabetes and cardiovascular risk earlier. Under the Asian-Pacific scale, 18.5-22.9 is healthy, 23.0-24.9 is overweight, and 25.0+ is obese.</p>
+                    </details>
+                    <details>
+                        <summary>Can I enter my weight in kilograms and height in feet and inches?</summary>
+                        <p>Yes. In Metric mode, click the CM / FT &amp; IN selector above the Height input to mix kilograms with feet and inches—the most common combination used in Bangladesh, India, and the UK.</p>
+                    </details>
+                    <details>
+                        <summary>Does BMI measure body fat percentage or muscle mass directly?</summary>
+                        <p>No. BMI is a fast population screening index based solely on height and mass. Athletes with dense lean muscle may show an elevated BMI despite low body fat, so pair BMI with waist-to-height ratio or medical advice for clinical decisions.</p>
+                    </details>
+                </div>
+
+                <h3>Related Free Health &amp; Everyday Calculators</h3>
+                <div class="shihab_related_tools">
+                    <a href="../age-calculator/">Exact Chronological Age Calculator</a>
+                    <a href="../advanced-calculator/">Advanced Scientific &amp; CAS Calculator</a>
+                    <a href="../power-calculator/">PC Power &amp; Electricity Bill Calculator</a>
+                    <a href="../tools/">Browse All 17 Free Tools</a>
+                </div>
+            </section>
+
+            <!-- @component:tool-cta:start slug="bmi-calculator" -->
+<aside class="shihab_tool_cta" data-tool-cta="bmi-calculator" aria-label="Custom software engineering services">
+    <div class="shihab_tool_cta_content">
+        <span class="shihab_tool_cta_eyebrow">Need a Custom Web App, AI Tool, or Automation?</span>
+        <h2 class="shihab_tool_cta_heading">Building a Healthcare, Aged-Care, or Clinic Website with Interactive Tools?</h2>
+        <p class="shihab_tool_cta_body">With live production experience on Australian aged-care platforms (silversprig.com.au), I build accessible healthcare sites, intake workflows, and interactive patient tools.</p>
+    </div>
+    <div class="shihab_tool_cta_actions">
+        <a href="../front/contact?service=custom-web-apps&from=bmi-calculator" class="shihab_tool_cta_btn shihab_tool_cta_btn--primary" data-tool-cta="bmi-calculator" data-cta-kind="primary">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Start a Project
+        </a>
+        <a href="../#services" class="shihab_tool_cta_btn shihab_tool_cta_btn--outline" data-tool-cta="bmi-calculator" data-cta-kind="secondary">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> View Portfolio
+        </a>
+    </div>
+</aside>
+            <!-- @component:tool-cta:end -->
         </div>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
     <!-- Custom Cursor -->
     <div class="cursor-dot" aria-hidden="true"></div>
     <div class="cursor-outline" aria-hidden="true"></div>
 
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=2.9"></script>
-    <script src="../js/shihab-security.js"></script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
 
     <script>
-        // DOM Elements
         const mehedi_btnMetric = document.getElementById('mehedi_btnMetric');
         const mehedi_btnImperial = document.getElementById('mehedi_btnImperial');
         const shihab_metricInputs = document.getElementById('shihab_metricInputs');
@@ -493,7 +681,6 @@
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#39;');
 
-        // Toggle Modes
         mehedi_btnMetric.addEventListener('click', () => {
             shihab_currentMode = 'metric';
             mehedi_btnMetric.className = "flex-1 py-2.5 rounded-lg bg-indigo-600 text-white font-bold shadow-md transition-all";
@@ -512,7 +699,6 @@
             shihab_calculateBMI();
         });
 
-        // Height Unit Toggle in Metric
         shihab_metricHeightUnit.addEventListener('change', (e) => {
             if (e.target.value === 'cm') {
                 mehedi_heightCm.classList.remove('hidden');
@@ -524,28 +710,21 @@
             shihab_calculateBMI();
         });
 
-        // Input Listeners
         [mehedi_weightKg, mehedi_heightCm, mehedi_metricHeightFt, mehedi_metricHeightIn, mehedi_weightLbs, mehedi_heightFt, mehedi_heightIn].forEach(input => {
             input.addEventListener('input', shihab_calculateBMI);
         });
 
-        // Copy Feature
         const shihab_copyBmiBtn = document.getElementById('shihab_copyBmiBtn');
         shihab_copyBmiBtn.addEventListener('click', () => {
             if (!mehedi_lastCalculatedBmi) return;
-
             const copyText = `My BMI Stats:\nBMI: ${mehedi_lastCalculatedBmi}\nStatus: ${shihab_bmiStatus.innerText}\nIdeal Weight: ${shihab_idealWeight.innerText}\nAction Plan: ${sshihabb007_actionPlan.innerText}`;
-
             navigator.clipboard.writeText(copyText).then(() => {
                 const originalHtml = shihab_copyBmiBtn.innerHTML;
-                shihab_copyBmiBtn.innerHTML = '<i class="fas fa-check text-green-400"></i> Copied!';
-                setTimeout(() => {
-                    shihab_copyBmiBtn.innerHTML = originalHtml;
-                }, 2000);
+                shihab_copyBmiBtn.innerHTML = '<i class="fas fa-check text-green-400" aria-hidden="true"></i> Copied!';
+                setTimeout(() => { shihab_copyBmiBtn.innerHTML = originalHtml; }, 2000);
             });
         });
 
-        // Calculation Logic
         function shihab_calculateBMI() {
             let bmi = 0;
             let weight = 0;
@@ -556,13 +735,12 @@
                 weight = parseFloat(mehedi_weightKg.value);
                 const metricUnit = shihab_metricHeightUnit.value;
                 if (metricUnit === 'cm') {
-                    height = parseFloat(mehedi_heightCm.value) / 100; // to meters
+                    height = parseFloat(mehedi_heightCm.value) / 100;
                 } else {
                     let ft = parseFloat(mehedi_metricHeightFt.value) || 0;
                     let inc = parseFloat(mehedi_metricHeightIn.value) || 0;
-                    height = ((ft * 12) + inc) * 0.0254; // to meters
+                    height = ((ft * 12) + inc) * 0.0254;
                 }
-
                 if (weight > 0 && height > 0) {
                     bmi = weight / (height * height);
                     sshihabb007_lastWeightStr = `${weight} kg`;
@@ -571,7 +749,7 @@
                 weight = parseFloat(mehedi_weightLbs.value);
                 let ft = parseFloat(mehedi_heightFt.value) || 0;
                 let inc = parseFloat(mehedi_heightIn.value) || 0;
-                height = (ft * 12) + inc; // in inches
+                height = (ft * 12) + inc;
                 if (weight > 0 && height > 0) {
                     bmi = 703 * (weight / (height * height));
                     sshihabb007_lastWeightStr = `${weight} lbs`;
@@ -592,13 +770,11 @@
             mehedi_bmiValue.innerText = bmi.toFixed(1);
             mehedi_insightsCard.classList.remove('hidden');
 
-            // Color Logic
             let statusText = "";
             let colorClass = "";
             let borderColor = "";
-            let percentage = 0; // 0 to 100 for gauge
+            let percentage = 0;
 
-            // Mapping BMI to a 0-100% scale using consistent 18.5 / 24.9 / 29.9 thresholds
             if (bmi < 18.5) {
                 statusText = "Underweight";
                 colorClass = "bg-blue-500/20 text-blue-400 border-blue-500/50";
@@ -621,7 +797,6 @@
                 percentage = 75 + ((bmi - 30) / 10) * 25;
             }
 
-            // Cap percentage
             if (percentage < 0) percentage = 0;
             if (percentage > 100) percentage = 100;
 
@@ -630,11 +805,8 @@
             mehedi_bmiValue.style.color = borderColor;
             shihab_statusTopBar.style.backgroundColor = borderColor;
             shihab_statusTopBar.style.opacity = "1";
-
-            // Move needle
             sshihabb007_needle.style.left = `${percentage}%`;
 
-            // Insights (using 18.5 - 24.9 consistently with roundedBmi classification)
             let idealMin, idealMax;
             if (isMetric) {
                 idealMin = (18.5 * height * height).toFixed(1);
@@ -651,11 +823,10 @@
                     sshihabb007_actionPlan.className = "font-bold text-yellow-400";
                     if (bmi >= 30) sshihabb007_actionPlan.className = "font-bold text-red-400";
                 } else {
-                    sshihabb007_actionPlan.innerText = `Maintain Weight! 🎉`;
+                    sshihabb007_actionPlan.innerText = `Maintain Weight!`;
                     sshihabb007_actionPlan.className = "font-bold text-green-400";
                 }
             } else {
-                // Imperial
                 idealMin = ((18.5 * height * height) / 703).toFixed(1);
                 idealMax = ((24.9 * height * height) / 703).toFixed(1);
                 shihab_idealWeight.innerText = `${idealMin} - ${idealMax} lbs`;
@@ -670,7 +841,7 @@
                     sshihabb007_actionPlan.className = "font-bold text-yellow-400";
                     if (bmi >= 30) sshihabb007_actionPlan.className = "font-bold text-red-400";
                 } else {
-                    sshihabb007_actionPlan.innerText = `Maintain Weight! 🎉`;
+                    sshihabb007_actionPlan.innerText = `Maintain Weight!`;
                     sshihabb007_actionPlan.className = "font-bold text-green-400";
                 }
             }
@@ -686,7 +857,6 @@
             mehedi_insightsCard.classList.add('hidden');
         }
 
-        // Local Storage History
         function sshihabb007_loadHistory() {
             const history = JSON.parse(localStorage.getItem('shihab_bmiHistory') || '[]');
             if (history.length > 0) {
@@ -718,19 +888,17 @@
         sshihabb007_saveBtn.addEventListener('click', () => {
             if (mehedi_lastCalculatedBmi) {
                 const history = JSON.parse(localStorage.getItem('shihab_bmiHistory') || '[]');
-                const newItem = {
+                history.unshift({
                     bmi: mehedi_lastCalculatedBmi,
                     weight: sshihabb007_lastWeightStr,
                     status: shihab_bmiStatus.innerText,
                     date: new Date().toISOString()
-                };
-                history.unshift(newItem);
-                if (history.length > 5) history.pop(); // Keep last 5
+                });
+                if (history.length > 5) history.pop();
                 localStorage.setItem('shihab_bmiHistory', JSON.stringify(history));
 
-                // Animate Button
                 const originalHtml = sshihabb007_saveBtn.innerHTML;
-                sshihabb007_saveBtn.innerHTML = '<i class="fas fa-check text-green-400"></i> Saved!';
+                sshihabb007_saveBtn.innerHTML = '<i class="fas fa-check text-green-400" aria-hidden="true"></i> Saved!';
                 sshihabb007_saveBtn.classList.add('bg-green-600/20', 'text-green-400');
 
                 setTimeout(() => {
@@ -747,14 +915,11 @@
             sshihabb007_loadHistory();
         });
 
-        // Init
         sshihabb007_loadHistory();
 
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('../sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
             });
         }
     </script>

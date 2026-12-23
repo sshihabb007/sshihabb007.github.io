@@ -4,31 +4,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bangladesh Land Calculator | Katha, Bigha, Decimal SqFt</title>
+    <title>Bangladesh Land Calculator | Shotok, Katha, Bigha, SqFt</title>
     <meta name="description"
-        content="Convert Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh &amp; India. Built by Mehedi Hasan Shihab.">
+        content="Convert Shotok (Shatak/শতক), Decimal, Katha, Bigha, Acre, Hectare, Sq Ft &amp; Gunter's Chain for Bangladesh land surveys. Free instant offline tool.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/land-calculator/">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://sshihabb007.github.io/llms-full.txt">
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Bangladesh Land Calculator | Katha, Bigha, Decimal SqFt">
+    <meta property="og:title" content="Bangladesh Land Calculator | Shotok, Katha, Bigha, SqFt">
     <meta property="og:description"
-        content="Convert Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh &amp; India. Built by Mehedi Hasan Shihab.">
+        content="Convert Shotok (Shatak/শতক), Decimal, Katha, Bigha, Acre, Hectare, Sq Ft &amp; Gunter's Chain for Bangladesh land surveys. Free instant offline tool.">
     <meta property="og:url" content="https://sshihabb007.github.io/land-calculator/">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:alt" content="Bangladesh Land Measurement Calculator Pro by Mehedi Hasan Shihab">
+    <meta property="og:image:alt" content="Bangladesh Land Calculator for Shotok, Katha, Bigha and SqFt by Mehedi Hasan Shihab">
+
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Bangladesh Land Calculator | Katha, Bigha, Decimal SqFt">
+    <meta name="twitter:title" content="Bangladesh Land Calculator | Shotok, Katha, Bigha, SqFt">
     <meta name="twitter:description"
-        content="Convert Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh &amp; India. Built by Mehedi Hasan Shihab.">
+        content="Convert Shotok (Shatak/শতক), Decimal, Katha, Bigha, Acre, Hectare, Sq Ft &amp; Gunter's Chain for Bangladesh land surveys. Free instant offline tool.">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
-    <meta name="twitter:image:alt" content="Bangladesh Land Measurement Calculator Pro by Mehedi Hasan Shihab">
+    <meta name="twitter:image:alt" content="Bangladesh Land Calculator for Shotok, Katha, Bigha and SqFt by Mehedi Hasan Shihab">
 
     <link rel="icon" type="image/png" href="../asset/fav.png">
     <link rel="manifest" href="manifest.json?v=4">
@@ -64,86 +68,120 @@
           "@id": "https://sshihabb007.github.io/#website",
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab",
-          "publisher": {
-            "@id": "https://sshihabb007.github.io/#person"
-          }
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
         },
         {
           "@type": "WebPage",
           "@id": "https://sshihabb007.github.io/land-calculator/#webpage",
           "url": "https://sshihabb007.github.io/land-calculator/",
-          "name": "Bangladesh Land Calculator | Katha, Bigha, Decimal SqFt",
-          "description": "Convert Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh and South Asia.",
+          "name": "Bangladesh Land Calculator | Shotok, Katha, Bigha, SqFt",
+          "description": "Convert Shotok (Shatak/শতক), Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh and South Asia.",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
+          "dateModified": "2026-12-21",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/land-calculator/#breadcrumb" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/land-calculator/#app" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
           },
-          "breadcrumb": {
-            "@id": "https://sshihabb007.github.io/land-calculator/#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://sshihabb007.github.io/land-calculator/#app"
-          },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".shihab_tool_guide_intro"]
+          }
         },
         {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/land-calculator/#app",
-          "name": "Land Calculator Pro — Bangladesh Land Measurement Suite",
+          "name": "Bangladesh Land Calculator Pro (Shotok, Katha, Bigha)",
           "url": "https://sshihabb007.github.io/land-calculator/",
-          "description": "Convert Decimal, Katha, Bigha, Acre, Hectare, and Gunter's Chain to Square Feet and Square Meters for Bangladesh and South Asia.",
+          "description": "Bidirectional 8-unit Bangladesh land converter supporting Shotok (Shatak/শতক), Decimal, Katha, Standard & Regional Bigha, Acre, Hectare, Sq Ft, Sq Meter, and Gunter's Chain.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
+          "featureList": [
+            "8-unit real-time bidirectional synchronization (Shotok/Decimal, Katha, Bigha, Acre, Hectare, Sq Meter, Sq Feet, Sq Links)",
+            "Standard Bangladesh Bigha (33 Shotok) and Regional Customary Bigha (52 Shotok) toggle",
+            "Gunter's Chain surveyor link length × width to Decimal/Shotok calculator",
+            "Human-readable Acre/Bigha/Katha/Shotok plot breakdown and Tennis Court visual scale comparator",
+            "Built-in Bangladesh Land Terms Wiki covering RS Khatian, SA Khatian, and Mouza"
+          ],
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/OnlineOnly"
           },
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
-          },
-          "author": {
-            "@id": "https://sshihabb007.github.io/#person"
-          },
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "author": { "@id": "https://sshihabb007.github.io/#person" },
           "image": "https://sshihabb007.github.io/asset/og-card.jpg",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "mainEntityOfPage": {
-            "@id": "https://sshihabb007.github.io/land-calculator/#webpage"
-          }
+          "dateModified": "2026-12-21",
+          "mainEntityOfPage": { "@id": "https://sshihabb007.github.io/land-calculator/#webpage" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sshihabb007.github.io/land-calculator/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How many Square Feet is 1 Shotok (Shatak / Decimal) in Bangladesh?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1 Shotok (also spelled Shatak, Shotangsho, শতক, or Decimal) equals exactly 435.6 Square Feet, 40.4686 Square Meters, or 1,000 Square Links (1/100th of an Acre)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many Shotok and Square Feet equal 1 Katha in Bangladesh?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Under Bangladesh's standard government land measurement system, 1 Katha equals 1.65 Shotok (Decimals) and traditionally 720 Square Feet (with 20 Katha equaling 1 Standard Bigha of 14,400 Sq Ft)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between a 33-Decimal Standard Bigha and a 52-Decimal Regional Bigha?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The official Standard Bigha used on Bangladesh legal deeds, mutation records, and registries equals 33 Shotok (20 Katha). In certain northern and rural districts such as parts of Rajshahi, a historical customary Regional Bigha equals 52 Shotok (1 Katha = 2.6 Shotok). Always verify which Bigha standard is used before signing a deed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does Gunter's Chain calculate land area in Shotok?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A surveyor's Gunter's Chain measures 66 feet divided into 100 links (each link = 0.66 feet). Multiply a plot's length in links by its width in links and divide by 1,000 to obtain the exact area in Shotok (Decimals)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between RS Khatian and SA Khatian in Bangladesh?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SA (State Acquisition) Khatian was prepared between 1956 and 1962 after the abolition of the Zamindari system, whereas RS (Revisional Survey) Khatian updated those maps and ownership plots later and serves as the primary authoritative reference for land mutation and verification."
+              }
+            }
+          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/land-calculator/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://sshihabb007.github.io/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tools",
-              "item": "https://sshihabb007.github.io/tools/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Land Calculator Pro",
-              "item": "https://sshihabb007.github.io/land-calculator/"
-            }
-          ],
-          "@id": "https://sshihabb007.github.io/land-calculator/#breadcrumb"
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "Land Calculator Pro", "item": "https://sshihabb007.github.io/land-calculator/" }
+          ]
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -158,6 +196,11 @@
           "name": "Bangladesh Land Measurement & Survey Terms",
           "url": "https://sshihabb007.github.io/land-calculator/",
           "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "name": "Shotok (Shatak / শতক / Decimal)",
+              "description": "Standard Bangladesh land area unit equal to 1/100th of an Acre, 435.6 Square Feet, 40.4686 Square Meters, or 1,000 Square Links."
+            },
             {
               "@type": "DefinedTerm",
               "name": "RS Khatian",
@@ -176,7 +219,7 @@
             {
               "@type": "DefinedTerm",
               "name": "Standard vs Regional Bigha",
-              "description": "Standard Bangladesh Bigha equals 33 Decimals (20 Katha / 14,400 SqFt), whereas certain regional districts use a 52-Decimal Bigha."
+              "description": "Standard Bangladesh Bigha equals 33 Shotok/Decimals (20 Katha / 14,400 SqFt traditional), whereas certain regional districts use a 52-Decimal Bigha."
             }
           ]
         }
@@ -184,35 +227,11 @@
     }
     </script>
     <link rel="stylesheet" href="../css/style.css?v=3.0">
+    <link rel="stylesheet" href="../css/tools-tailwind.min.css?v=1.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false },
-            theme: {
-                extend: {
-                    colors: {
-                        emerald: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            200: '#a7f3d0',
-                            300: '#6ee7b7',
-                            400: '#34d399',
-                            500: '#10b981',
-                            600: '#059669',
-                            700: '#047857',
-                            800: '#065f46',
-                            900: '#064e3b',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         input[type="number"]::-webkit-inner-spin-button,
         input[type="number"]::-webkit-outer-spin-button {
@@ -257,7 +276,7 @@
             background-color: rgba(16, 185, 129, 0.5);
             border: 2px solid #10b981;
             border-radius: 4px;
-            transition: all 0.5s ease-out;
+            transition: width 0.5s ease-out, height 0.5s ease-out;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -277,30 +296,74 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Navbar -->
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
-    </div>
+    <a href="#main-content" class="shihab_skip_link">Skip to main content</a>
 
-    <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-8">
+    <!-- Navbar -->
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
+    </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
+
+    <main id="main-content" class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-8">
         <div class="text-center mb-8">
             <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2" style="color: var(--text-main);">
-                Land Calculator <span class="text-emerald-500">Pro</span>
+                Bangladesh Land Calculator — <span class="text-emerald-500">Shotok (শতক), Katha &amp; Bigha</span>
             </h1>
-            <p style="color: var(--text-muted);" class="font-medium text-sm sm:text-base mb-1">Convert Acre, Hectare,
-                Bigha, Katha, Decimal & more.</p>
+            <p style="color: var(--text-muted);" class="font-medium text-sm sm:text-base mb-1">Convert Shotok (Shatak / Decimal), Katha, Bigha, Acre, Hectare, Sq Ft &amp; Gunter’s Chain instantly.</p>
             <p style="color: var(--text-muted);" class="text-xs sm:text-sm font-semibold">Developed by <a href="../" class="hover:underline"
                     style="color: var(--primary-color);">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="hover:underline" style="color: var(--primary-color);">All Tools</a></p>
         </div>
@@ -328,10 +391,9 @@
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-                    <!-- Decimal Input -->
+                    <!-- Decimal / Shotok Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_decimal" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Shotangsho
-                            (Decimal)</label>
+                        <label for="shihab_unit_decimal" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Shotok / Decimal (শতক)</label>
                         <input type="number" id="shihab_unit_decimal" data-unit="decimal" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -339,7 +401,7 @@
 
                     <!-- Katha Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_katha" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Katha</label>
+                        <label for="shihab_unit_katha" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Katha (কাঠা)</label>
                         <input type="number" id="shihab_unit_katha" data-unit="katha" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -347,7 +409,7 @@
 
                     <!-- Bigha Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_bigha" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Bigha</label>
+                        <label for="shihab_unit_bigha" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Bigha (বিঘা)</label>
                         <input type="number" id="shihab_unit_bigha" data-unit="bigha" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -355,7 +417,7 @@
 
                     <!-- Acre Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_acre" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Acre</label>
+                        <label for="shihab_unit_acre" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Acre (একর)</label>
                         <input type="number" id="shihab_unit_acre" data-unit="acre" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -371,8 +433,7 @@
 
                     <!-- Sq Meter Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_sqmeter" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square Meter (Sq
-                            M)</label>
+                        <label for="shihab_unit_sqmeter" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square Meter (Sq M)</label>
                         <input type="number" id="shihab_unit_sqmeter" data-unit="sqmeter" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -380,8 +441,7 @@
 
                     <!-- Sq Ft Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_sqft" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square Feet (Sq
-                            Ft)</label>
+                        <label for="shihab_unit_sqft" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square Feet (Sq Ft)</label>
                         <input type="number" id="shihab_unit_sqft" data-unit="sqft" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -389,8 +449,7 @@
 
                     <!-- Sq Links Input -->
                     <div class="space-y-1">
-                        <label for="shihab_unit_sqlink" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square
-                            Links</label>
+                        <label for="shihab_unit_sqlink" class="font-bold text-xs uppercase" style="color: var(--text-muted);">Square Links</label>
                         <input type="number" id="shihab_unit_sqlink" data-unit="sqlink" min="0"
                             class="sshihabb007_input w-full p-3 sm:p-4 border-2 rounded-xl outline-none transition font-semibold text-lg"
                             placeholder="0">
@@ -399,10 +458,9 @@
 
                 <!-- Human Readable Breakdown -->
                 <div class="mt-6 p-4 bg-emerald-900/20 border border-emerald-500/30 rounded-xl text-center">
-                    <p class="text-sm font-semibold uppercase tracking-wider text-emerald-400 mb-1">Human Readable
-                        Breakdown</p>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-emerald-400 mb-1">Human Readable Breakdown</p>
                     <p id="shihab_breakdown_display" class="text-lg sm:text-xl font-black"
-                        style="color: var(--text-main);">0 Acre, 0 Bigha, 0 Katha, 0 Decimal</p>
+                        style="color: var(--text-main);">0 Acre, 0 Bigha, 0 Katha, 0 Shotok (Decimal)</p>
                 </div>
             </div>
 
@@ -410,9 +468,8 @@
                 <!-- Area Visualizer -->
                 <div class="mehedi_card p-4 sm:p-6 rounded-2xl shadow-xl">
                     <h2 class="text-lg font-bold mb-4" style="color: var(--text-main);"><i
-                            class="fas fa-vector-square mr-2 text-emerald-500"></i>Area Visualizer</h2>
-                    <p class="text-xs mb-3" style="color: var(--text-muted);">Compared to a standard Tennis Court (2,808
-                        Sq Ft)</p>
+                            class="fas fa-vector-square mr-2 text-emerald-500" aria-hidden="true"></i>Area Visualizer</h2>
+                    <p class="text-xs mb-3" style="color: var(--text-muted);">Compared to a standard Tennis Court (2,808 Sq Ft)</p>
                     <div class="visualizer-container">
                         <div id="mehedi_visualizer_box" class="shihab_box_visual">0%</div>
                     </div>
@@ -422,21 +479,18 @@
                 <div class="mehedi_card p-4 sm:p-6 rounded-2xl shadow-xl flex flex-col justify-between">
                     <div>
                         <h2 class="text-lg font-bold mb-4" style="color: var(--text-main);"><i
-                                class="fas fa-link mr-2 text-emerald-500"></i>Gunter's Chain Calculator</h2>
-                        <p class="text-sm mb-4" style="color: var(--text-muted);">Calculate Decimal directly from
-                            Surveyor Chain links.</p>
+                                class="fas fa-link mr-2 text-emerald-500" aria-hidden="true"></i>Gunter's Chain Calculator</h2>
+                        <p class="text-sm mb-4" style="color: var(--text-muted);">Calculate Shotok (Decimal) directly from Surveyor Chain links.</p>
 
                         <div class="grid grid-cols-2 gap-4 mb-4">
                             <div>
-                                <label for="shihab_chain_length" class="text-xs font-bold uppercase" style="color: var(--text-muted);">Length
-                                    (Links)</label>
+                                <label for="shihab_chain_length" class="text-xs font-bold uppercase" style="color: var(--text-muted);">Length (Links)</label>
                                 <input type="number" id="shihab_chain_length" min="0"
                                     class="w-full p-3 border-2 rounded-xl outline-none transition font-semibold"
                                     placeholder="0">
                             </div>
                             <div>
-                                <label for="shihab_chain_width" class="text-xs font-bold uppercase" style="color: var(--text-muted);">Width
-                                    (Links)</label>
+                                <label for="shihab_chain_width" class="text-xs font-bold uppercase" style="color: var(--text-muted);">Width (Links)</label>
                                 <input type="number" id="shihab_chain_width" min="0"
                                     class="w-full p-3 border-2 rounded-xl outline-none transition font-semibold"
                                     placeholder="0">
@@ -445,19 +499,18 @@
                     </div>
 
                     <div class="p-4 bg-emerald-900/20 border border-emerald-500/30 rounded-xl text-center">
-                        <p class="text-xs font-bold uppercase text-emerald-400 mb-1">Result (Decimal)</p>
-                        <p id="mehedi_chain_result" class="text-2xl font-black" style="color: var(--text-main);">0.0000
-                        </p>
+                        <p class="text-xs font-bold uppercase text-emerald-400 mb-1">Result (Shotok / Decimal)</p>
+                        <p id="mehedi_chain_result" class="text-2xl font-black" style="color: var(--text-main);">0.0000</p>
                     </div>
                 </div>
             </div>
 
-            <!-- Quick Reference & Wiki -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" x-data="{ activeTab: null }">
+            <!-- Always-Visible Quick Reference & Land Terms Wiki -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <!-- Quick Reference Table -->
                 <div class="mehedi_card p-4 sm:p-6 rounded-2xl shadow-xl overflow-x-auto">
                     <h2 class="text-lg font-bold mb-4" style="color: var(--text-main);"><i
-                            class="fas fa-table mr-2 text-emerald-500"></i>Standard Conversions</h2>
+                            class="fas fa-table mr-2 text-emerald-500" aria-hidden="true"></i>Standard Conversions</h2>
                     <table class="w-full text-left text-sm" style="color: var(--text-main);">
                         <thead>
                             <tr style="border-bottom: 2px solid var(--border-color);">
@@ -467,118 +520,215 @@
                         </thead>
                         <tbody>
                             <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td class="py-2 font-semibold">1 Shotok / Shatak (শতক)</td>
+                                <td class="py-2 text-emerald-400">435.6 Sq Ft · 40.4686 Sq M</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td class="py-2 font-semibold">1 Katha (Standard)</td>
+                                <td class="py-2 text-emerald-400">720 Sq Ft · 1.65 Shotok</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td class="py-2 font-semibold">1 Bigha (Standard)</td>
+                                <td class="py-2 text-emerald-400">20 Katha · 33 Shotok</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
+                                <td class="py-2 font-semibold">1 Bigha (Regional)</td>
+                                <td class="py-2 text-emerald-400">20 Katha · 52 Shotok</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border-color);">
                                 <td class="py-2 font-semibold">1 Acre</td>
-                                <td class="py-2 text-emerald-400">100 Decimal</td>
-                            </tr>
-                            <tr style="border-bottom: 1px solid var(--border-color);">
-                                <td class="py-2 font-semibold">1 Bigha (Std)</td>
-                                <td class="py-2 text-emerald-400">33 Decimal</td>
-                            </tr>
-                            <tr style="border-bottom: 1px solid var(--border-color);">
-                                <td class="py-2 font-semibold">1 Katha</td>
-                                <td class="py-2 text-emerald-400">1.65 Decimal</td>
-                            </tr>
-                            <tr style="border-bottom: 1px solid var(--border-color);">
-                                <td class="py-2 font-semibold">1 Decimal</td>
-                                <td class="py-2 text-emerald-400">435.6 Sq Ft</td>
+                                <td class="py-2 text-emerald-400">100 Shotok · 43,560 Sq Ft</td>
                             </tr>
                             <tr>
-                                <td class="py-2 font-semibold">1 Decimal</td>
-                                <td class="py-2 text-emerald-400">1,000 Sq Links</td>
+                                <td class="py-2 font-semibold">1 Shotok (Decimal)</td>
+                                <td class="py-2 text-emerald-400">1,000 Square Links</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
 
-                <!-- Land Laws Wiki -->
+                <!-- Land Laws Wiki (Immediately Visible & Crawlable) -->
                 <div class="mehedi_card p-4 sm:p-6 rounded-2xl shadow-xl">
                     <h2 class="text-lg font-bold mb-4" style="color: var(--text-main);"><i
-                            class="fas fa-book mr-2 text-emerald-500"></i>Land Terms Wiki</h2>
-                    <div class="space-y-3">
-                        <div class="border rounded-lg" style="border-color: var(--border-color);">
-                            <button @click="activeTab = activeTab === 1 ? null : 1"
-                                class="w-full flex justify-between items-center p-3 font-semibold text-sm transition-colors hover:bg-emerald-900/10 bg-transparent border-none cursor-pointer"
-                                style="color: var(--text-main);">
-                                RS Khatian (Revisional Survey)
-                                <i class="fas fa-chevron-down transition-transform"
-                                    :class="activeTab === 1 ? 'rotate-180' : ''"></i>
-                            </button>
-                            <div x-show="activeTab === 1" x-collapse class="p-3 text-xs border-t"
-                                style="border-color: var(--border-color); color: var(--text-muted);">
-                                Conducted to update the previous CS record. Very reliable standard used heavily for land
-                                verification in Bangladesh.
-                            </div>
+                            class="fas fa-book mr-2 text-emerald-500" aria-hidden="true"></i>Bangladesh Land Terms Wiki</h2>
+                    <dl class="space-y-3 text-xs leading-relaxed">
+                        <div class="border rounded-lg p-3" style="border-color: var(--border-color);">
+                            <dt class="font-bold text-sm mb-1" style="color: var(--text-main);">RS Khatian (Revisional Survey)</dt>
+                            <dd style="color: var(--text-muted);">Updated survey record superseding CS and SA maps; serves as the primary authoritative ownership and plot record for legal verification and mutation across Bangladesh.</dd>
                         </div>
-                        <div class="border rounded-lg" style="border-color: var(--border-color);">
-                            <button @click="activeTab = activeTab === 2 ? null : 2"
-                                class="w-full flex justify-between items-center p-3 font-semibold text-sm transition-colors hover:bg-emerald-900/10 bg-transparent border-none cursor-pointer"
-                                style="color: var(--text-main);">
-                                SA Khatian (State Acquisition)
-                                <i class="fas fa-chevron-down transition-transform"
-                                    :class="activeTab === 2 ? 'rotate-180' : ''"></i>
-                            </button>
-                            <div x-show="activeTab === 2" x-collapse class="p-3 text-xs border-t"
-                                style="border-color: var(--border-color); color: var(--text-muted);">
-                                Prepared during 1956-62 after the abolition of the Zamindari system. Often handwritten
-                                and forms the chain of ownership.
-                            </div>
+                        <div class="border rounded-lg p-3" style="border-color: var(--border-color);">
+                            <dt class="font-bold text-sm mb-1" style="color: var(--text-main);">SA Khatian (State Acquisition)</dt>
+                            <dd style="color: var(--text-muted);">Prepared between 1956 and 1962 following the 1950 East Bengal State Acquisition and Tenancy Act; typically handwritten and essential for verifying historical chain of title.</dd>
                         </div>
-                        <div class="border rounded-lg" style="border-color: var(--border-color);">
-                            <button @click="activeTab = activeTab === 3 ? null : 3"
-                                class="w-full flex justify-between items-center p-3 font-semibold text-sm transition-colors hover:bg-emerald-900/10 bg-transparent border-none cursor-pointer"
-                                style="color: var(--text-main);">
-                                Mouza
-                                <i class="fas fa-chevron-down transition-transform"
-                                    :class="activeTab === 3 ? 'rotate-180' : ''"></i>
-                            </button>
-                            <div x-show="activeTab === 3" x-collapse class="p-3 text-xs border-t"
-                                style="border-color: var(--border-color); color: var(--text-muted);">
-                                A specific land area/village boundary within a jurisdiction. Every land plot belongs to
-                                a numbered Mouza mapping.
-                            </div>
+                        <div class="border rounded-lg p-3" style="border-color: var(--border-color);">
+                            <dt class="font-bold text-sm mb-1" style="color: var(--text-main);">Mouza &amp; JL Number</dt>
+                            <dd style="color: var(--text-muted);">A defined revenue land survey area (village or locality boundary) indexed by a unique Jurisdiction List (JL) number and Dag (plot) numbers in Bangladesh land registries.</dd>
                         </div>
-                        <div class="border rounded-lg" style="border-color: var(--border-color);">
-                            <button @click="activeTab = activeTab === 4 ? null : 4"
-                                class="w-full flex justify-between items-center p-3 font-semibold text-sm transition-colors hover:bg-emerald-900/10 bg-transparent border-none cursor-pointer"
-                                style="color: var(--text-main);">
-                                Standard (33 Dec) vs Regional (52 Dec)
-                                <i class="fas fa-chevron-down transition-transform"
-                                    :class="activeTab === 4 ? 'rotate-180' : ''"></i>
-                            </button>
-                            <div x-show="activeTab === 4" x-collapse class="p-3 text-xs border-t space-y-2"
-                                style="border-color: var(--border-color); color: var(--text-muted);">
-                                <p><strong>Standard Bigha (33 Decimal):</strong> This is the official government
-                                    standard across Bangladesh. It is universally used for all legal deeds, government
-                                    land registries, and taxation. (1 Standard Bigha = 33 Decimal ≈ 14,374.8 Sq Ft; 20 Katha × 720 = 14,400 Sq Ft traditional).</p>
-                                <p><strong>Regional Bigha (52 Decimal):</strong> Used locally in specific rural regions
-                                    of Bangladesh (e.g., parts of Rajshahi/Northern areas) based on older customary
-                                    measurements set by historical local Zamindars. Always clarify which "Bigha" is
-                                    meant during local transactions!</p>
-                            </div>
+                        <div class="border rounded-lg p-3" style="border-color: var(--border-color);">
+                            <dt class="font-bold text-sm mb-1" style="color: var(--text-main);">Standard (33 Shotok) vs Regional (52 Shotok) Bigha</dt>
+                            <dd style="color: var(--text-muted);"><strong>Standard Bigha (33 Shotok / 20 Katha)</strong> is the official government standard used on legal deeds and taxation (14,400 Sq Ft traditional). <strong>Regional Bigha (52 Shotok)</strong> remains common in customary rural transactions across parts of northern Bangladesh (e.g., Rajshahi).</dd>
                         </div>
-                    </div>
+                    </dl>
                 </div>
             </div>
+
+            <!-- Visible Editorial Guide -->
+            <section class="shihab_tool_guide" aria-labelledby="land_guide_heading">
+                <div class="shihab_tool_guide_meta">
+                    <span>Bangladesh Land Survey Guide</span>
+                    <span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span>
+                </div>
+                <h2 id="land_guide_heading">Complete Guide to Bangladesh Land Measurement (Shotok, Shatak, শতক, Katha &amp; Bigha)</h2>
+                <p class="shihab_tool_guide_intro">
+                    Land deeds, Khatian records, and real-estate listings in Bangladesh combine traditional South Asian units—<strong>Shotok (Shatak / Shotangsho / শতক / Decimal)</strong>, <strong>Katha</strong>, and <strong>Bigha</strong>—with imperial Square Feet and metric Square Meters. Land Calculator Pro synchronizes all 8 units simultaneously to 4 decimal places right in your browser, with zero ads and offline PWA support for field surveyors and homebuyers.
+                </p>
+
+                <h3>How to Convert Land Area Accurately</h3>
+                <ol>
+                    <li><strong>Choose Standard or Regional Bigha:</strong> Keep the toggle on <em>Standard (33 Dec)</em> for official Dhaka, Chattogram, and national deeds, or switch to <em>Regional (52 Dec)</em> when checking customary rural Bigha/Katha plots.</li>
+                    <li><strong>Type into any unit box:</strong> Enter a number in Shotok (Decimal), Katha, Bigha, Acre, Hectare, Sq M, Sq Ft, or Sq Links—every other field updates immediately.</li>
+                    <li><strong>Use Gunter’s Chain for field surveys:</strong> Enter rectangular plot length and width measured in surveyor links to compute exact Shotok using the formula <code>(Length × Width) ÷ 1,000</code>.</li>
+                    <li><strong>Check the scale visualizer:</strong> Compare your total Sq Ft against a standard 2,808 Sq Ft tennis court to intuitively grasp plot dimensions.</li>
+                </ol>
+
+                <h3>Authoritative Bangladesh Land Unit Conversion Matrix</h3>
+                <div class="shihab_table_wrap">
+                    <table class="shihab_guide_table">
+                        <thead>
+                            <tr>
+                                <th>Land Unit</th>
+                                <th>Shotok / Decimal (শতক)</th>
+                                <th>Square Feet (Sq Ft)</th>
+                                <th>Square Meters (Sq M)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1 Shotok / Shatak / Decimal</strong></td>
+                                <td>1.0000</td>
+                                <td>435.60 Sq Ft</td>
+                                <td>40.4686 Sq M</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1 Katha (Standard BD)</strong></td>
+                                <td>1.6500</td>
+                                <td>720.00 Sq Ft (traditional)</td>
+                                <td>66.8902 Sq M</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1 Bigha (Standard — 20 Katha)</strong></td>
+                                <td>33.0000</td>
+                                <td>14,400 Sq Ft (traditional)</td>
+                                <td>1,335.46 Sq M</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1 Bigha (Regional Customary)</strong></td>
+                                <td>52.0000</td>
+                                <td>22,651.20 Sq Ft</td>
+                                <td>2,104.37 Sq M</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1 Acre</strong></td>
+                                <td>100.0000</td>
+                                <td>43,560.00 Sq Ft</td>
+                                <td>4,046.86 Sq M</td>
+                            </tr>
+                            <tr>
+                                <td><strong>1 Hectare</strong></td>
+                                <td>247.1050</td>
+                                <td>107,639.10 Sq Ft</td>
+                                <td>10,000.00 Sq M</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Frequently Asked Questions</h3>
+                <div class="shihab_faq_list">
+                    <details open>
+                        <summary>How many Square Feet is 1 Shotok (Shatak / Decimal) in Bangladesh?</summary>
+                        <p>1 Shotok (also spelled Shatak, Shotangsho, শতক, or Decimal) equals exactly 435.6 Square Feet, 40.4686 Square Meters, or 1,000 Square Links (1/100th of an Acre).</p>
+                    </details>
+                    <details>
+                        <summary>How many Shotok and Square Feet equal 1 Katha in Bangladesh?</summary>
+                        <p>Under Bangladesh's standard government land measurement system, 1 Katha equals 1.65 Shotok (Decimals) and traditionally 720 Square Feet (with 20 Katha equaling 1 Standard Bigha of 14,400 Sq Ft).</p>
+                    </details>
+                    <details>
+                        <summary>What is the difference between a 33-Decimal Standard Bigha and a 52-Decimal Regional Bigha?</summary>
+                        <p>The official Standard Bigha used on Bangladesh legal deeds, mutation records, and registries equals 33 Shotok (20 Katha). In certain northern and rural districts such as parts of Rajshahi, a historical customary Regional Bigha equals 52 Shotok (1 Katha = 2.6 Shotok). Always verify which Bigha standard is used before signing a deed.</p>
+                    </details>
+                    <details>
+                        <summary>How does Gunter's Chain calculate land area in Shotok?</summary>
+                        <p>A surveyor's Gunter's Chain measures 66 feet divided into 100 links (each link = 0.66 feet). Multiply a plot's length in links by its width in links and divide by 1,000 to obtain the exact area in Shotok (Decimals).</p>
+                    </details>
+                    <details>
+                        <summary>What is the difference between RS Khatian and SA Khatian in Bangladesh?</summary>
+                        <p>SA (State Acquisition) Khatian was prepared between 1956 and 1962 after the abolition of the Zamindari system, whereas RS (Revisional Survey) Khatian updated those maps and ownership plots later and serves as the primary authoritative reference for land mutation and verification.</p>
+                    </details>
+                </div>
+
+                <h3>Related Free Bangladesh &amp; Utility Tools</h3>
+                <div class="shihab_related_tools">
+                    <a href="../tax-calculator/">Bangladesh Income Tax Calculator (AY 2025–27)</a>
+                    <a href="../currency-converter/">Live Currency Converter (USD to BDT)</a>
+                    <a href="../power-calculator/">PC Power &amp; BD Electricity Bill Calculator</a>
+                    <a href="../tools/">Browse All 17 Free Tools</a>
+                </div>
+            </section>
+
+            <!-- @component:tool-cta:start slug="land-calculator" -->
+<aside class="shihab_tool_cta" data-tool-cta="land-calculator" aria-label="Custom software engineering services">
+    <div class="shihab_tool_cta_content">
+        <span class="shihab_tool_cta_eyebrow">Need a Custom Web App, AI Tool, or Automation?</span>
+        <h2 class="shihab_tool_cta_heading">Building a Real Estate Portal, Property Calculator, or Custom Web App?</h2>
+        <p class="shihab_tool_cta_body">From interactive land and mortgage calculators to full WordPress, Next.js, and CRM property portals — get a tailored scope and quote within 24 hours.</p>
+    </div>
+    <div class="shihab_tool_cta_actions">
+        <a href="../front/contact?service=custom-web-apps&from=land-calculator" class="shihab_tool_cta_btn shihab_tool_cta_btn--primary" data-tool-cta="land-calculator" data-cta-kind="primary">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Start a Project
+        </a>
+        <a href="../#services" class="shihab_tool_cta_btn shihab_tool_cta_btn--outline" data-tool-cta="land-calculator" data-cta-kind="secondary">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> View Portfolio
+        </a>
+    </div>
+</aside>
+            <!-- @component:tool-cta:end -->
 
         </div>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=2.9"></script>
-    <script src="../js/shihab-security.js"></script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
 
     <script>
-        // Land Calculator Core Logic - By Mehedi Hasan Shihab (sshihabb007)
         document.addEventListener('DOMContentLoaded', () => {
             const shihab_inputs = document.querySelectorAll('.sshihabb007_input');
             const toggleRegional = document.getElementById('sshihabb007_regionalToggle');
@@ -586,17 +736,15 @@
             const visualizerBox = document.getElementById('mehedi_visualizer_box');
             let lastEditedInput = document.querySelector('[data-unit="decimal"]');
 
-            // Gunter's Chain inputs
             const chainLength = document.getElementById('shihab_chain_length');
             const chainWidth = document.getElementById('shihab_chain_width');
             const chainResult = document.getElementById('mehedi_chain_result');
 
-            // Conversion Ratios (Base = Decimal)
             const getRatios = () => {
                 const isRegional = toggleRegional.checked;
                 return {
                     decimal: 1,
-                    katha: isRegional ? (52 / 20) : 1.65, // If 1 Bigha = 52 Dec, and 20 Katha = 1 Bigha, 1 Katha = 2.6 Dec
+                    katha: isRegional ? (52 / 20) : 1.65,
                     bigha: isRegional ? 52 : 33,
                     acre: 100,
                     hectare: 247.105,
@@ -608,13 +756,12 @@
 
             const resetAllInputs = () => {
                 shihab_inputs.forEach(input => input.value = '');
-                breakdownDisplay.innerText = "0 Acre, 0 Bigha, 0 Katha, 0 Decimal";
+                breakdownDisplay.innerText = "0 Acre, 0 Bigha, 0 Katha, 0 Shotok (Decimal)";
                 updateVisualizer(0);
             };
 
             const updateHumanReadable = (totalDecimal) => {
                 const ratios = getRatios();
-
                 let remainingDec = Math.max(0, totalDecimal);
 
                 const acres = Math.floor(remainingDec / ratios.acre);
@@ -627,12 +774,10 @@
                 remainingDec %= ratios.katha;
 
                 const decimals = remainingDec.toFixed(2);
-
-                breakdownDisplay.innerText = `${acres} Acre, ${bighas} Bigha, ${kathas} Katha, ${decimals} Decimal`;
+                breakdownDisplay.innerText = `${acres} Acre, ${bighas} Bigha, ${kathas} Katha, ${decimals} Shotok (Decimal)`;
             };
 
             const updateVisualizer = (sqftValue) => {
-                // Tennis court is ~2808 sqft. We cap it at 10x tennis court for visual.
                 const TENNIS_COURT = 2808;
                 const safeSqft = Math.max(0, sqftValue);
                 let percentage = (safeSqft / TENNIS_COURT) * 100;
@@ -644,8 +789,7 @@
                     return;
                 }
 
-                // Scale it so 100% fills the container, but keep it roughly square
-                let visualSize = Math.sqrt(percentage) * 10; // 100% sqft -> 100% visual size
+                let visualSize = Math.sqrt(percentage) * 10;
                 if (visualSize > 100) visualSize = 100;
                 if (visualSize < 5) visualSize = 5;
 
@@ -677,10 +821,8 @@
                     sourceInput.value = 0;
                 }
 
-                // 1. Convert to Base (Decimal)
                 const baseValue = value * ratios[unit];
 
-                // 2. Update others
                 shihab_inputs.forEach(targetInput => {
                     if (targetInput !== sourceInput) {
                         const targetUnit = targetInput.dataset.unit;
@@ -689,19 +831,16 @@
                     }
                 });
 
-                // Update Pro Features
                 updateHumanReadable(baseValue);
                 updateVisualizer(baseValue / ratios.sqft);
             };
 
-            // Event Listeners
             shihab_inputs.forEach(input => {
                 input.addEventListener('input', mehedi_calc_update);
             });
 
             toggleRegional.addEventListener('change', mehedi_calc_update);
 
-            // Gunter's Chain logic
             const calculateChain = () => {
                 const l = Math.max(0, parseFloat(chainLength.value) || 0);
                 const w = Math.max(0, parseFloat(chainWidth.value) || 0);
@@ -720,9 +859,7 @@
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('../sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
             });
         }
     </script>

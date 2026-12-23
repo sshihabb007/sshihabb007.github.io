@@ -4,40 +4,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Universal Video &amp; Audio Downloader | Lossless Extractor</title>
+    <title>Universal Media &amp; Audio Stream Extractor | Ad-Free Tool</title>
     <meta name="description"
-          content="Extract original lossless video and audio streams from YouTube, Instagram Reels, TikTok, and X with zero ads. Free browser utility by Mehedi Hasan Shihab.">
+          content="Extract public lossless video, photo slide carousels, and 320 kbps MP3 audio from supported web links with multi-node CORS failover and zero ads.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="author" content="Mehedi Hasan Shihab">
     <link rel="canonical" href="https://sshihabb007.github.io/universal-downloader/">
+    <link rel="alternate" type="text/plain" title="LLMs Context Summary" href="https://sshihabb007.github.io/llms.txt">
+    <link rel="alternate" type="text/plain" title="LLMs Full Context" href="https://sshihabb007.github.io/llms-full.txt">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mehedi Hasan Shihab">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Universal Video &amp; Audio Downloader | Lossless Extractor">
+    <meta property="og:title" content="Universal Media &amp; Audio Stream Extractor | Ad-Free Tool">
     <meta property="og:description"
-          content="Extract original lossless video and audio streams from YouTube, Instagram Reels, TikTok, and X with zero ads. Free browser utility by Mehedi Hasan Shihab.">
+          content="Extract public lossless video, photo slide carousels, and 320 kbps MP3 audio from supported web links with multi-node CORS failover and zero ads.">
     <meta property="og:url" content="https://sshihabb007.github.io/universal-downloader/">
     <meta property="og:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:alt" content="Universal Video and Audio Downloader by Mehedi Hasan Shihab">
+    <meta property="og:image:alt" content="Universal Media and Audio Stream Extractor by Mehedi Hasan Shihab">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Universal Video &amp; Audio Downloader | Lossless Extractor">
+    <meta name="twitter:title" content="Universal Media &amp; Audio Stream Extractor | Ad-Free Tool">
     <meta name="twitter:description"
-          content="Extract original lossless video and audio streams from YouTube, Instagram Reels, TikTok, and X with zero ads. Free browser utility by Mehedi Hasan Shihab.">
+          content="Extract public lossless video, photo slide carousels, and 320 kbps MP3 audio from supported web links with multi-node CORS failover and zero ads.">
     <meta name="twitter:image" content="https://sshihabb007.github.io/asset/og-card.jpg">
-    <meta name="twitter:image:alt" content="Universal Video and Audio Downloader by Mehedi Hasan Shihab">
+    <meta name="twitter:image:alt" content="Universal Media and Audio Stream Extractor by Mehedi Hasan Shihab">
 
     <!-- Apple Web App Metas for PWA stand-alone compatibility -->
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Downloader Pro">
+    <meta name="apple-mobile-web-app-title" content="Media Extractor">
 
     <link rel="icon" type="image/png" href="../asset/fav.png">
     <link rel="manifest" href="manifest.json?v=4">
@@ -74,87 +76,113 @@
           "@id": "https://sshihabb007.github.io/#website",
           "url": "https://sshihabb007.github.io/",
           "name": "Mehedi Hasan Shihab",
-          "publisher": {
-            "@id": "https://sshihabb007.github.io/#person"
-          }
+          "publisher": { "@id": "https://sshihabb007.github.io/#person" }
         },
         {
           "@type": "WebPage",
           "@id": "https://sshihabb007.github.io/universal-downloader/#webpage",
           "url": "https://sshihabb007.github.io/universal-downloader/",
-          "name": "Universal Video & Audio Downloader | Lossless Extractor",
-          "description": "High-fidelity lossless video and audio stream extractor supporting YouTube, Instagram Reels, TikTok, Twitter/X, and Facebook streams.",
+          "name": "Universal Media & Audio Stream Extractor | Ad-Free Tool",
+          "description": "Ad-free browser media utility for extracting public, creator-authorized lossless video, photo carousels, and 320 kbps MP3 audio with CORS failover.",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
+          "dateModified": "2026-12-21",
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "breadcrumb": { "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb" },
+          "mainEntity": { "@id": "https://sshihabb007.github.io/universal-downloader/#app" },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://sshihabb007.github.io/asset/og-card.jpg",
+            "width": 1200,
+            "height": 630
           },
-          "breadcrumb": {
-            "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb"
-          },
-          "mainEntity": {
-            "@id": "https://sshihabb007.github.io/universal-downloader/#app"
-          },
-          "primaryImageOfPage": "https://sshihabb007.github.io/asset/og-card.jpg"
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": ["h1", ".shihab_tool_guide_intro"]
+          }
         },
         {
           "@type": "WebApplication",
           "@id": "https://sshihabb007.github.io/universal-downloader/#app",
-          "name": "Universal Downloader",
-          "alternateName": "Universal Lossless Media Extractor",
-          "description": "High-fidelity lossless video and audio stream extractor supporting YouTube, Instagram Reels, TikTok, Twitter/X, and Facebook streams.",
+          "name": "Universal Media Extractor",
+          "alternateName": "Universal Lossless Media Streamer",
+          "description": "Ad-free browser media utility for archiving public, creator-authorized video streams, photo carousels, and 320 kbps MP3 audio using Cloudflare Worker CORS routing.",
           "url": "https://sshihabb007.github.io/universal-downloader/",
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript",
           "isAccessibleForFree": true,
+          "featureList": [
+            "Ad-free lossless public video stream extraction up to 1080p HD with inline HTML5 preview",
+            "Audio-only extraction mode outputting 320 kbps MP3 audio tracks",
+            "Multi-asset photo and clip carousel gallery grid with individual Save buttons",
+            "Dedicated Cloudflare Worker CORS relay backed by 6 automatic failover nodes",
+            "Live monospace diagnostic terminal and 1-click clipboard URL paste"
+          ],
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/OnlineOnly"
           },
-          "isPartOf": {
-            "@id": "https://sshihabb007.github.io/#website"
-          },
-          "author": {
-            "@id": "https://sshihabb007.github.io/#person"
-          },
+          "isPartOf": { "@id": "https://sshihabb007.github.io/#website" },
+          "author": { "@id": "https://sshihabb007.github.io/#person" },
           "image": "https://sshihabb007.github.io/asset/og-card.jpg",
           "inLanguage": "en",
-          "dateModified": "2026-12-11",
-          "mainEntityOfPage": {
-            "@id": "https://sshihabb007.github.io/universal-downloader/#webpage"
-          }
+          "dateModified": "2026-12-21",
+          "mainEntityOfPage": { "@id": "https://sshihabb007.github.io/universal-downloader/#webpage" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sshihabb007.github.io/universal-downloader/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What kinds of media links should I use with Universal Media Extractor?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use this utility strictly for your own content, Creative Commons assets, public domain media, or streams where you hold explicit permission from the creator. It does not bypass logins, paywalls, or DRM protection."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do browser-based extractors sometimes encounter CORS blocks?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Modern web browsers enforce Cross-Origin Resource Sharing (CORS) policies that block static web pages from directly reading API responses on third-party origins. This tool mitigates transient CORS blocks by routing first through a personal Cloudflare Worker bridge and failing over across 6 public nodes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Video/Images mode and Audio (MP3) mode?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Video/Images mode resolves the highest available original video stream (up to 1080p) or multi-slide image gallery with inline preview. Audio (MP3) mode requests an audio-only 320 kbps MP3 stream suitable for podcasts, lectures, or voice archiving."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if I need multi-threaded desktop downloads or local container muxing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For heavy multi-gigabyte archives, batch queues, or native browser integration without web CORS limits, check out our open-source MHS Download Manager (Rust v2.1.0 & C# v1.2.4) in the Tools catalog."
+              }
+            }
+          ]
         },
         {
           "@type": "BreadcrumbList",
+          "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://sshihabb007.github.io/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tools",
-              "item": "https://sshihabb007.github.io/tools/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Universal Downloader",
-              "item": "https://sshihabb007.github.io/universal-downloader/"
-            }
-          ],
-          "@id": "https://sshihabb007.github.io/universal-downloader/#breadcrumb"
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sshihabb007.github.io/" },
+            { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://sshihabb007.github.io/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "Universal Media Extractor", "item": "https://sshihabb007.github.io/universal-downloader/" }
+          ]
         },
         {
           "@type": "Person",
           "@id": "https://sshihabb007.github.io/#person",
           "name": "Mehedi Hasan Shihab",
+          "alternateName": ["sshihabb007", "sshihab007", "Shihab"],
           "url": "https://sshihabb007.github.io/",
           "sameAs": [
             "https://www.linkedin.com/in/mehedi-hasan-shihab",
@@ -169,27 +197,20 @@
 
     <!-- Global CSS -->
     <link rel="stylesheet" href="../css/style.css?v=3.0">
+    <link rel="stylesheet" href="../css/tools-tailwind.min.css?v=1.0">
+    <link rel="stylesheet" href="../css/content-sections.css?v=1.0">
     <!-- Local CSS -->
     <link rel="stylesheet" href="style.css">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"></noscript>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false },
-            theme: {
-                extend: {
-                    colors: {
-                        indigo: {
-                            500: '#3B82F6',
-                            600: '#2563EB',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <style>
+        /* Theme parity for universal-downloader blue-shifted indigo accents */
+        .text-indigo-500 { color: #3B82F6; }
+        .bg-indigo-600 { background-color: #2563EB; }
+        .hover\:bg-indigo-500:hover { background-color: #3B82F6; }
+        .focus\:ring-indigo-500:focus { --tw-ring-color: #3B82F6; }
+    </style>
 </head>
 
 <body class="flex flex-col min-h-screen">
@@ -198,33 +219,78 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Navbar -->
-    <div id="site-header" data-basepath="../">
-        <noscript>
-            <nav class="navbar" aria-label="Primary navigation">
-                <a href="../" class="nav-brand"><span>Mehedi Hasan</span>Shihab</a>
-                <div class="nav-links">
-                    <a href="../">Home</a>
-                    <a href="../front/projects">Notable Projects</a>
-                    <a href="../front/certifications">Certifications</a>
-                    <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer">Games</a>
-                    <a href="../tools/">Tools</a>
-                    <a href="../front/contact">Contact Me</a>
-                </div>
-            </nav>
-        </noscript>
-    </div>
+    <a href="#main-content" class="shihab_skip_link">Skip to main content</a>
 
-    <main class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-8 items-center justify-center relative overflow-hidden">
-        <!-- Glowing Hero Backgrounds complying with DESIGN.md section 3 -->
+    <!-- Navbar -->
+    <!-- @component:header:start -->
+<nav class="navbar" aria-label="Primary navigation">
+    <a href="../" class="nav-brand" style="text-decoration: none;"><span>Mehedi Hasan</span>Shihab</a>
+    <div class="nav-links">
+        <a href="../">Home</a>
+        <a href="../#services">Services</a>
+        <a href="../front/projects">Projects</a>
+        <div class="nav-dropdown">
+            <div class="shihab_nav_dropdown_trigger">
+                <a href="../tools/" class="shihab_nav_tools_link">Tools</a>
+                <button type="button" class="nav-dropdown-toggle shihab_nav_dropdown_caret" aria-controls="shihab_nav_tools_menu" aria-expanded="false" aria-label="Toggle Tools submenu"><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            <div id="shihab_nav_tools_menu" class="nav-dropdown-content">
+                <a href="../tools/" class="shihab_nav_dropdown_all"><i class="fas fa-th-large" aria-hidden="true"></i> All Tools &amp; Software (16)</a>
+                <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="shihab_nav_dropdown_games"><i class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 PWA Games)</a>
+                <a href="../advanced-calculator/"><i class="fas fa-square-root-alt" aria-hidden="true"></i> Advanced Calculator</a>
+                <a href="../compressor/"><i class="fas fa-image" aria-hidden="true"></i> Image &amp; Audio Converter</a>
+                <a href="../audio-to-text/"><i class="fas fa-microphone" aria-hidden="true"></i> Audio to Text</a>
+                <a href="../tax-calculator/"><i class="fas fa-calculator" aria-hidden="true"></i> Tax Calculator</a>
+                <a href="../power-calculator/"><i class="fas fa-plug" aria-hidden="true"></i> Power Calculator</a>
+                <a href="../age-calculator/"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Age Calculator Pro</a>
+                <a href="../bmi-calculator/"><i class="fas fa-weight" aria-hidden="true"></i> BMI Calculator</a>
+                <a href="../land-calculator/"><i class="fas fa-map-marked-alt" aria-hidden="true"></i> Land Calculator</a>
+                <a href="../currency-converter/"><i class="fas fa-money-bill-wave" aria-hidden="true"></i> Currency Converter</a>
+                <a href="../qr-generator/"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Generator Pro</a>
+                <a href="../universal-downloader/"><i class="fas fa-download" aria-hidden="true"></i> Universal Downloader</a>
+            </div>
+        </div>
+        <a href="../front/certifications">Certifications</a>
+    </div>
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 12px;">
+        <button type="button" id="sshihabb007-theme-toggle" class="btn btn-outline"
+            style="font-size: 0.9rem; padding: 8px 12px; border-color: var(--border-color); color: var(--text-main); background: transparent; cursor: pointer; border-radius: 4px;"
+            aria-label="Toggle color theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.9rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+    </div>
+</nav>
+
+<div class="color-switcher-container">
+    <div class="color-palette" id="color-palette" style="display: none;">
+        <button type="button" class="color-btn active" data-color="default" style="background: #F8FAFC; border: 1px solid #94A3B8;" aria-label="Default accent color" aria-pressed="true"></button>
+        <button type="button" class="color-btn" data-color="#0EA5E9" style="background: #0EA5E9;" aria-label="Cyan accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#3B82F6" style="background: #3B82F6;" aria-label="Blue accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#A855F7" style="background: #A855F7;" aria-label="Purple accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#EC4899" style="background: #EC4899;" aria-label="Pink accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#10B981" style="background: #10B981;" aria-label="Green accent color" aria-pressed="false"></button>
+        <button type="button" class="color-btn" data-color="#F59E0B" style="background: #F59E0B;" aria-label="Orange accent color" aria-pressed="false"></button>
+    </div>
+    <div class="switcher-controls">
+        <button type="button" id="palette-toggle" class="icon-btn" aria-label="Toggle accent color palette" aria-expanded="false" aria-controls="color-palette"><i class="fas fa-palette" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+    <!-- @component:header:end -->
+
+    <main id="main-content" class="w-full max-w-7xl mx-auto flex-grow flex flex-col px-4 py-8 items-center justify-center relative overflow-hidden">
+        <!-- Glowing Hero Backgrounds -->
         <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full blur-3xl" style="background: var(--hero-glow-1); opacity: 0.15; pointer-events: none;"></div>
         <div class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full blur-3xl" style="background: var(--hero-glow-2); opacity: 0.15; pointer-events: none;"></div>
 
         <div class="text-center mb-8 z-10">
             <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2" style="color: var(--text-main);">
-                Universal <span class="text-indigo-500">Downloader</span>
+                Universal <span class="text-indigo-500">Media Extractor</span>
             </h1>
-            <p style="color: var(--text-muted);" class="font-medium text-sm sm:text-base mb-1">Lossless Media Streamer Core</p>
+            <p style="color: var(--text-muted);" class="font-medium text-sm sm:text-base mb-1">Ad-Free Lossless Public Media &amp; Audio Stream Utility</p>
             <p style="color: var(--text-muted);" class="text-xs sm:text-sm font-semibold">Developed by <a href="../" class="hover:underline" style="color: var(--primary-color); text-decoration: none;">Mehedi Hasan Shihab</a> &middot; <a href="../tools/" class="hover:underline" style="color: var(--primary-color); text-decoration: none;">All Tools</a></p>
         </div>
 
@@ -236,30 +302,30 @@
                 
                 <!-- Format Toggle Options -->
                 <div class="flex justify-between items-center">
-                    <label class="block text-xs font-bold uppercase" style="color: var(--text-muted);">Format Mode</label>
+                    <span class="block text-xs font-bold uppercase" style="color: var(--text-muted);">Format Mode</span>
                     <div class="mehedi_toggle_container">
-                        <button id="mehedi_toggleVideo" class="mehedi_toggle_btn active">Video/Images</button>
-                        <button id="mehedi_toggleAudio" class="mehedi_toggle_btn">Audio (MP3)</button>
+                        <button type="button" id="mehedi_toggleVideo" class="mehedi_toggle_btn active">Video/Images</button>
+                        <button type="button" id="mehedi_toggleAudio" class="mehedi_toggle_btn">Audio (MP3)</button>
                     </div>
                 </div>
 
                 <!-- Input Stream URL -->
                 <div>
-                    <label class="block text-xs font-bold uppercase mb-2" style="color: var(--text-muted);">Target Stream URL</label>
+                    <label for="shihab_targetUrl" class="block text-xs font-bold uppercase mb-2" style="color: var(--text-muted);">Public Media URL</label>
                     <div class="relative flex items-center">
-                        <input type="url" id="shihab_targetUrl" placeholder="Paste YouTube, TikTok, Instagram, Twitter or Reddit Link..." 
+                        <input type="url" id="shihab_targetUrl" placeholder="Paste a public, creator-authorized media link..." 
                                class="sshihabb007_input w-full border-none p-4 pr-14 rounded-2xl outline-none font-semibold text-sm focus:ring-2 focus:ring-indigo-500"
                                style="background-color: var(--bg-hover); color: var(--text-main); border: 1px solid var(--border-color);">
-                        <button id="mehedi_pasteBtn" type="button" 
+                        <button id="mehedi_pasteBtn" type="button" aria-label="Paste URL from clipboard"
                                 class="absolute right-3 w-9 h-9 rounded-xl flex items-center justify-center transition border-none cursor-pointer duration-200"
                                 title="Paste from clipboard">
-                            <i class="fas fa-paste text-xs"></i>
+                            <i class="fas fa-paste text-xs" aria-hidden="true"></i>
                         </button>
                     </div>
                 </div>
 
                 <!-- Action Execution Button -->
-                <button id="mehedi_extractBtn" 
+                <button type="button" id="mehedi_extractBtn" 
                         class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-black tracking-wider uppercase text-xs py-4 px-6 rounded-2xl transition duration-200 active:scale-[0.99] shadow-lg shadow-indigo-900/10 cursor-pointer border-none">
                     Execute Lossless Extraction
                 </button>
@@ -301,41 +367,158 @@
                 <div id="mehedi_galleryPresenter" class="hidden mt-6 rounded-2xl border p-4 space-y-4" style="background-color: var(--bg-hover); border: 1px solid var(--border-color);">
                     <div class="flex items-center justify-between border-b pb-2" style="border-color: var(--border-color);">
                         <h2 class="text-xs font-black uppercase tracking-wider flex items-center gap-1.5" style="color: var(--text-main);">
-                            <i class="fas fa-images text-indigo-500"></i> Extracted Slide Gallery
+                            <i class="fas fa-images text-indigo-500" aria-hidden="true"></i> Extracted Slide Gallery
                         </h2>
                         <span id="mehedi_galleryCount" class="text-[10px] font-mono px-2 py-0.5 rounded-full font-bold" style="background-color: var(--bg-dark); color: var(--primary-color);">0 Assets</span>
                     </div>
-                    <div id="mehedi_galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                        <!-- Dynamically filled by script.js -->
-                    </div>
+                    <div id="mehedi_galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4"></div>
                 </div>
 
                 <!-- Cloudflare Worker Setup Hint (shown only on persistent failure) -->
                 <div id="mehedi_workerHint" class="hidden mt-4 rounded-2xl border p-4 text-xs" style="border-color: #f59e0b33; background-color: rgba(245,158,11,0.05);">
-                    <p class="font-bold mb-2" style="color:#f59e0b;">⚠️ Why does this happen?</p>
-                    <p style="color: var(--text-muted); line-height: 1.6;">All public Cobalt servers block direct browser requests (CORS policy) and Instagram requires login. For a permanent fix, <a href="https://github.com/sshihabb007" target="_blank" rel="noopener noreferrer" style="color:var(--primary-color);">deploy a free Cloudflare Worker</a> as a personal CORS bridge — takes 2 minutes and is 100% free.</p>
+                    <p class="font-bold mb-2" style="color:#f59e0b;">⚠️ Why did extraction fail?</p>
+                    <p style="color: var(--text-muted); line-height: 1.6;">Some public media hosts enforce strict browser CORS policies or require authentication. Deploy a free personal Cloudflare Worker CORS bridge or try our open-source <a href="../tools/?item=mhs-download-manager" style="color:var(--primary-color);">MHS Download Manager</a> desktop suite for direct authorized stream saving.</p>
                 </div>
 
             </div>
         </div>
+
+        <!-- Visible Editorial Guide -->
+        <div class="max-w-4xl mx-auto w-full mt-10 z-10">
+            <section class="shihab_tool_guide" aria-labelledby="downloader_guide_heading">
+                <div class="shihab_tool_guide_meta">
+                    <span>CORS-Safe Web Media Utility Guide</span>
+                    <span>Last updated: <time datetime="2026-12-21">December 21, 2026</time></span>
+                </div>
+                <h2 id="downloader_guide_heading">How CORS-Safe Browser Media &amp; Audio Stream Extraction Works</h2>
+                <p class="shihab_tool_guide_intro">
+                    Universal Media Extractor is a clean, ad-free browser utility built for creators, editors, and researchers who need to archive their own published clips, Creative Commons videos, photo carousels, or 320&nbsp;kbps MP3 audio tracks without intrusive pop-ups or malware banners. Requests route first through a dedicated Cloudflare Worker CORS bridge before seamlessly failing over across public extraction nodes.
+                </p>
+
+                <h3>How to Archive Authorized Public Media in 3 Steps</h3>
+                <ol>
+                    <li><strong>Select output format:</strong> Keep <em>Video/Images</em> selected for original-quality video streams and multi-slide photo galleries, or switch to <em>Audio (MP3)</em> for 320&nbsp;kbps audio-only extraction.</li>
+                    <li><strong>Paste your public link:</strong> Paste any supported public URL into the field above (or tap the quick clipboard Paste button) and click <em>Execute Lossless Extraction</em>.</li>
+                    <li><strong>Preview &amp; save locally:</strong> Watch progress live in the diagnostic terminal, preview single streams directly in the HTML5 player, or download individual carousel slides cleanly.</li>
+                </ol>
+
+                <h3>Extraction Modes, Routing &amp; Responsible Use Reference</h3>
+                <div class="shihab_table_wrap">
+                    <table class="shihab_guide_table">
+                        <thead>
+                            <tr>
+                                <th>Mode / Layer</th>
+                                <th>Output &amp; Quality</th>
+                                <th>Technical Behavior</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Video / Image Mode</strong></td>
+                                <td>Up to 1080p HD Video or Original Slide Photos</td>
+                                <td>Renders inline HTML5 preview player or multi-slide Save grid</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Audio (MP3) Mode</strong></td>
+                                <td>320 kbps MP3 Audio Stream</td>
+                                <td>Extracts audio track directly without downloading heavy video frames</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CORS Relay &amp; Failover</strong></td>
+                                <td>Cloudflare Worker + 6 Fallback Nodes</td>
+                                <td>Handles browser cross-origin restrictions transparently with live logs</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Authorized Use Scope</strong></td>
+                                <td>Public / Creator-Owned / CC Media Only</td>
+                                <td>Respects logins, DRM, and platform terms; never circumvents paywalls</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Frequently Asked Questions</h3>
+                <div class="shihab_faq_list">
+                    <details open>
+                        <summary>What kinds of media links should I use with Universal Media Extractor?</summary>
+                        <p>Use this utility strictly for your own content, Creative Commons assets, public domain media, or streams where you hold explicit permission from the creator. It does not bypass logins, paywalls, or DRM protection.</p>
+                    </details>
+                    <details>
+                        <summary>Why do browser-based extractors sometimes encounter CORS blocks?</summary>
+                        <p>Modern web browsers enforce Cross-Origin Resource Sharing (CORS) policies that block static web pages from directly reading API responses on third-party origins. This tool mitigates transient CORS blocks by routing first through a personal Cloudflare Worker bridge and failing over across 6 public nodes.</p>
+                    </details>
+                    <details>
+                        <summary>What is the difference between Video/Images mode and Audio (MP3) mode?</summary>
+                        <p>Video/Images mode resolves the highest available original video stream (up to 1080p) or multi-slide image gallery with inline preview. Audio (MP3) mode requests an audio-only 320 kbps MP3 stream suitable for podcasts, lectures, or voice archiving.</p>
+                    </details>
+                    <details>
+                        <summary>What if I need multi-threaded desktop downloads or local container muxing?</summary>
+                        <p>For heavy multi-gigabyte archives, batch queues, or native browser integration without web CORS limits, check out our open-source <a href="../tools/?item=mhs-download-manager">MHS Download Manager (Rust v2.1.0 &amp; C# v1.2.4)</a> in the Tools catalog.</p>
+                    </details>
+                </div>
+
+                <h3>Related Free Media &amp; AI Tools</h3>
+                <div class="shihab_related_tools">
+                    <a href="../compressor/">Image &amp; Audio Converter (FFmpeg WASM)</a>
+                    <a href="../audio-to-text/">ScribeAI Audio to Text Transcriber</a>
+                    <a href="../qr-generator/">Custom QR Code Generator with Logo</a>
+                    <a href="../tools/">Browse All 17 Free Tools</a>
+                </div>
+            </section>
+
+            <!-- @component:tool-cta:start slug="universal-downloader" -->
+<aside class="shihab_tool_cta" data-tool-cta="universal-downloader" aria-label="Custom software engineering services">
+    <div class="shihab_tool_cta_content">
+        <span class="shihab_tool_cta_eyebrow">Need a Custom Web App, AI Tool, or Automation?</span>
+        <h2 class="shihab_tool_cta_heading">Need a Custom Download Engine, Chrome/Brave Extension, or Rust/C# Desktop App?</h2>
+        <p class="shihab_tool_cta_body">Creator of MHS Download Manager (Rust &amp; C#), MediaMan MV3, and MASTER VPN PRO — available to engineer custom desktop utilities, browser extensions, and edge APIs.</p>
+    </div>
+    <div class="shihab_tool_cta_actions">
+        <a href="../front/contact?service=browser-desktop-tools&from=universal-downloader" class="shihab_tool_cta_btn shihab_tool_cta_btn--primary" data-tool-cta="universal-downloader" data-cta-kind="primary">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Start a Project
+        </a>
+        <a href="../#services" class="shihab_tool_cta_btn shihab_tool_cta_btn--outline" data-tool-cta="universal-downloader" data-cta-kind="secondary">
+            <i class="fas fa-briefcase" aria-hidden="true"></i> View Portfolio
+        </a>
+    </div>
+</aside>
+            <!-- @component:tool-cta:end -->
+        </div>
     </main>
 
     <!-- Footer -->
-    <div id="site-footer" data-basepath="../">
-        <noscript>
-            <footer style="text-align:center;padding:32px 16px;font-size:0.9rem;">
-                <p><a href="../">Home</a> · <a href="../tools/">All Tools (16)</a> · <a href="../front/projects">Notable Projects</a> · <a href="../front/certifications">Certifications</a> · <a href="../front/contact">Contact Me</a></p>
-                <p>&copy; 2019–2026 Mehedi Hasan Shihab. All rights reserved.</p>
-            </footer>
-        </noscript>
+    <!-- @component:footer:start -->
+<footer
+    style="text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+    <div style="margin-bottom: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        <a href="../front/contact" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-envelope" aria-hidden="true"></i> Contact Me</a>
+        <a href="../tools/" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-toolbox" aria-hidden="true"></i> All Tools (16)</a>
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-gamepad" aria-hidden="true"></i> GamesPark (30 Games)</a>
+        <a href="../front/projects" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-code-branch" aria-hidden="true"></i> Projects</a>
+        <a href="../front/certifications" class="btn btn-outline" style="font-size: 0.85rem; padding: 8px 16px;"><i
+                class="fas fa-award" aria-hidden="true"></i> Certifications (5)</a>
     </div>
+    <p style="margin-bottom: 10px; font-size: 0.82rem;">
+        <a href="https://github.com/sshihabb007" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GitHub</a> &middot;
+        <a href="https://www.linkedin.com/in/mehedi-hasan-shihab" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">LinkedIn</a> &middot;
+        <a href="https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet" target="_blank" rel="me noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">Google Credentials</a> &middot;
+        <a href="https://sshihabb007.github.io/GamesPark/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none; margin: 0 8px;">GamesPark</a> &middot;
+        <a href="../llms.txt" style="color: inherit; text-decoration: none; margin: 0 8px;">LLMs.txt</a>
+    </p>
+    <p>&copy; 2019&ndash;2026 <a href="../" style="color: inherit; text-decoration: none; font-weight: 600;">Mehedi Hasan Shihab</a>. All rights reserved.</p>
+</footer>
+    <!-- @component:footer:end -->
 
-    <script src="../js/load-components.js?v=3.1"></script>
-    <script src="../js/theme.js?v=2.9"></script>
-    <script src="../js/shihab-security.js"></script>
+    <script src="../js/load-components.js?v=3.2" defer></script>
+    <script src="../js/theme.js?v=3.0" defer></script>
+    <script src="../js/shihab-security.js" defer></script>
 
     <!-- Local Downloader Script -->
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 
     <!-- Custom Cursor -->
     <div class="cursor-dot" aria-hidden="true"></div>
@@ -344,9 +527,7 @@
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('../sw.js').then(reg => {
-                    console.log('Service Worker registered!');
-                }).catch(err => console.log('Service Worker registration failed', err));
+                navigator.serviceWorker.register('../sw.js').catch(() => {});
             });
         }
     </script>
