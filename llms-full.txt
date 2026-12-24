@@ -81,7 +81,7 @@
    - Live Arcade: https://sshihabb007.github.io/GamesPark/ | Repository: https://github.com/sshihabb007/GamesPark
    - Specs: Zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable games across 7 genres, mobile landscape play across 26 games, ergonomic phone Circle D-Pad with vibration toggle, 31 standalone installable PWAs (93 raster PNG icons, 31 scoped offline Service Workers), 4-layer Save Vault, and v2-signed offline Android APKs (`SuperMario-v1.0.0.apk`, `SpaceShootMath-v1.0.0.apk`).
 
-## 7. Complete Catalog of 11 Free Browser Web Tools
+## 7. Complete Catalog of 12 Free Browser Web Tools
 Hosted free and signup-free at https://sshihabb007.github.io/tools/ (supports live search via `?q=`):
 1. **Bangladesh Income Tax Calculator** — https://sshihabb007.github.io/tax-calculator/ ([Source](https://github.com/sshihabb007/TAX-Calculator)): NBR e-Return calculator supporting AY 2025–26 (FY 2024–25: 3.5L/4.0L/4.75L/5.0L thresholds, 5%–30% slabs, min(1/3, 4.5L) salary exemption) and AY 2026–27 (FY 2025–26 Finance Ordinance 2025: 3.75L/4.25L/5.0L/5.25L thresholds, 10%–30% slabs, min(1/3, 5.0L) salary exemption, flat 5,000 BDT / 1,000 BDT new-taxpayer min tax), investment rebate optimizer, IT-10BB, and surcharge.
 2. **Land Calculator Pro (Shotok / Shatak / Katha / Bigha)** — https://sshihabb007.github.io/land-calculator/: 8-unit Bangladesh land converter (`1 Shotok/Decimal = 435.6 Sq Ft`, `1 Katha = 720 Sq Ft`, `1 Standard Bigha = 20 Katha = 33 Decimal`), Gunter's Chain survey area tool, and crawlable Bangladesh Land Terms Wiki (`RS Khatian`, `SA Khatian`, `Mouza`, `Bigha`).
@@ -94,6 +94,7 @@ Hosted free and signup-free at https://sshihabb007.github.io/tools/ (supports li
 9. **Age Calculator Pro** — https://sshihabb007.github.io/age-calculator/: Exact chronological age in years, months, days, and total hours, next birthday countdown, generational cohort, and zodiac milestones.
 10. **BMI Calculator Pro** — https://sshihabb007.github.io/bmi-calculator/: Interactive Metric/Imperial BMI gauge with WHO and Asian-Pacific healthy weight reference classifications.
 11. **Universal Downloader** — https://sshihabb007.github.io/universal-downloader/: Ad-free stream extractor interface for online video and audio with optional self-hosted Cloudflare Worker CORS bridge.
+12. **Online Teleprompter Pro** — https://sshihabb007.github.io/teleprompter/: CuePrompter-style browser teleprompter featuring 3-tier always-on-top floating Picture-in-Picture (Document PiP + Canvas Video PiP fallback + popup), localStorage auto-saved scripts, beamsplitter horizontal/vertical mirror flip, WPM/ETA pacing, and optional local webcam MediaRecorder video capture with zero server uploads.
 
 ## 8. Additional Open-Source & Notable Repositories (33+ Total)
 Full archive at https://sshihabb007.github.io/front/projects including:
@@ -105,5 +106,5 @@ Full archive at https://sshihabb007.github.io/front/projects including:
 - `Shihab-Site-Auditor-pro` (https://github.com/sshihabb007/Shihab-Site-Auditor-pro) — Client-side Technical SEO & DOM auditing tool
 - `Hospital-Management-System-by-Oracle-10G-and-PLSQL` (https://github.com/sshihabb007/Hospital-Management-System-by-Oracle-10G-and-PLSQL) — C# & Oracle PL/SQL hospital system
 
-## 9. Canonical Route Index (16 Public Pages)
+## 9. Canonical Route Index (17 Public Pages)
 See https://sshihabb007.github.io/sitemap.xml (`lastmod`: `2026-12-21`).

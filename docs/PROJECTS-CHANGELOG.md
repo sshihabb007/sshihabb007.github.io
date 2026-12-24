@@ -1,7 +1,7 @@
 # Projects & Portfolio Changelog — `RESUME nwan` (Branch `nwan`)
 
 > **Canonical Identity:** **Mehedi Hasan Shihab** (`sshihabb007` & `sshihab007`) — Senior Software Engineer at BERI & Remote Web Developer at MAC Technology Australia (`https://sshihabb007.github.io/`).  
-> **Sync Date:** December 21–22, 2026 | **Branch Scope:** `nwan` (16 public pages, preserved `HEAD` `c87b98d` UI & 10-mode Three.js animation engine + additive `css/content-sections.css`).
+> **Sync Date:** December 21–22, 2026 | **Branch Scope:** `nwan` (17 public pages, preserved `HEAD` `c87b98d` UI & 10-mode Three.js animation engine + additive `css/content-sections.css`).
 
 ---
 
@@ -48,9 +48,9 @@ Reconciled across `index.html`, `js/home-data.js`, `asset/icons/tech-sprite.svg`
 
 ---
 
-## 4. 11 Bundled Browser Web Tools & Daily-Use Asset Protection
+## 4. 12 Bundled Browser Web Tools & Daily-Use Asset Protection
 
-- **Enriched Below-the-Fold Editorial Content:** All 11 tool pages (`tax-calculator/`, `land-calculator/`, `currency-converter/`, `advanced-calculator/`, `qr-generator/`, `audio-to-text/`, `compressor/`, `power-calculator/`, `age-calculator/`, `bmi-calculator/`, `universal-downloader/`) include visible reference guides, comparison/formula tables, 4–5 FAQs synced to `FAQPage` JSON-LD, related tool links, and baked contextual Tool-to-Hire CTA cards styled via additive `css/content-sections.css`.
+- **Enriched Below-the-Fold Editorial Content:** All 12 tool pages (`tax-calculator/`, `land-calculator/`, `currency-converter/`, `advanced-calculator/`, `qr-generator/`, `audio-to-text/`, `compressor/`, `power-calculator/`, `age-calculator/`, `bmi-calculator/`, `universal-downloader/`, `teleprompter/`) include visible reference guides, comparison/formula tables, 4–5 FAQs synced to `FAQPage` JSON-LD, related tool links, and baked contextual Tool-to-Hire CTA cards styled via additive `css/content-sections.css`.
 - **Keyless FX Integration:** `currency-converter/script.js` uses keyless `https://open.er-api.com/v6/latest/USD` with an embedded 45-currency offline fallback (zero hardcoded API keys).
 - **Daily-Use Binary & Media Assets Preserved Untouched:** `compressor/ffmpeg-core.wasm`, `compressor/ffmpeg-core.js`, `compressor/ffmpeg-util.js`, `compressor/ffmpeg.min.js`, `compressor/coi-serviceworker.js`, `audio-to-text/jfk.wav`, and `audio-to-text/test.wav`.
 
@@ -59,5 +59,5 @@ Reconciled across `index.html`, `js/home-data.js`, `asset/icons/tech-sprite.svg`
 ## 5. OPSEC, Security Script Policy & Exact UI Preservation
 
 - **OPSEC Redactions Enforced:** Redacted exposed client admin credentials and compromised server filenames across `front/projects.html` and asserted zero re-introduction in `scripts/verify-site.mjs`.
-- **Security Protection Kept Enabled (`ENABLE_SECURITY_PROTECTION = true`):** Per explicit owner policy, `js/shihab-security.js` remains verbatim to `HEAD` (`c87b98d`) and is loaded via `<script src="...js/shihab-security.js" defer></script>` on all 16 public content pages.
+- **Security Protection Kept Enabled (`ENABLE_SECURITY_PROTECTION = true`):** Per explicit owner policy, `js/shihab-security.js` remains verbatim to `HEAD` (`c87b98d`) and is loaded via `<script src="...js/shihab-security.js" defer></script>` on all 17 public content pages.
 - **Exact `HEAD` UI & 10-Mode Animations Preserved:** `js/anim/index.js`, `css/ayan-animations.css`, `css/inner-theme.css`, `css/style.css`, `css/home-structure.css`, `js/theme.js`, and `js/shihab-security.js` remain verbatim to committed `HEAD` (`c87b98d`), Hero Typewriter animation is restored in `js/home-ui.js` & `index.html`, and all 10 Three.js/WebGL animation modes boot immediately on `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html`.

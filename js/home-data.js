@@ -1,7 +1,7 @@
 /* ==========================================================================
    Mehedi Hasan Shihab — Homepage Structured Catalog Data (shihabCV v6)
    Contains 46 Canonical Technical Skills (local tech-sprite.svg), All 33
-   Projects (commercial case studies + latest verified releases), and All 11
+   Projects (commercial case studies + latest verified releases), and All 12
    Bundled Web Tools.
    ========================================================================== */
 (function () {
@@ -841,6 +841,17 @@
         url: './universal-downloader/',
         accent: '#3B82F6',
         tags: ['Cobalt v10', '320 kbps MP3', 'Multi-Node']
+      },
+      {
+        id: 'tool-teleprompter',
+        title: 'Online Teleprompter Pro',
+        category: 'ai_media',
+        categoryLabel: 'AI & Media Suite',
+        subtitle: 'Always-On-Top Floating PiP & Local Recorder',
+        desc: 'CuePrompter-style browser teleprompter that floats always-on-top over Zoom, OBS, and other tabs via Document & Video PiP, auto-saves scripts locally, supports beamsplitter mirror flip, and records local video with zero uploads.',
+        url: './teleprompter/',
+        accent: '#0EA5E9',
+        tags: ['Always-On-Top PiP', 'Mirror & Record', 'Auto-Save']
       },
       {
         id: 'tool-tax',

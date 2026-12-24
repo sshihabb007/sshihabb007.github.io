@@ -39,6 +39,7 @@ const TOOL_DIRS = [
   'age-calculator',
   'bmi-calculator',
   'universal-downloader',
+  'teleprompter',
 ];
 
 const DAILY_USE_REQUIRED_FILES = [
@@ -330,7 +331,7 @@ function verifyBranchAndInvariants(profile) {
 }
 
 function verifyRobotsSitemapLlmsIndexNowCiDocs(profile) {
-  const expectedPageCount = profile.isNwan ? 16 : 15;
+  const expectedPageCount = profile.isNwan ? 17 : 15;
 
   // 1. robots.txt
   const robotsPath = path.join(ROOT, 'robots.txt');
@@ -495,7 +496,7 @@ function verifyManifestsAndIcons() {
   }
 
   const manifestPaths = ['manifest.json', ...TOOL_DIRS.map((d) => `${d}/manifest.json`)];
-  check(manifestPaths.length === 12, `Expected 12 manifest.json files, configured ${manifestPaths.length}`);
+  check(manifestPaths.length === 13, `Expected 13 manifest.json files, configured ${manifestPaths.length}`);
 
   for (const relManifest of manifestPaths) {
     const abs = path.join(ROOT, relManifest);
@@ -715,7 +716,7 @@ function verifySecurityScriptAndCss(profile) {
     }
   }
 
-  // 5. sw.js precaches additive css/content-sections.css?v=1.0 and uses v38 cache
+  // 5. sw.js precaches additive css/content-sections.css?v=1.0 and uses v39 cache
   const swPath = path.join(ROOT, 'sw.js');
   check(fs.existsSync(swPath), 'Missing sw.js');
   if (fs.existsSync(swPath)) {
@@ -725,7 +726,7 @@ function verifySecurityScriptAndCss(profile) {
       'sw.js STATIC_ASSETS must include ./css/content-sections.css?v=1.0',
     );
     if (profile.isNwan) {
-      check(swText.includes('sshihabb007-pwa-v38'), 'sw.js CACHE_NAME must be bumped to sshihabb007-pwa-v38');
+      check(swText.includes('sshihabb007-pwa-v39'), 'sw.js CACHE_NAME must be bumped to sshihabb007-pwa-v39');
     }
   }
 
@@ -964,7 +965,7 @@ function verifyHtmlPages(profile, sitemapUrls) {
     );
     check(hasLlmsLink, `${rel}: missing <link rel="alternate" type="text/plain" href="${SITE_ORIGIN}/llms.txt">`);
 
-    // Visible editorial word count >= 250 on contact & all 11 tools
+    // Visible editorial word count >= 250 on contact & all 12 tools
     if (isContactPage || isToolPage) {
       const words = countVisibleWords(raw);
       check(words >= 250, `${rel}: visible word count ${words} is below minimum 250`);

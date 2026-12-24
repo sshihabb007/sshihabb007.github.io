@@ -682,6 +682,50 @@
       }
     },
 
+    'teleprompter': {
+      id: 'teleprompter',
+      title: 'Online Teleprompter Pro',
+      subtitle: 'Always-On-Top Floating PiP Teleprompter, Auto-Saved Script Library, Mirror Flip & Local Webcam Recorder',
+      group: 'web',
+      category: 'media-ai',
+      categoryLabel: 'Media & AI',
+      icon: 'fas fa-scroll',
+      accent: 'blue',
+      runtime: '100% Client-Side · Document & Video PiP · Offline PWA',
+      overview:
+        'CuePrompter-style browser teleprompter built for creators, presenters, and remote calls. Float your scrolling script always-on-top over Zoom, Google Meet, Microsoft Teams, OBS, or other browser tabs via 3-tier Picture-in-Picture, auto-save scripts privately in localStorage, flip horizontally/vertically for beamsplitter rigs, and record local webcam video with zero server uploads.',
+      specs: [
+        { label: 'Always-On-Top PiP', value: '3-Tier Floating Engine: Document Picture-in-Picture, Canvas Video PiP Fallback & Detachable Popup' },
+        { label: 'Playback & Optics', value: 'Variable Speed (WPM / px/s), Countdown Timer, Eye-Line Guide, H/V Mirror Flip, Custom Font & Margin' },
+        { label: 'Script Management', value: 'Instant localStorage Auto-Save, Multi-Script Library, Word Count & Live Reading-Time ETA, .txt Import/Export' },
+        { label: 'Recording & Privacy', value: 'Optional Webcam Preview & Local MediaRecorder Capture (WebM/MP4) · 100% On-Device, Zero Uploads' }
+      ],
+      capabilities: [
+        {
+          lead: 'Always-On-Top Floating Window Over Any App',
+          detail: 'Uses modern Document Picture-in-Picture for a true interactive always-on-top mini-prompter with live controls over Zoom, OBS, Teams, or slide decks, falling back seamlessly to Canvas-streamed Video PiP on browsers without Document PiP.'
+        },
+        {
+          lead: 'Studio Prompter Stage & Beamsplitter Mirroring',
+          detail: 'Smooth 60fps requestAnimationFrame scrolling with adjustable speed, font size, font family, line height, reading margins, focus eye-line marker, countdown start, fullscreen mode, and horizontal/vertical mirror flip for teleprompter glass rigs.'
+        },
+        {
+          lead: 'Auto-Saved Script Library & Keyboard Hotkeys',
+          detail: 'Automatically persists your draft and saved scripts in local browser storage with instant word count, WPM speed calculation, estimated duration, and hands-free Space/Arrow/F/M/R/+/- keyboard controls.'
+        },
+        {
+          lead: 'Private Local Webcam Video Recording',
+          detail: 'Optionally enable your camera overlay positioned directly near the lens eye-line and record video locally via browser MediaRecorder with instant device download and zero cloud upload.'
+        }
+      ],
+      primaryAction: {
+        label: 'Open Online Teleprompter Pro',
+        icon: 'fas fa-arrow-right',
+        url: '../teleprompter/',
+        external: false
+      }
+    },
+
     'advanced-calculator': {
       id: 'advanced-calculator',
       title: 'Advanced Scientific Calculator',

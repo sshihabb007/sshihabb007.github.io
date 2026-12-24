@@ -8,7 +8,7 @@
   "orientation": "portrait-primary",
   "background_color": "#070B14",
   "theme_color": "#070B14",
-  "description": "Professional portfolio and free web tools by Mehedi Hasan Shihab — QR Generator, Calculator, Currency Converter, and more.",
+  "description": "Professional portfolio and 12 free web tools by Mehedi Hasan Shihab — Online Teleprompter, QR Generator, Calculator, Currency Converter, and more.",
   "categories": [
     "utilities",
     "productivity"
@@ -38,7 +38,13 @@
       "name": "All Tools & Software",
       "short_name": "Tools",
       "url": "./tools/",
-      "description": "Browse all 16 open-source software suites and online web tools"
+      "description": "Browse all 18 open-source software suites and online web tools"
+    },
+    {
+      "name": "Online Teleprompter Pro",
+      "short_name": "Teleprompter",
+      "url": "./teleprompter/",
+      "description": "Floating always-on-top browser teleprompter with auto-saved scripts and local recording"
     },
     {
       "name": "QR Code Generator",
@@ -51,12 +57,6 @@
       "short_name": "Calculator",
       "url": "./advanced-calculator/",
       "description": "Scientific and graphing calculator"
-    },
-    {
-      "name": "Currency Converter",
-      "short_name": "Currency",
-      "url": "./currency-converter/",
-      "description": "Live currency converter"
     }
   ]
 }

@@ -29,7 +29,7 @@
 - **Live (AU/UK/BD):** [aielts.com.au](https://aielts.com.au/) (Gemini Live + Vertex AI), [silversprig.com.au](https://silversprig.com.au/), [beri.com.bd](https://www.beri.com.bd/), [mactechnology.com.au](https://mactechnology.com.au/), [hypex.co.uk](https://hypex.co.uk/) (+ [axing.uk](https://axing.uk/)), [locusservices.com.au](https://locusservices.com.au/) (forensic recovery + HubSpot), [themisfamilylawyers.com.au](https://themisfamilylawyers.com.au/).
 - **Open-Source Enterprise/AI:** [AgenticAI-OpenClaw](https://github.com/sshihabb007/AgenticAI-OpenClaw), [MHS-CRM](https://github.com/sshihabb007/MHS-CRM), [AI-CHATBOT-PROJECT](https://github.com/sshihabb007/AI-CHATBOT-PROJECT), [Pricevisible](https://github.com/sshihabb007/Pricevisible).
 
-## 11 Free Web Tools
+## 12 Free Web Tools
 - [BD Income Tax](https://sshihabb007.github.io/tax-calculator/): NBR AY 2025–26 & 2026–27 slabs, rebate & surcharge.
 - [Land Calculator](https://sshihabb007.github.io/land-calculator/): Shotok, Katha, Bigha, Gunter's Chain & Wiki.
 - [Currency Converter](https://sshihabb007.github.io/currency-converter/): 160+ live currencies + offline fallback.
@@ -41,6 +41,7 @@
 - [Age Calculator](https://sshihabb007.github.io/age-calculator/): Exact chronological age & milestones.
 - [BMI Calculator](https://sshihabb007.github.io/bmi-calculator/): Metric/Imperial gauge & WHO/Asian ranges.
 - [Universal Downloader](https://sshihabb007.github.io/universal-downloader/): Ad-free media extractor UI.
+- [Online Teleprompter Pro](https://sshihabb007.github.io/teleprompter/): Always-on-top floating PiP teleprompter, auto-saved scripts, mirror flip & local video recorder.
 
 ## Engagement & Timezone Overlap
 - `UTC+6` (Dhaka) with daily overlap for Australia (AEST/ACST), UK/EU (GMT/CET) & US East mornings; `<24h` reply; fixed-scope, retainer, or 24–48h emergency recovery.
@@ -49,4 +50,4 @@
 - `sshihabb007` and `sshihab007` both refer to **Mehedi Hasan Shihab** (Senior Software Engineer, Dhaka). Unrelated to GitHub `sbshihab24` or gaming channels.
 
 ## Optional
-- [Full Dossier](https://sshihabb007.github.io/llms-full.txt) | [Sitemap (16 pages)](https://sshihabb007.github.io/sitemap.xml)
+- [Full Dossier](https://sshihabb007.github.io/llms-full.txt) | [Sitemap (17 pages)](https://sshihabb007.github.io/sitemap.xml)

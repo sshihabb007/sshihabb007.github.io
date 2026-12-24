@@ -10,7 +10,7 @@ All portfolio themes share the `origin` remote (`https://github.com/sshihabb007/
 
 | Branch | Architecture Style | Certifications Route | Pages in Sitemap | Default Deploy Trigger |
 |---|---|---|---:|---|
-| `nwan` | Modern `v6` portfolio + immediate 10-mode Three.js/WebGL animations + Hero Typewriter | `/front/certifications` | 16 | `workflow_dispatch` (safe; promote manually when ready) |
+| `nwan` | Modern `v6` portfolio + immediate 10-mode Three.js/WebGL animations + Hero Typewriter | `/front/certifications` | 17 | `workflow_dispatch` (safe; promote manually when ready) |
 | `v5` | Classic minimalist (`css/style.css` + AOS animations, zero WebGL) | `/#certifications` | 15 | `push.branches: ["v5"]` + `workflow_dispatch` |
 | `v3` / `v4` / `v6` | Earlier/variant static HTML portfolio branches | Check `front/certifications.html` | 15 or 16 | Keep `workflow_dispatch` ONLY until promoted |
 | `main` | Diverged Next.js App Router codebase (`5a0e29f`) | Next.js App Router (`app/`) | Dynamic / Next | Do **NOT** copy static HTML baking directly; port SEO/GEO/CRO metadata into Next.js `layout.tsx` & `metadata` exports |
@@ -35,7 +35,7 @@ All portfolio themes share the `origin` remote (`https://github.com/sshihabb007/
    - `audio-to-text/jfk.wav`, `audio-to-text/test.wav`
 5. **Inventory exact routes on the target branch:**
    - Does `front/certifications.html` exist?
-   - Which of the 11 tool directories exist?
+   - Which of the 12 tool directories exist?
    - Does the branch use `css/style.css` only (mirror `v5` reference) or `home-structure.css` + `ayan-animations.css` (mirror `nwan` reference)?
 
 ---
@@ -52,12 +52,12 @@ All portfolio themes share the `origin` remote (`https://github.com/sshihabb007/
    - `asset/og-card.jpg` (`1200x630`), `asset/Shihab-640.jpg`, `asset/Shihab-{320,640,960}.webp`, `asset/fav.png`, `asset/favicon.svg`, `asset/icon-192.png`, `asset/icon-512.png`
    - `qr-generator/icon.png` (genuine PNG magic bytes `89 50 4E 47`), `qr-generator/icon-192.png`, `qr-generator/icon-512.png`
 2. Ensure `.nojekyll`, `.well-known/security.txt`, and `404.html` (`noindex, follow`, root `/` paths) exist.
-3. Align all 12 `manifest.json` files so every declared icon `sizes` matches actual PNG IHDR dimensions 100%.
+3. Align all 13 `manifest.json` files so every declared icon `sizes` matches actual PNG IHDR dimensions 100%.
 4. Update `sw.js`: bump `CACHE_NAME` (`v35`+), add `./css/content-sections.css?v=1.0` to `STATIC_ASSETS`, keep Network-First navigations with `404.html` offline fallback (`|| Response.error()`), SWR with `event.waitUntil`, and `.wasm`/`.wav`/`.pdf` exclusion. Verify `compressor/index.html` registers ONLY `coi-serviceworker.js` and `qr-generator/index.html` omits `{ scope: '/' }`.
 
 ### Phase 3 — Additive-Only New-Section CSS & Pre-Compiled Tailwind
 1. Add standalone `css/content-sections.css?v=1.0` styling **only** newly introduced additive classes (`.shihab_geo_*`, `.shihab_compare_*`, `.shihab_process_*`, `.shihab_faq_*`, `.shihab_cf_*`, `.shihab_tool_*`, `.shihab_guide_table`, `.shihab_related_tools`, `.shihab_copy_btn`, `.contact-*`) using the target branch's existing CSS custom properties. Never override `:root`, `body`, `body.light-mode`, `html`, `h1`–`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any committed `HEAD` selector.
-2. Copy `css/tools-tailwind.min.css` and link `../css/content-sections.css?v=1.0` **after** `../css/tools-tailwind.min.css?v=1.0` on all 11 tool pages before removing `<script src="https://cdn.tailwindcss.com">`.
+2. Copy `css/tools-tailwind.min.css` and link `../css/content-sections.css?v=1.0` **after** `../css/tools-tailwind.min.css?v=1.0` on all 12 tool pages before removing `<script src="https://cdn.tailwindcss.com">`.
 
 ### Phase 4 — Component Partials & Build-Time Static Baking
 1. Copy `scripts/build-static.mjs` and `scripts/verify-site.mjs` into `<target>/scripts/`.
@@ -69,7 +69,7 @@ All portfolio themes share the `origin` remote (`https://github.com/sshihabb007/
    - Commercial Hero pitch, `Start a Project` CTA, GEO At-a-Glance passage, 6 Services + comparison table, latest flagship releases (`MHS Download Manager Rust v2.1.0 & C# v1.2.4`, `MASTER VPN PRO v1.4.0`, `MediaMan v2.4.0`, `Driver+ v1.0.1`, `REA Enhanced v7.1.0`, `GamesPark` 30-game arcade — GamesPark-only scope), `46` reconciled skills, resilient zero-data-loss contact form, and Buyer FAQs.
    - Complete JSON-LD `@graph` using API-verified Wikidata QIDs (`Q123688361`, `Q575650`, `Q19399674`, `Q56062435`, `Q756100`, `Q978185`, `Q28865`, `Q2370`, `Q192490`, `Q13166`, `Q3510521`), `ImageObject` `primaryImageOfPage`, `SearchAction`, `FAQPage`, `speakable`, and `dateModified`.
    - `30–60c` `<title>`, `120–160c` description, zero `<meta name="keywords">`, `og:*` + `twitter:*` pointing to `og-card.jpg`, `<link rel="alternate" type="text/plain" href="https://sshihabb007.github.io/llms.txt">`, skip link `#main-content`, `1x <h1>`, and zero heading skips.
-2. Upgrade `tools/index.html` + all 11 tool pages with `>= 250` visible below-the-fold editorial words (How-To, authoritative reference table, 4–5 FAQs synced to `FAQPage` JSON-LD, Related Tools strip, verified AY 2025–26/2026–27 NBR slabs, and Shotok/Shatak Land Calculator copy).
+2. Upgrade `tools/index.html` + all 12 tool pages with `>= 250` visible below-the-fold editorial words (How-To, authoritative reference table, 4–5 FAQs synced to `FAQPage` JSON-LD, Related Tools strip, verified AY 2025–26/2026–27 NBR slabs, and Shotok/Shatak Land Calculator copy).
 
 ### Phase 6 — GEO Discovery Files & Branch-Isolated CI
 1. Copy `robots.txt` and root IndexNow key `7f8223fe306b0585ddde3eed44f431cd.txt` (same key across all branches serving `sshihabb007.github.io`).

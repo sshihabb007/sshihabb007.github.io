@@ -1,6 +1,6 @@
 # SEO, GEO, CRO & UI-Preservation Improvements Log (`nwan` Branch)
 
-> **Scope:** `RESUME nwan` (branch `nwan`, 16 public pages) maintained independently from `RESUME v5` (branch `v5`, 15 public pages) without merging branches.  
+> **Scope:** `RESUME nwan` (branch `nwan`, 17 public pages) maintained independently from `RESUME v5` (branch `v5`, 15 public pages) without merging branches.  
 > **Canonical Entity:** **Mehedi Hasan Shihab** (`sshihabb007` / `sshihab007`) — Full-Stack Software Developer & AI Trainer (`https://sshihabb007.github.io/`).  
 > **Baseline Audit Date:** December 19, 2026 | **Sync Date:** December 21–22, 2026.
 
@@ -23,7 +23,7 @@
 
 | Buyer Persona | `nwan` Before | `nwan` After | Primary Structural Fix |
 |---|---:|---:|---|
-| **Organic Tool Visitor -> Custom Build Lead** | 38 | **86** | Baked 12-slug contextual Tool-to-Hire CTA cards (`?service=&from=`), author attribution links on all 11 tools, GA4 `tool_to_hire_cta_click` |
+| **Organic Tool Visitor -> Custom Build Lead** | 38 | **86** | Baked 13-slug contextual Tool-to-Hire CTA cards (`?service=&from=`), author attribution links on all 12 tools, GA4 `tool_to_hire_cta_click` |
 | **Emergency Hacked-Site Buyer** | 46 | **88** | Dedicated 24–48h SLA WordPress Malware Recovery service card, redacted forensic proof, zero-data-loss inquiry form |
 | **Startup Founder / AI & SaaS Buyer** | 52 | **90** | 1st-person Hero value pitch + `Start a Project` primary CTA, `aielts.com.au` & `MHS-CRM` proof promoted above Education/student repos |
 | **Agency Owner / Remote Tech Lead** | 57 | **88** | Explicit `UTC+6` AU/UK/EU/US timezone overlap, engagement models, Services comparison table, and 1-click email/brief copy controls |
@@ -44,8 +44,8 @@
 
 ### 2.1 Exact UI, Animations, Owner Security Policy & OPSEC
 - **Exact UI, Clean `Inter` Headings & 11-Mode Animation Engine (`WezApps` Mode #11):** Preserved `js/anim/index.js`, `css/style.css`, `css/home-structure.css`, `js/theme.js`, and `js/shihab-security.js` verbatim to committed `HEAD`. Normalized all headings (`h1`–`h6`) from stretched `'Syne'` to crisp `'Inter'` (removing unused `Syne` Google Fonts download) and added **Mode #11 (`wezapps` — `"WezApps"`)** featuring a 60fps GLSL `48×48px` cyber grid, `220px` cursor-illuminated cyan/pink hot-grid spotlight, royal-blue/magenta ambient orbs, `7s` sweeping cyan radar scanline, tri-color neon particle constellation with dynamic web edges & cursor tethers, and counter-breathing dashed hero avatar orbital halos across `index.html`, `front/projects.html`, `front/certifications.html`, and `front/contact.html`. Hero Typewriter Subtitle animation (`#shihab_hero_typed_text` + `#shihab_hero_caret`) runs cleanly in `js/home-ui.js`.
-- **Additive-Only New Section Styling (`css/content-sections.css?v=1.0`):** Extracted styling for all newly added sections (`#at-a-glance` GEO summary, Services comparison table, 4-step Process strip, `#faq` accordion, Contact form qualification/fallback bar, `front/contact.html` layout/badges strip, and below-the-fold 11-tool guides/tables/FAQs/related tools/CTAs) into a standalone additive sheet that never overrides `:root`, `body`, `body.light-mode`, `html`, `h1`–`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any existing `HEAD` selector.
-- **Security Protection Enabled Per Owner Policy:** Kept `ENABLE_SECURITY_PROTECTION = true` in `js/shihab-security.js` and ensured `<script src="...js/shihab-security.js" defer></script>` is present on all 16 public content pages (matching `HEAD` paths), while providing 1-click **Copy Email** and **Copy Full Brief** buttons so buyers can copy contact info effortlessly.
+- **Additive-Only New Section Styling (`css/content-sections.css?v=1.0`):** Extracted styling for all newly added sections (`#at-a-glance` GEO summary, Services comparison table, 4-step Process strip, `#faq` accordion, Contact form qualification/fallback bar, `front/contact.html` layout/badges strip, and below-the-fold 12-tool guides/tables/FAQs/related tools/CTAs) into a standalone additive sheet that never overrides `:root`, `body`, `body.light-mode`, `html`, `h1`–`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any existing `HEAD` selector.
+- **Security Protection Enabled Per Owner Policy:** Kept `ENABLE_SECURITY_PROTECTION = true` in `js/shihab-security.js` and ensured `<script src="...js/shihab-security.js" defer></script>` is present on all 17 public content pages (matching `HEAD` paths), while providing 1-click **Copy Email** and **Copy Full Brief** buttons so buyers can copy contact info effortlessly.
 - **OPSEC Redaction:** Completely redacted a previously exposed live client admin username and compromised server filenames from `front/projects.html` and gated zero re-introduction in `scripts/verify-site.mjs`.
 - **Removed Hardcoded FX API Key:** Replaced the hardcoded ExchangeRate-API key in `currency-converter/script.js` with keyless `https://open.er-api.com/v6/latest/USD` (supporting `data.rates || data.conversion_rates` + 45-currency offline fallback).
 - **CV Privacy Protection:** Kept `Disallow: /asset/shihabCV.pdf` across all crawler blocks in `robots.txt` until the owner rebuilds the PDF without personal phone/home-address PII or typos (see Section 6).
@@ -61,9 +61,9 @@
 
 ### 2.3 Technical Google SEO, Accessibility Structure & Static Delivery
 - **Build-Time Static Component Baking (`scripts/build-static.mjs`):** Eliminated the `robots.txt` `Disallow: /components/` vs runtime `fetch()` WRS crawl outage so Googlebot and Bingbot immediately receive full navigation, tool links, Tool-to-Hire CTAs, and footer `rel="me"` entity links in raw HTML.
-- **Pre-Compiled Static Tailwind (`css/tools-tailwind.min.css`):** Removed render-blocking `<script src="https://cdn.tailwindcss.com">` JIT compiler from all 11 tool pages.
-- **Semantic Accessibility Hygiene:** Skip links (`#main-content`) on all 16 public pages, `1x <h1>` and zero heading skips on every page, zero duplicate IDs, zero empty `<img src="">`, and responsive `<picture>` WebP portraits (`320w`/`640w`/`960w`) + 46-icon local SVG sprite (`asset/icons/tech-sprite.svg`).
-- **Metadata, Canonicals, Manifests & Service Worker:** Synchronized `sitemap.xml` `<lastmod>` (`2026-12-21`, 16 URLs, zero deprecated `<changefreq>`/`<priority>`), standardized `30–60c` titles, `120–160c` descriptions, `1200x630` `og-card.jpg` OG/Twitter tags, `rel="alternate" type="text/plain"` `llms.txt` discovery links on every page, valid PNG magic bytes (`89 50 4E 47`) on `qr-generator/icon.png`, 100% IHDR dimension parity across all 12 `manifest.json` files, and `sw.js` `v38` precaching `./css/content-sections.css?v=1.0`.
+- **Pre-Compiled Static Tailwind (`css/tools-tailwind.min.css`):** Removed render-blocking `<script src="https://cdn.tailwindcss.com">` JIT compiler from all 12 tool pages.
+- **Semantic Accessibility Hygiene:** Skip links (`#main-content`) on all 17 public pages, `1x <h1>` and zero heading skips on every page, zero duplicate IDs, zero empty `<img src="">`, and responsive `<picture>` WebP portraits (`320w`/`640w`/`960w`) + 46-icon local SVG sprite (`asset/icons/tech-sprite.svg`).
+- **Metadata, Canonicals, Manifests & Service Worker:** Synchronized `sitemap.xml` `<lastmod>` (`2026-12-21`, 17 URLs, zero deprecated `<changefreq>`/`<priority>`), standardized `30–60c` titles, `120–160c` descriptions, `1200x630` `og-card.jpg` OG/Twitter tags, `rel="alternate" type="text/plain"` `llms.txt` discovery links on every page, valid PNG magic bytes (`89 50 4E 47`) on `qr-generator/icon.png`, 100% IHDR dimension parity across all 13 `manifest.json` files, and `sw.js` `v39` precaching `./css/content-sections.css?v=1.0`.
 - **Branch-Isolated CI & IndexNow (`.github/workflows/static.yml`):** Eliminated the multi-branch deploy trigger, excluded `docs/`, `scripts/`, `components/`, `.htaccess`, `DESIGN.md`, `*/README.md`, and `cloudflare-worker.js` from `_site/`, added root 32-hex IndexNow key `/7f8223fe306b0585ddde3eed44f431cd.txt`, and added a non-blocking post-deploy IndexNow ping.
 
 ---
@@ -90,11 +90,11 @@ All `knowsAbout` / `sameAs` Wikidata QIDs were verified live against the Wikidat
 
 **GEO Crawl & LLM Discovery Files:**
 - `robots.txt`: Explicit `Allow: /`, `/llms.txt`, `/llms-full.txt` blocks for all 12 Tier 1 & Tier 2 AI crawlers (`GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Google-Extended`, `GoogleOther`, `Applebot-Extended`, `Bingbot`, `Amazonbot`, `Meta-ExternalAgent`), `Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes`, `Bytespider` disallowed, and safe post-baking `Disallow: /components/`, `/docs/`, `/scripts/`, `/asset/shihabCV.pdf`.
-- `llms.txt` & `llms-full.txt`: Spec-compliant `< 200`-char blockquote leading with Full-Stack Software Developer & AI Trainer, explicit `sshihabb007`/`sshihab007` vs `sbshihab24` & gaming disambiguation, and all 16 canonical `nwan` routes.
+- `llms.txt` & `llms-full.txt`: Spec-compliant `< 200`-char blockquote leading with Full-Stack Software Developer & AI Trainer, explicit `sshihabb007`/`sshihab007` vs `sbshihab24` & gaming disambiguation, and all 17 canonical `nwan` routes.
 
 ---
 
-## 4. 11-Tool Keyword, Editorial & FAQ Strategy
+## 4. 12-Tool Keyword, Editorial & FAQ Strategy
 
 Every tool page now ships **>= 250–500 words of immediately visible below-the-fold editorial content** styled via `css/content-sections.css`, an authoritative HTML reference/formula table, 4–5 FAQs synced 1:1 with `FAQPage` JSON-LD, a Related Free Tools cluster strip, and a baked contextual Tool-to-Hire CTA card:
 
@@ -111,6 +111,7 @@ Every tool page now ships **>= 250–500 words of immediately visible below-the-
 | `bmi-calculator/` | BMI Calculator Metric & Imperial (WHO & Asian Ideal Weight Ranges) | Side-by-side WHO Global vs WHO Asia-Pacific BMI thresholds table |
 | `age-calculator/` | Exact Chronological Age, Leap-Year & Milestone Calculator | Chronological date math, leap-year handling & generational cohort reference table |
 | `universal-downloader/` | Ad-Free Online Media Stream Extractor & Self-Hosted Worker Guide | CORS-safe general media guide, format support & self-hosted Cloudflare Worker documentation |
+| `teleprompter/` | Free Online Teleprompter Pro (Always-On-Top Floating PiP & Local Recorder) | 3-tier PiP browser support matrix (Document PiP / Video PiP / Popup), keyboard shortcuts table & local webcam MediaRecorder guide |
 
 ---
 

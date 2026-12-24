@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sshihabb007-pwa-v38';
+const CACHE_NAME = 'sshihabb007-pwa-v39';
 const STATIC_ASSETS = [
     './',
     './manifest.json',

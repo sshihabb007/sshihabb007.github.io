@@ -9,7 +9,7 @@
  *     <!-- @component:footer:start -->...<!-- @component:footer:end -->
  *     <!-- @component:tool-cta:start slug="<slug>" -->...<!-- @component:tool-cta:end -->
  * - Removes redundant <noscript> nav/footer fallback wrappers (zero duplicate landmarks)
- * - Syncs sitemap.xml with exact existing public pages (16 in nwan, 15 in v5)
+ * - Syncs sitemap.xml with exact existing public pages (17 in nwan, 15 in v5)
  * - 100% idempotent; supports `--check` (dry-run CI gate) and `--date=YYYY-MM-DD`
  */
 
@@ -65,6 +65,7 @@ const CANONICAL_ROUTES = [
   { file: 'age-calculator/index.html', loc: `${SITE_ORIGIN}/age-calculator/` },
   { file: 'bmi-calculator/index.html', loc: `${SITE_ORIGIN}/bmi-calculator/` },
   { file: 'universal-downloader/index.html', loc: `${SITE_ORIGIN}/universal-downloader/` },
+  { file: 'teleprompter/index.html', loc: `${SITE_ORIGIN}/teleprompter/` },
 ];
 
 const TOOL_CTA_CATALOG = {
@@ -127,6 +128,11 @@ const TOOL_CTA_CATALOG = {
     service: 'browser-desktop-tools',
     heading: 'Need a Custom Download Engine, Chrome/Brave Extension, or Rust/C# Desktop App?',
     body: 'Creator of MHS Download Manager (Rust & C#), MediaMan MV3, and MASTER VPN PRO — available to engineer custom desktop utilities, browser extensions, and edge APIs.',
+  },
+  teleprompter: {
+    service: 'browser-desktop-tools',
+    heading: 'Need a Custom Browser Studio, Floating PiP Tool, or Video Workflow?',
+    body: 'From always-on-top Picture-in-Picture web apps and WebRTC/MediaRecorder studios to Manifest V3 Chrome extensions and Rust/C# desktop tools — engineered for speed and privacy.',
   },
 };
 

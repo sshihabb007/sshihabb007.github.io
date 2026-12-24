@@ -19,7 +19,8 @@ async function loadSiteComponents() {
         'advanced-calculator',
         'currency-converter',
         'land-calculator',
-        'qr-generator'
+        'qr-generator',
+        'teleprompter'
     ];
     const shihab_matchesDir = (dir) =>
         shihab_normPath.includes(`/${dir}/`) || shihab_normPath.endsWith(`/${dir}`);
