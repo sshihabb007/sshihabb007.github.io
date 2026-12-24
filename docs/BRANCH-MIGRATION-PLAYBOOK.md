@@ -49,7 +49,7 @@ All portfolio themes share the `origin` remote (`https://github.com/sshihabb007/
 
 ### Phase 2 — Static Assets, Manifests, PWA & Service Worker
 1. Copy clean raster & SVG assets from `RESUME v5` or `RESUME nwan`:
-   - `asset/og-card.jpg` (`1200x630`), `asset/Shihab-640.jpg`, `asset/Shihab-{320,640,960}.webp`, `asset/fav.png`, `asset/favicon.svg`, `asset/icon-192.png`, `asset/icon-512.png`
+   - `asset/og-card.jpg` (`1200x630`), `asset/Shihab-640.jpg`, `asset/Shihab-{320,640,960}.webp`, `asset/fav.png`, `asset/icon-192.png`, `asset/icon-512.png`
    - `qr-generator/icon.png` (genuine PNG magic bytes `89 50 4E 47`), `qr-generator/icon-192.png`, `qr-generator/icon-512.png`
 2. Ensure `.nojekyll`, `.well-known/security.txt`, and `404.html` (`noindex, follow`, root `/` paths) exist.
 3. Align all 13 `manifest.json` files so every declared icon `sizes` matches actual PNG IHDR dimensions 100%.
