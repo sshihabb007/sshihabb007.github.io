@@ -443,7 +443,8 @@ function verifyRobotsSitemapLlmsIndexNowCiDocs(profile) {
     check(/--exclude=['"]?\.htaccess/.test(wf), 'static.yml must exclude .htaccess from Pages upload');
     check(/api\.indexnow\.org\/indexnow/.test(wf) && /\|\|\s*true/.test(wf), 'static.yml must include non-blocking IndexNow ping');
     if (profile.expectedBranch === 'v5') {
-      check(/branches:\s*\["v5"\]/.test(wf), 'RESUME v5 static.yml must isolate push trigger to ["v5"]');
+      check(!/^\s*push\s*:/m.test(wf), 'RESUME v5 static.yml must keep push deploy disabled so pushes to v5 never overwrite live nwan Pages');
+      check(/^\s*workflow_dispatch\s*:/m.test(wf), 'RESUME v5 static.yml must retain manual workflow_dispatch trigger');
     }
   }
 

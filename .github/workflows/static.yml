@@ -2,9 +2,10 @@
 name: Deploy static content to Pages
 
 on:
-  # Isolated strictly to `v5` so stray pushes to other branches never overwrite production.
-  push:
-    branches: ["v5"]
+  # Branch isolation guard: manual workflow_dispatch only so pushes to `v5`
+  # never overwrite the live GitHub Pages deployment served from `nwan`.
+  # push:
+  #   branches: ["v5"]
   workflow_dispatch:
 
 permissions:
