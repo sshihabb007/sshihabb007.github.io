@@ -2,13 +2,9 @@
 name: Deploy static content to Pages
 
 on:
-  # Branch isolation guard: manual workflow_dispatch is enabled by default so pushes to `nwan`
-  # do NOT unexpectedly overwrite the live deployment currently served from `v5`.
-  # To promote `nwan` as the sole live deployment branch:
-  #   1. Uncomment the `push` block below on `nwan`
-  #   2. Disable or remove the `push` trigger in `v5`'s `.github/workflows/static.yml`
-  # push:
-  #   branches: ["nwan"]
+  # Isolated strictly to `nwan` so pushes to `nwan` deploy this branch live to GitHub Pages.
+  push:
+    branches: ["nwan"]
   workflow_dispatch:
 
 permissions:
