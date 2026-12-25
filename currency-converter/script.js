@@ -1,6 +1,6 @@
 // Currency Converter Pro Logic - By Mehedi Hasan Shihab (sshihabb007)
 
-const sshihabb007_API_KEY = '33a012bbc92a1bbdd4b387b0';
+const sshihabb007_API_ENDPOINT = 'https://open.er-api.com/v6/latest/USD';
 const mehedi_amountInput = document.getElementById('mehedi_amount');
 const shihab_fromSelect = document.getElementById('shihab_fromCurrency');
 const shihab_toSelect = document.getElementById('shihab_toCurrency');
@@ -24,35 +24,34 @@ const shihab_fallbackRates = {
 
 let shihab_exchangeRates = {};
 
-// 1. Fetch initial rates with offline fallback
+// 1. Fetch initial rates from keyless Open Exchange Rates API with offline fallback
 async function mehedi_init() {
     try {
-        const response = await fetch(`https://v6.exchangerate-api.com/v6/${sshihabb007_API_KEY}/latest/USD`);
+        const response = await fetch(sshihabb007_API_ENDPOINT);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
+        const liveRates = data && (data.rates || data.conversion_rates);
 
-        if (data && data.result === "success" && data.conversion_rates) {
-            shihab_exchangeRates = data.conversion_rates;
+        if (data && data.result === 'success' && liveRates && typeof liveRates === 'object') {
+            shihab_exchangeRates = liveRates;
             sshihabb007_populateDropdowns(Object.keys(shihab_exchangeRates));
-            if (mehedi_lastUpdated) mehedi_lastUpdated.innerText = "Live market exchange rates";
+            if (mehedi_lastUpdated) mehedi_lastUpdated.innerText = 'Live market exchange rates (open.er-api.com)';
             shihab_calculate();
             return;
         }
-        throw new Error("Invalid API payload");
+        throw new Error('Invalid API payload');
     } catch (error) {
         shihab_exchangeRates = { ...shihab_fallbackRates };
         sshihabb007_populateDropdowns(Object.keys(shihab_exchangeRates));
-        if (mehedi_lastUpdated) mehedi_lastUpdated.innerText = "(Offline reference rates)";
+        if (mehedi_lastUpdated) mehedi_lastUpdated.innerText = '(Offline reference rates)';
         shihab_calculate();
     }
 }
 
 // 2. Fill the select menus
 function sshihabb007_populateDropdowns(codes) {
-    // Priority currencies to display at top of list in exact priority order
     const topCurrencies = ['USD', 'EUR', 'GBP', 'BDT', 'INR', 'JPY', 'AUD', 'CAD', 'CHF', 'CNY', 'HKD', 'NZD', 'AED', 'SAR'];
 
-    // Sort array so top currencies appear first in their defined priority order, then alphabetically
     codes.sort((a, b) => {
         const indexA = topCurrencies.indexOf(a);
         const indexB = topCurrencies.indexOf(b);
@@ -62,7 +61,6 @@ function sshihabb007_populateDropdowns(codes) {
         return a.localeCompare(b);
     });
 
-    // Map of currency code -> primary country name for "Country - CODE" format
     const currencyCountryMap = {
         AED:'UAE', AFN:'Afghanistan', ALL:'Albania', AMD:'Armenia', ANG:'Netherlands Antilles',
         AOA:'Angola', ARS:'Argentina', AUD:'Australia', AWG:'Aruba', AZN:'Azerbaijan',
@@ -100,11 +98,12 @@ function sshihabb007_populateDropdowns(codes) {
         YER:'Yemen', ZAR:'South Africa', ZMW:'Zambia', ZWL:'Zimbabwe'
     };
 
-    // Helper to get "Country - CODE" label (e.g. "Australia - AUD")
     const getCurrencyName = (code) => {
         const country = currencyCountryMap[code] || code;
         return `${country} - ${code}`;
     };
+
+    if (!shihab_fromSelect || !shihab_toSelect) return;
 
     shihab_fromSelect.innerHTML = '';
     shihab_toSelect.innerHTML = '';
@@ -137,13 +136,13 @@ function sshihabb007_populateDropdowns(codes) {
     shihab_toSelect.appendChild(topGroup2);
     shihab_toSelect.appendChild(otherGroup2);
 
-    // Set defaults
-    shihab_fromSelect.value = "USD";
-    shihab_toSelect.value = "BDT";
+    shihab_fromSelect.value = 'USD';
+    shihab_toSelect.value = 'BDT';
 }
 
 // 3. The Math logic
 function shihab_calculate() {
+    if (!mehedi_amountInput || !shihab_fromSelect || !shihab_toSelect) return;
     const amountRaw = mehedi_amountInput.value;
     const amount = parseFloat(amountRaw);
     const from = shihab_fromSelect.value;
@@ -155,30 +154,34 @@ function shihab_calculate() {
     if (!rateA || !rateB) return;
 
     const unitRate = rateB / rateA;
-    sshihabb007_rateText.innerText = `1 ${from} = ${unitRate.toFixed(4)} ${to}`;
+    if (sshihabb007_rateText) {
+        sshihabb007_rateText.innerText = `1 ${from} = ${unitRate.toFixed(4)} ${to}`;
+    }
 
-    if (amountRaw === "" || isNaN(amount) || amount <= 0) {
-        mehedi_resultText.innerText = `0.00 ${to}`;
+    if (amountRaw === '' || isNaN(amount) || amount <= 0) {
+        if (mehedi_resultText) mehedi_resultText.innerText = `0.00 ${to}`;
         return;
     }
 
-    // Formula: (Amount / FromRate) * ToRate
     const convertedAmount = (amount / rateA) * rateB;
-
-    mehedi_resultText.innerText = `${convertedAmount.toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2})} ${to}`;
+    if (mehedi_resultText) {
+        mehedi_resultText.innerText = `${convertedAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${to}`;
+    }
 }
 
 // 4. Event Listeners
-mehedi_amountInput.addEventListener('input', shihab_calculate);
-shihab_fromSelect.addEventListener('change', shihab_calculate);
-shihab_toSelect.addEventListener('change', shihab_calculate);
+if (mehedi_amountInput) mehedi_amountInput.addEventListener('input', shihab_calculate);
+if (shihab_fromSelect) shihab_fromSelect.addEventListener('change', shihab_calculate);
+if (shihab_toSelect) shihab_toSelect.addEventListener('change', shihab_calculate);
 
-mehedi_swapBtn.addEventListener('click', () => {
-    const temp = shihab_fromSelect.value;
-    shihab_fromSelect.value = shihab_toSelect.value;
-    shihab_toSelect.value = temp;
-    shihab_calculate();
-});
+if (mehedi_swapBtn) {
+    mehedi_swapBtn.addEventListener('click', () => {
+        if (!shihab_fromSelect || !shihab_toSelect) return;
+        const temp = shihab_fromSelect.value;
+        shihab_fromSelect.value = shihab_toSelect.value;
+        shihab_toSelect.value = temp;
+        shihab_calculate();
+    });
+}
 
-// Initialize the app
 mehedi_init();

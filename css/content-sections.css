@@ -1,0 +1,798 @@
+/* css/content-sections.css — Strictly additive styles for new v5 content sections.
+ * Never overrides :root, body, body.light-mode, html, h1-h6, .navbar, .btn-*, .cursor-*,
+ * or any existing HEAD css/style.css selector. Inherits classic v5 CSS custom properties.
+ */
+
+.shihab_skip_link {
+  position: absolute;
+  top: -120px;
+  left: 16px;
+  z-index: 10000;
+  padding: 10px 18px;
+  background: var(--primary-color);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: top 0.15s ease;
+}
+
+.shihab_skip_link:focus,
+.shihab_skip_link:focus-visible {
+  top: 12px;
+  outline: 2px solid var(--text-main);
+  outline-offset: 2px;
+}
+
+.shihab_theme_btn {
+  font-size: 0.9rem;
+  padding: 8px 12px;
+  min-width: 38px;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.shihab_nav_cta {
+  font-size: 0.88rem;
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.shihab_site_footer {
+  text-align: center;
+  padding: 40px 20px calc(40px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid var(--border-color);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.shihab_footer_actions {
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.shihab_footer_btn {
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.shihab_footer_links {
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+}
+
+.shihab_footer_links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  margin: 0 6px;
+  transition: color 0.2s ease;
+}
+
+.shihab_footer_links a:hover {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.shihab_footer_copy a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.shihab_avail_pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: var(--tag-green-bg);
+  color: var(--tag-green-text);
+  border: 1px solid var(--border-color);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.shihab_avail_dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--tag-green-text);
+  flex-shrink: 0;
+}
+
+.hero-pitch {
+  font-size: 1.06rem;
+  color: var(--text-muted);
+  max-width: 720px;
+  margin: 0 auto 24px;
+  line-height: 1.65;
+}
+
+.shihab_subtle_link {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 8px 6px;
+  transition: color 0.2s ease;
+}
+
+.shihab_subtle_link:hover {
+  color: var(--primary-color);
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.shihab_sidebar_title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-main);
+}
+
+.shihab_sidebar_title i {
+  color: var(--primary-color);
+}
+
+.shihab_list_title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.shihab_project_title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.shihab_project_detail_title {
+  color: var(--text-main);
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.shihab_band {
+  max-width: 1200px;
+  margin: 0 auto 36px;
+  padding: 0 20px;
+}
+
+.shihab_geo_summary {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 8px;
+  padding: 22px 24px;
+}
+
+.shihab_geo_summary_head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.shihab_geo_summary h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shihab_geo_summary h2 i {
+  color: var(--primary-color);
+}
+
+.shihab_geo_summary p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.shihab_geo_summary strong {
+  color: var(--text-main);
+}
+
+.shihab_freshness {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.shihab_services_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.shihab_service_card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.2s ease;
+}
+
+.shihab_service_card:hover {
+  border-color: var(--primary-color);
+}
+
+.shihab_service_card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shihab_service_card h3 i {
+  color: var(--primary-color);
+}
+
+.shihab_service_card p {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.shihab_service_meta {
+  font-size: 0.78rem;
+  color: var(--tag-blue-text);
+  font-weight: 600;
+}
+
+.shihab_service_link {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.shihab_service_link:hover {
+  text-decoration: underline;
+}
+
+.shihab_engagement_strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.shihab_engagement_card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.shihab_engagement_card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.shihab_engagement_card p {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.shihab_table_wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-card);
+}
+
+.shihab_compare_table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  text-align: left;
+  min-width: 640px;
+}
+
+.shihab_compare_table th,
+.shihab_compare_table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+
+.shihab_compare_table th {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  background: var(--bg-hover);
+  font-weight: 700;
+}
+
+.shihab_compare_table td {
+  color: var(--text-muted);
+}
+
+.shihab_compare_table td:first-child {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.shihab_compare_table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.shihab_faq_list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shihab_faq_list details {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 14px 18px;
+  transition: border-color 0.2s ease;
+}
+
+.shihab_faq_list details[open],
+.shihab_faq_list details:hover {
+  border-color: var(--primary-color);
+}
+
+.shihab_faq_list summary {
+  cursor: pointer;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--text-main);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.shihab_faq_list summary::-webkit-details-marker {
+  display: none;
+}
+
+.shihab_faq_list summary::after {
+  content: '+';
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.shihab_faq_list details[open] summary::after {
+  content: '\2212';
+}
+
+.shihab_faq_list details p {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.shihab_contact_shell {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 20px 64px;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.shihab_contact_card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.shihab_contact_avatar {
+  width: 148px;
+  height: 148px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--border-color);
+  margin-bottom: 16px;
+  display: block;
+}
+
+.shihab_contact_form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: left;
+}
+
+.shihab_form_context {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--tag-blue-bg);
+  color: var(--tag-blue-text);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.shihab_form_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.shihab_form_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.shihab_form_field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.shihab_form_field input,
+.shihab_form_field select,
+.shihab_form_field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-dark);
+  color: var(--text-main);
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.shihab_form_field textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+.shihab_form_field input:focus,
+.shihab_form_field select:focus,
+.shihab_form_field textarea:focus {
+  border-color: var(--primary-color);
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
+.shihab_form_footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.shihab_form_status {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.shihab_form_status.is-success {
+  border-color: var(--tag-green-text);
+  background: var(--tag-green-bg);
+}
+
+.shihab_form_status.is-warning {
+  border-color: var(--tag-orange-text);
+}
+
+.shihab_form_status_title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.shihab_form_fallback_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.shihab_copy_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.shihab_copy_btn:hover {
+  border-color: var(--primary-color);
+}
+
+.shihab_project_cta_row {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.84rem;
+}
+
+.shihab_project_cta_row a {
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.shihab_project_cta_row a:hover {
+  text-decoration: underline;
+}
+
+.shihab_tool_guide {
+  width: 100%;
+  max-width: 1040px;
+  margin: 40px auto 24px;
+  padding: 28px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  color: var(--text-muted);
+  line-height: 1.68;
+}
+
+.shihab_tool_guide h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+.shihab_tool_guide h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 20px 0 8px;
+}
+
+.shihab_tool_guide p {
+  font-size: 0.92rem;
+  margin-bottom: 12px;
+}
+
+.shihab_tool_guide ol,
+.shihab_tool_guide ul {
+  padding-left: 20px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+
+.shihab_tool_guide li {
+  margin-bottom: 6px;
+}
+
+.shihab_tool_guide table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 0.85rem;
+}
+
+.shihab_tool_guide th,
+.shihab_tool_guide td {
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.shihab_tool_guide th {
+  background: var(--bg-hover);
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+.shihab_tool_guide a {
+  color: var(--primary-color);
+}
+
+.shihab_tool_cta {
+  width: 100%;
+  max-width: 1040px;
+  margin: 24px auto 40px;
+  padding: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.shihab_tool_cta_body {
+  flex: 1 1 320px;
+}
+
+.shihab_tool_cta_eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--primary-color);
+  margin-bottom: 6px;
+}
+
+.shihab_tool_cta_body h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.shihab_tool_cta_body p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.shihab_tool_cta_actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.shihab_tool_cta_link {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.shihab_tool_cta_link:hover {
+  text-decoration: underline;
+}
+
+.shihab_pwa_banner {
+  position: fixed;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 6px 10px 6px 12px;
+  border-radius: 999px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 9999;
+  font-size: 0.8rem;
+  transition: opacity 0.22s ease, border-color 0.2s ease, transform 0.22s ease;
+}
+
+.shihab_pwa_banner:hover {
+  border-color: var(--primary-color);
+}
+
+.shihab_pwa_install_btn {
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+}
+
+.shihab_pwa_install_btn i {
+  color: var(--primary-color);
+}
+
+.shihab_pwa_hint {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  max-width: 220px;
+}
+
+.shihab_pwa_close_btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.shihab_pwa_close_btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-main);
+}
+
+@media (max-width: 992px) {
+  .shihab_contact_shell {
+    grid-template-columns: 1fr;
+  }
+
+  .shihab_services_grid,
+  .shihab_engagement_strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .shihab_services_grid,
+  .shihab_engagement_strip,
+  .shihab_form_grid {
+    grid-template-columns: 1fr;
+  }
+}

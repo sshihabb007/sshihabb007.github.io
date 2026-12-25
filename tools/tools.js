@@ -8,27 +8,27 @@
     'gamespark': {
       id: 'gamespark',
       title: 'GamesPark — MHS Arcade',
-      subtitle: 'Unified 30-Game HTML5 Canvas Arcade, 31 Standalone Offline Phone PWAs, Play Theatre & 3 Signed Android APKs',
+      subtitle: 'Unified 30-Game HTML5 Canvas Arcade, 31 Standalone Offline Phone PWAs, Play Theatre & Signed Android APKs',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship PWA Game Hub',
       icon: 'fas fa-gamepad',
       accent: 'purple',
-      version: '30 Games · v2.0.0',
+      version: '30 Games · Mobile Landscape & D-Pad',
       license: 'MIT License',
-      runtime: 'Desktop, Tablet & Mobile · 31 Offline PWAs · 3 Android APKs',
+      runtime: 'Desktop, Tablet & Mobile · 31 Offline PWAs · Offline Android APKs',
       overview:
-        'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable browser games across 7 genres, 31 individually installable phone PWAs (Hub + all 30 games with 93 raster PNG icons and 31 scoped offline Service Workers), Built-in Fullscreen Play Theatre, 4-layer Save Vault persistence, and 3 v2-signed offline Android APKs.',
+        'Unified zero-build HTML5 Canvas & Vanilla JS Game Hub featuring 30 playable browser games across 7 genres, 31 individually installable phone PWAs (Hub + all 30 games with 93 raster PNG icons and 31 scoped offline Service Workers), mobile landscape ergonomics with tactile Circle D-Pad controls, Built-in Fullscreen Play Theatre, 4-layer Save Vault persistence, and v2-signed offline Android APKs.',
       specs: [
         { label: 'Game Library', value: '30 Playable Titles across 7 Genres (Action, Platformer, Metroidvania, Puzzle, Endless, Arcade Math, Driving)' },
         { label: 'PWA Installability', value: '31 Scoped Manifests & Offline Service Workers · 93 Raster PNG Icons (192/512/Maskable) · Android & iOS Guides' },
         { label: 'Persistence Layer', value: '4-Layer Sync: localStorage + IndexedDB (gamespark_cache_v1) + Android WebView Bridge + Save Vault JSON Export/Import' },
-        { label: 'Signed Android APKs', value: 'Super Mario: Prism Kingdom (2.57 MB) · SpaceShootMath (2.67 MB) · Dhaka 999: N3 Ambulance Rush (0.17 MB)' }
+        { label: 'Signed Android APKs', value: 'Super Mario: Prism Kingdom (2.57 MB) · SpaceShootMath (2.67 MB)' }
       ],
       capabilities: [
         {
           lead: '30 Complete Desktop & Mobile HTML5 Games',
-          detail: 'Includes flagship originals (Super Mario: Prism Kingdom, SpaceShootMath, Dhaka 999 EN/বাংলা) plus 27 high-graphics titles including Block Buster, Color Arrow Escape, Lost Crown, GRIS, Leo’s Fortune, Alto’s Adventure, Yomi Blade, Ninja Arashi, Dead Cells, Grimvalor, and HAAK.'
+          detail: 'Includes flagship originals (Super Mario: Prism Kingdom, SpaceShootMath) plus 28 high-graphics titles including Block Buster, Color Arrow Escape, Lost Crown, GRIS, Leo’s Fortune, Alto’s Adventure, Yomi Blade, Ninja Arashi, Dead Cells, Grimvalor, and HAAK.'
         },
         {
           lead: 'Add Any Individual Game to Phone Home Screen',
@@ -40,7 +40,7 @@
         },
         {
           lead: '4-Layer Save Vault & Signed Offline APKs',
-          detail: 'Preserves stage unlocks, high scores, and mid-board puzzle progress across browser clears via IndexedDB mirroring, portable JSON save export/import, and 3 standalone v2-signed Android APKs (API 24–35).'
+          detail: 'Preserves stage unlocks, high scores, and mid-board puzzle progress across browser clears via IndexedDB mirroring, portable JSON save export/import, and standalone v2-signed Android APKs (API 24–35).'
         }
       ],
       downloads: [
@@ -58,11 +58,6 @@
           label: 'SpaceShootMath APK',
           meta: 'SpaceShootMath-v1.0.0.apk (2.67 MB · v2-Signed Offline Android)',
           url: 'https://sshihabb007.github.io/GamesPark/downloads/SpaceShootMath-v1.0.0.apk'
-        },
-        {
-          label: 'Dhaka 999: N3 Ambulance Rush APK',
-          meta: 'Dhaka999-AmbulanceRush.apk (0.17 MB · EN / বাংলা Offline Android)',
-          url: 'https://sshihabb007.github.io/GamesPark/downloads/Dhaka999-AmbulanceRush.apk'
         }
       ],
       snippetLabel: 'Quick Launch & Local Self-Hosting',
@@ -84,35 +79,35 @@
     'mhs-download-manager': {
       id: 'mhs-download-manager',
       title: 'MHS Download Manager',
-      subtitle: 'High-Speed Windows x64 Download Accelerator, Smart Browser Stream Sniffer & Lossless Media Muxer',
+      subtitle: 'High-Speed Windows x64 Download Accelerator (Rust v2.1.0 & C# v1.2.4), Stream Sniffer & Lossless Muxer',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Software',
       icon: 'fas fa-bolt',
       accent: 'blue',
-      version: 'v1.0.7',
+      version: 'Rust v2.1.0 · C# v1.2.4',
       license: 'MIT License',
-      runtime: 'Windows 10/11 x64 · Chrome/Brave/Edge/Opera/Firefox MV3',
+      runtime: 'Windows 10/11 x64 · Rust Native & C# .NET 4.8 · 14-Browser MV3',
       overview:
-        'Clean-room, open-source Windows x64 download accelerator (mdm.exe) paired with a Manifest V3 Chromium and Firefox browser extension suite. Engineered in pure C# (.NET Framework 4.8) and vanilla JavaScript with zero external NuGet packages, zero third-party DLLs, and a built-in lossless ISO-BMFF/Matroska container muxer that requires no external ffmpeg.exe installation.',
+        'Clean-room, open-source Windows x64 download accelerator engineered in two native editions—Rust v2.1.0 (zero-GC async multi-segment runtime) and pure C# .NET 4.8 v1.2.4 (mdm.exe with zero NuGet packages)—paired with a 14-browser Manifest V3 extension suite and built-in lossless ISO-BMFF/Matroska container muxer.',
       specs: [
-        { label: 'Platforms', value: 'Windows 10 / 11 (x64 Setup & Portable) + 14 Browsers (9 Chromium, 5 Firefox)' },
-        { label: 'Core Engine', value: 'Pure C# (.NET Framework 4.8 csc.exe) · 1–128 Sparse NTFS Segments' },
+        { label: 'Editions & Versions', value: 'Rust Native Edition v2.1.0 & Pure C# .NET 4.8 Edition v1.2.4 (Setup & Portable)' },
+        { label: 'Core Engine', value: '1–128 Sparse NTFS Segments · Dynamic Halving · TTFB Stall Preemption' },
         { label: 'Protocols & Media', value: 'HTTP/HTTPS, FTP/FTPS, BitTorrent/Magnet (BEP-3/9/10/15/19), HLS, InnerTube HD/4K' },
         { label: 'Security & Privacy', value: 'DoH, SOCKS5/PAC Relay, VPN Kill-Switch, Windows DPAPI Vault, SHA-256 Updater' }
       ],
       capabilities: [
         {
-          lead: '1–128 Sparse Dynamic Segment Engine',
-          detail: 'Pre-allocates unified NTFS sparse .mhs.part files (FSCTL_SET_SPARSE) with 4096-byte page-aligned dynamic halving, Connection 1 reuse, TTFB stall preemption, RFC 9110 ETag + 64-byte resume overlap checks, multi-segment FTP/FTPS, and CRC32/MD5/SHA-1/SHA-256/SHA-512 checksum verification.'
+          lead: 'Rust v2.1.0 & C# v1.2.4 Dual-Edition Engine',
+          detail: 'Choose the ultra-low-memory Rust v2.1.0 native binary or the zero-dependency C# .NET 4.8 v1.2.4 executable—both supporting 1–128 sparse NTFS segments, RFC 9110 ETag resume validation, multi-segment FTP/FTPS, and SHA-256/SHA-512 checksum verification.'
         },
         {
-          lead: '14-Browser Capture & Pure C# Lossless Muxer',
-          detail: 'Auto-registers Native Messaging across 9 Chromium + 5 Firefox browsers over an authenticated loopback bridge (127.0.0.1:45779). Features an outside-corner Download Video pill, MHS STREAM SNIFFER, DNR inline & POST form capture, EME DRM respect, InnerTube HD/4K resolver, and pure C# MP4/WebM/MKV muxing.'
+          lead: '14-Browser Capture & Lossless Container Muxer',
+          detail: 'Auto-registers Native Messaging across 9 Chromium + 5 Firefox browsers over an authenticated loopback bridge (127.0.0.1:45779). Features an outside-corner Download Video pill, MHS STREAM SNIFFER, DNR inline & POST capture, EME DRM respect, and native MP4/WebM/MKV muxing.'
         },
         {
           lead: 'BitTorrent, Media Suite & Debrid Cloud',
-          detail: 'Includes a full BitTorrent & Magnet client (.torrent creator, UDP trackers, WebSeeds, IP blocklists), managed yt-dlp/ffmpeg/gallery-dl helpers, Real-Debrid / AllDebrid / Premiumize unlockers, Google Drive/Docs export, and Zip-Slip/bomb-safe archive extraction.'
+          detail: 'Includes a full BitTorrent & Magnet client (.torrent creator, UDP trackers, WebSeeds, IP blocklists), managed yt-dlp/ffmpeg/gallery-dl helpers, Real-Debrid / AllDebrid / Premiumize unlockers, Google Drive/Docs export, and Zip-Slip-safe archive extraction.'
         },
         {
           lead: 'Privacy, Kill-Switch & DPAPI Vault',
@@ -120,45 +115,45 @@
         },
         {
           lead: 'LAN Remote QR Web UI, CLI, Headless & 15-Tool MCP Server',
-          detail: 'Mobile-responsive LAN dashboard (:8463) with 8-digit pairing and ISO/IEC 18004 QR codes, Sun–Sat queue scheduler, RSS 2.0/Atom auto-downloader, 5 themes + .toml custom themes, 28 languages, crash watchdog, --headless daemon, full --cli, and a 15-tool --mcp JSON-RPC 2.0 stdio server.'
+          detail: 'Mobile-responsive LAN dashboard (:8463) with 8-digit pairing and ISO/IEC 18004 QR codes, Sun–Sat queue scheduler, RSS 2.0/Atom auto-downloader, custom themes, 28 languages, crash watchdog, --headless daemon, full --cli, and a 15-tool --mcp JSON-RPC 2.0 stdio server.'
         },
         {
           lead: 'Fail-Closed GitHub Releases Auto-Updater',
-          detail: 'Checks GitHub Releases with REST + web fallback, alerts via tray, themed dialog, and browser extension banner, verifies SHA256SUMS.txt before applying silent upgrades for both Setup and Portable editions.'
+          detail: 'Checks GitHub Releases with REST + web fallback, verifies SHA256SUMS.txt before applying silent upgrades for both Setup and Portable editions.'
         }
       ],
       downloads: [
         {
-          label: 'Setup Installer (x64)',
-          meta: 'MHS-Download-Manager-Setup-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Setup-1.0.7-x64.exe'
+          label: 'Rust Edition v2.1.0 (Latest Release)',
+          meta: 'MHS-DOWNLOAD-MANAGER-RUST- v2.1.0 Native x64 Binaries & SHA-256 Sums',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest'
         },
         {
-          label: 'Portable Executable (x64)',
-          meta: 'MHS-Download-Manager-Portable-1.0.7-x64.exe',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Download-Manager-Portable-1.0.7-x64.exe'
+          label: 'Rust Edition Source Repository',
+          meta: 'github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-'
         },
         {
-          label: 'Browser Extension Archive',
-          meta: 'MHS-Browser-Extension-1.0.7.zip (MV3)',
-          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/download/v1.0.7/MHS-Browser-Extension-1.0.7.zip'
-        },
-        {
-          label: 'All Releases & SHA-256 Sums',
-          meta: 'v1.0.7 → v1.0.0 on GitHub Releases',
+          label: 'C# .NET 4.8 Edition v1.2.4 (Latest Release)',
+          meta: 'Setup Installer, Portable x64 & MV3 Browser Extension Archive',
           url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest'
+        },
+        {
+          label: 'C# Edition Source Repository',
+          meta: 'github.com/sshihabb007/MHS-DOWNLOAD-MANAGER',
+          url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER'
         }
       ],
       snippetLabel: 'CLI & Automation Examples',
       snippet: 'mdm.exe /d <URL> /p <LocalPath> /n\nmdm.exe --cli get <URL>\nmdm.exe --cli status --json\nmdm.exe --headless\nmdm.exe --mcp',
       primaryAction: {
-        label: 'Download v1.0.7',
+        label: 'Download Rust v2.1.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER/releases/latest',
+        url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-/releases/latest',
         external: true
       },
       secondaryAction: {
-        label: 'GitHub Repository',
+        label: 'C# v1.2.4 on GitHub',
         icon: 'fab fa-github',
         url: 'https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER',
         external: true
@@ -239,72 +234,77 @@
       }
     },
 
-    'vsc': {
-      id: 'vsc',
-      title: 'Video Speed Controller (VSC)',
-      subtitle: 'Lightweight Manifest V3 HTML5 Video & Audio Speed Controller for Chrome & Brave',
+    'mediaman': {
+      id: 'mediaman',
+      title: 'MediaMan',
+      subtitle: 'All-in-One Manifest V3 Image Downloader, Studio & HTML5 Video Speed Controller for Chrome & Brave',
       group: 'flagship',
       category: 'flagship',
       categoryLabel: 'Flagship Extension',
-      icon: 'fas fa-tachometer-alt',
+      icon: 'fas fa-photo-film',
       accent: 'pink',
-      version: 'v1.0.2',
+      version: 'v2.4.0',
       license: 'MIT License',
-      runtime: 'Chrome & Brave (Chromium 111+) · Manifest V3',
+      runtime: 'Chrome & Brave (Chromium 116+) · Manifest V3',
       overview:
-        'Precision HTML5 <video> and <audio> playback speed controller engineered for minimal runtime overhead, Shadow DOM isolation, SPA navigation resilience, intelligent playback-rate arbitration, and live per-platform / site-wise controller positioning — with zero custom CSS required and strictly minimal “storage” permission.',
+        'All-in-one Manifest V3 Chrome & Brave extension (successor to VSC) combining a dual-mode Side Panel / Popup Image Downloader & Studio (on-page quick download hover button, automatic 4K/4096px max-resolution recovery, PNG/JPG/WebP conversion, zero-dependency ZIP export, Lightbox Studio & color palette extraction) with a zero-overhead HTML5 <video> & <audio> speed controller and RSA-4096 signed CRX3 auto-updates.',
       specs: [
-        { label: 'Browsers & Standard', value: 'Google Chrome & Brave Browser (Chromium 111+) · Manifest V3' },
-        { label: 'Permissions & Privacy', value: '“storage” only · Zero analytics · Zero external network calls' },
-        { label: 'Speed Range & Precision', value: '0.07× to 16.00× continuous control with smart 1.00× snapping' },
-        { label: 'Rendering Architecture', value: 'Shadow DOM + shared constructable CSSStyleSheet · GPU translate3d drag' }
+        { label: 'Browsers & Standard', value: 'Google Chrome & Brave Browser (Chromium 116+) · Manifest V3' },
+        { label: 'Packaging & Updates', value: 'RSA-4096 Signed .crx + .zip + Chromium updates.xml & GitHub Update Notifier' },
+        { label: 'Image Engine', value: 'Side Panel / Popup / Full Tab · 4K Max-Res Upgrade · PNG/JPG/WebP & Zero-Dep ZIP' },
+        { label: 'Video Speed Engine', value: '0.07×–16.00× · Zero-Overhead Idle Sentinel · Shadow DOM & Per-Site Positioning' }
       ],
       capabilities: [
         {
-          lead: 'Per-Platform & Site-Wise Positioning Studio (No Custom CSS)',
-          detail: 'Configure independent overlay positions for Global Default, YouTube, Facebook, Instagram, X (Twitter), or any custom domain / regex rule. Anchor to 8 corners/edges, nudge in 1px/5px/10px/25px increments, or enter exact Offset X/Y pixels with a real-time 16:9 Live Preview Stage.'
+          lead: 'On-Page Quick Download Hover Button & 4K Max-Res Recovery',
+          detail: 'Hover any image on Instagram, Facebook, X, Reddit, or galleries to trigger 1-click preferred-quality downloads or open the format dropdown (Original, PNG, JPEG, WEBP, New Tab). Automatically discovers signed 4096px+ original renditions with parallel Range verification and 6-gate security checks.'
         },
         {
-          lead: 'Popup Quick Site Positioning & Live Tab Sync',
-          detail: 'Switch anchor points or nudge offsets directly from the toolbar popup and watch open video tabs update live without reloading, or drag the badge temporarily over any video during playback.'
+          lead: 'Dual-Mode Side Panel, Popup & Responsive 2→N Multi-Column Gallery',
+          detail: 'Opens directly in Chrome’s native Side Panel (live tab auto-sync), Compact/Bigger Popup (500×600 / 800×600), or Full Tab with 2-to-6+ column scaling, faceted resolution/type/layout/regex filters, Lightbox Studio, Color Palette extraction, Deep Scan, Area Capture, and zero-dependency ZIP export.'
         },
         {
-          lead: 'Speed Arbiter & Intent Classifier',
-          detail: 'Dedicated site handlers (YouTube, Facebook, Netflix, and generic HTML5 players) detect hostile player playback-rate resets without interfering with legitimate seeks and suppress false feedback loops.'
+          lead: 'Embedded HTML5 Video & Audio Speed Controller (0.07×–16.00×)',
+          detail: 'Zero-overhead document_idle sentinel stays completely dormant on video-less pages, injecting a Shadow DOM overlay on demand with 1.00× snapping, GPU translate3d drag, per-site Positioning Studio (Global/YouTube/Facebook/Instagram/X/regex), and rate-fight arbitration.'
         },
         {
-          lead: 'Shadow DOM Isolation & Fullscreen-Aware Anchoring',
-          detail: 'Backed by a single shared constructable CSSStyleSheet, ResizeObserver, and MutationObserver so overlays remain cleanly anchored inside responsive and fullscreen players without mutating host layout.'
+          lead: 'Hardened MV3 Security & Privacy-First Architecture',
+          detail: 'Zero-innerHTML UI, hardened CSP (frame-src/form-action none), document-bound runtime injection, per-hop SSRF validation, ReDoS-safe regex checks, SVG XSS sanitization, HTTPS-only DNR referer rules, and fail-closed Incognito split isolation.'
         },
         {
-          lead: 'Full Keyboard Shortcuts, Mouse Wheel & Timestamp Markers',
-          detail: 'Default keys X (-0.1×), C (+0.1×), S/D (rewind/advance 5s), Z (reset 1.0×), G (toggle 1.6×), V (hide/show), and M/J (bookmark/jump timestamps) — all customizable with Ctrl/Alt/Shift/Meta chords plus Pause, Mute, and Volume controls.'
+          lead: 'Zero-Dependency RSA-4096 CRX3 Signing & Automatic Updates',
+          detail: 'Ships verified MediaMan-v2.4.0.crx, MediaMan-v2.4.0.zip, SHA-256 checksums, and a Chromium updates.xml auto-update feed alongside an optional 24h in-extension GitHub update notifier.'
         }
       ],
       downloads: [
         {
-          label: 'Pre-Built Extension Release (v1.0.2)',
-          meta: 'VideoSpeedController-v1.0.2.zip (Load Unpacked)',
-          url: 'https://github.com/sshihabb007/VSC/releases/latest'
+          label: 'Signed CRX3 & ZIP Release (v2.4.0)',
+          meta: 'MediaMan-v2.4.0.crx (drag-and-drop) & MediaMan-v2.4.0.zip (Load Unpacked)',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/latest'
         },
         {
-          label: 'Source Code & Build Pipeline',
-          meta: 'esbuild bundler + unit & live Chrome/Brave E2E tests',
-          url: 'https://github.com/sshihabb007/VSC'
+          label: 'Chromium Auto-Update Feed (updates.xml)',
+          meta: 'Zero-dependency RSA-4096 signed CRX3 update manifest',
+          url: 'https://github.com/sshihabb007/MediaMan/releases/latest/download/updates.xml'
+        },
+        {
+          label: 'Source Code, CRX3 Tooling & Tests',
+          meta: 'esbuild bundler + CRX3 signer/verifier + unit & Chrome/Brave E2E suite',
+          url: 'https://github.com/sshihabb007/MediaMan'
         }
       ],
       snippetLabel: 'Default Keyboard Shortcuts',
-      snippet: 'X / C  → Decrease / Increase speed (±0.1×)\nS / D  → Rewind / Advance (5s)\nZ / G  → Reset to 1.0× / Toggle preferred 1.6×\nV      → Show / Hide controller overlay\nM / J  → Set / Jump to timestamp marker',
+      snippet: 'Ctrl+Shift+Y → Open MediaMan Image Downloader (Side Panel / Popup)\nX / C        → Decrease / Increase video speed (±0.1×)\nS / D        → Rewind / Advance video (5s)\nZ / G        → Reset to 1.0× / Toggle preferred 1.6×\nV / M / J    → Show-Hide overlay / Set & Jump timestamp marker',
       primaryAction: {
-        label: 'Download v1.0.2',
+        label: 'Download v2.4.0',
         icon: 'fas fa-download',
-        url: 'https://github.com/sshihabb007/VSC/releases/latest',
+        url: 'https://github.com/sshihabb007/MediaMan/releases/latest',
         external: true
       },
       secondaryAction: {
         label: 'GitHub Repository',
         icon: 'fab fa-github',
-        url: 'https://github.com/sshihabb007/VSC',
+        url: 'https://github.com/sshihabb007/MediaMan',
         external: true
       }
     },
@@ -318,7 +318,7 @@
       categoryLabel: 'Flagship Suite',
       icon: 'fas fa-shield-alt',
       accent: 'green',
-      version: 'v1.3.1',
+      version: 'v1.4.0',
       license: 'MIT License',
       runtime: 'Windows 10/11 · Chrome & Brave MV3 · Android 8.0–14+ APK',
       overview:
@@ -353,30 +353,20 @@
       ],
       downloads: [
         {
-          label: 'Windows Setup Wizard',
-          meta: 'MASTER-VPN-PRO-Setup-1.3.1.exe',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Setup-1.3.1.exe'
+          label: 'Latest Release v1.4.0 (All Platforms)',
+          meta: 'Windows Setup & Portable, Chrome/Brave MV3 Extension & Android Signed APK',
+          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest'
         },
         {
-          label: 'Windows Portable (~310 KB)',
-          meta: 'MASTER-VPN-PRO-Portable-1.3.1.exe (AnyCPU)',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Portable-1.3.1.exe'
-        },
-        {
-          label: 'Chrome & Brave Extension',
-          meta: 'MASTER-VPN-PRO-Browser-Extension-1.3.1.zip',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Browser-Extension-1.3.1.zip'
-        },
-        {
-          label: 'Android Signed APK (8.0–14+)',
-          meta: 'MASTER-VPN-PRO-Android-1.3.1.apk',
-          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/download/v1.3.1/MASTER-VPN-PRO-Android-1.3.1.apk'
+          label: 'Source Repository & Build Guides',
+          meta: 'github.com/sshihabb007/MASTER-VPN-PRO',
+          url: 'https://github.com/sshihabb007/MASTER-VPN-PRO'
         }
       ],
       snippetLabel: 'Windows Desktop CLI Automation',
       snippet: '.\\MasterVpnPro.exe --status\n.\\MasterVpnPro.exe --connect-auto\n.\\MasterVpnPro.exe --disconnect\n.\\MasterVpnPro.exe --minimized\n.\\MasterVpnPro.exe --self-test',
       primaryAction: {
-        label: 'Download v1.3.1',
+        label: 'Download v1.4.0',
         icon: 'fas fa-download',
         url: 'https://github.com/sshihabb007/MASTER-VPN-PRO/releases/latest',
         external: true
@@ -385,6 +375,61 @@
         label: 'GitHub Repository',
         icon: 'fab fa-github',
         url: 'https://github.com/sshihabb007/MASTER-VPN-PRO',
+        external: true
+      }
+    },
+
+    'rea-enhanced': {
+      id: 'rea-enhanced',
+      title: 'REA Enhanced',
+      subtitle: 'Local-Only Reverse Engineering Anything CLI & MCP Server (Enhanced Edition v7.1.0)',
+      group: 'flagship',
+      category: 'flagship',
+      categoryLabel: 'Flagship AI & Security Tool',
+      icon: 'fas fa-microscope',
+      accent: 'orange',
+      version: 'v7.1.0',
+      license: 'MIT License',
+      runtime: 'Node.js CLI & MCP Server · Ghidra · IDA · Hopper · JS/Electron',
+      overview:
+        'Enhanced local-only Reverse Engineering Anything (REA) CLI and Model Context Protocol (MCP) server for AI coding agents. Unifies static and deep binary analysis across native executables, Electron/JavaScript bundles, .NET/JVM managed assemblies, firmware images, and web targets while preserving verifiable Evidence provenance and read-only safety boundaries.',
+      specs: [
+        { label: 'Architecture', value: 'Shared CLI & MCP Server · Node.js TypeScript · Evidence-Provenance Contracts' },
+        { label: 'Deep Analysis Providers', value: 'Ghidra (Ephemeral DB), IDA (Read-Only), Hopper, Cutter & Managed Decompilers' },
+        { label: 'Supported Targets', value: 'PE/ELF/Mach-O Binaries, Electron/ASAR/JS Bundles, .NET/Java, Firmware & Web Apps' },
+        { label: 'Safety Model', value: '100% Local-Only · Fail-Closed Integration · Non-Destructive Read-Only Analysis' }
+      ],
+      capabilities: [
+        {
+          lead: 'Unified CLI & Agent-First MCP Tool Contracts',
+          detail: 'Exposes structured inspection, extraction, decompilation, and cross-reference tools over both terminal CLI and MCP so AI agents analyze shipped artifacts with bounded context and exact provenance.'
+        },
+        {
+          lead: 'Multi-Provider Native & Managed Analysis',
+          detail: 'Bridges ephemeral Ghidra databases, read-only IDA sessions, Hopper, and JavaScript/Electron bundle workers without mutating target binaries or saving attached GUI databases.'
+        },
+        {
+          lead: 'Artifact Inspection, Firmware & Package Extraction',
+          detail: 'Recognizes and unpacks archives, Electron ASAR containers, firmware images, and compiled program containers into inspectable evidence trees.'
+        },
+        {
+          lead: 'Enhanced Workflows & Cross-Platform Support',
+          detail: 'Maintained on the enhanced007 branch with streamlined agent skills, Windows/macOS/Linux workflow reliability, and strict evidence separation between observations, derivations, and inferences.'
+        }
+      ],
+      downloads: [
+        {
+          label: 'REA Enhanced v7.1.0 (enhanced007 Branch)',
+          meta: 'github.com/sshihabb007/READ/tree/enhanced007',
+          url: 'https://github.com/sshihabb007/READ/tree/enhanced007'
+        }
+      ],
+      snippetLabel: 'Quick Onboarding',
+      snippet: 'git clone -b enhanced007 https://github.com/sshihabb007/READ.git\ncd READ && npm ci && npm run build:cached',
+      primaryAction: {
+        label: 'View REA Enhanced v7.1.0',
+        icon: 'fab fa-github',
+        url: 'https://github.com/sshihabb007/READ/tree/enhanced007',
         external: true
       }
     },
@@ -641,6 +686,46 @@
       }
     },
 
+    teleprompter: {
+      id: 'teleprompter',
+      title: 'Online Teleprompter Pro',
+      subtitle: 'Always-On-Top Floating PiP Teleprompter, Auto-Saved Script Library & Local Webcam Recorder',
+      group: 'web',
+      category: 'media-ai',
+      categoryLabel: 'Media & AI',
+      icon: 'fas fa-scroll',
+      accent: 'blue',
+      runtime: '100% Client-Side · Offline PWA · Document & Video PiP',
+      overview:
+        'CuePrompter-style browser teleprompter that floats always-on-top over Zoom, Google Meet, Microsoft Teams, OBS Studio, PowerPoint, and other browser tabs via a 3-tier Picture-in-Picture cascade, automatically caches scripts and settings in localStorage, supports horizontal/vertical mirror flip for beamsplitter glass rigs, and records local webcam video with zero server uploads.',
+      specs: [
+        { label: 'Always-On-Top Floating', value: 'Tier 1 Document PiP (Chrome/Edge/Brave/Opera 116+) · Tier 2 Canvas Video PiP w/ Web Worker (Safari/Firefox) · Tier 3 Popup' },
+        { label: 'Persistent Cache', value: 'Atomic localStorage (shihab_teleprompter_v1) w/ 250ms debounce, 10-script library, .txt/.md import/export & 1-step Undo' },
+        { label: 'Prompter Optics', value: 'Delta-time smooth scroll (1–50), 18–180px text, 0–40% margin, Mirror X/Flip Y, eye-line guide, countdown & Wake Lock' },
+        { label: 'Local Recording', value: 'Click-triggered getUserMedia + MediaRecorder (.webm/.mp4) w/ Sync Start & instant hardware cleanup — zero uploads' }
+      ],
+      capabilities: [
+        {
+          lead: 'True OS Always-On-Top Floating Over Any Tab or App',
+          detail: 'Uses Document Picture-in-Picture with pipWin.requestAnimationFrame at 60fps in Chromium browsers and a HiDPI Web Worker-driven Canvas Video PiP stream with MediaSession controls in Safari/Firefox so scrolling never stalls when the main tab is backgrounded.'
+        },
+        {
+          lead: 'Automatic Browser Cache & 10-Script Local Library',
+          detail: 'Auto-saves active script, title, scroll progress, and every visual/speed setting after 250ms and flushes immediately on tab close, surviving refreshes and offline restarts with 1-click Undo on Clear.'
+        },
+        {
+          lead: 'Beamsplitter Mirror Flip & 100% Private Webcam Recording',
+          detail: 'Mirrors script text horizontally (M) or vertically (V) without inverting toolbars or guides, and captures optional local .webm/.mp4 webcam takes directly in browser memory.'
+        }
+      ],
+      primaryAction: {
+        label: 'Open Online Teleprompter Pro',
+        icon: 'fas fa-arrow-right',
+        url: '../teleprompter/',
+        external: false
+      }
+    },
+
     'advanced-calculator': {
       id: 'advanced-calculator',
       title: 'Advanced Scientific Calculator',
@@ -883,10 +968,11 @@
   let shihab_backdropPointerDown = false;
 
   function mehedi_getCatalogItem(itemId) {
-    if (!itemId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, itemId)) {
+    const resolvedId = itemId === 'vsc' ? 'mediaman' : itemId;
+    if (!resolvedId || !Object.prototype.hasOwnProperty.call(mehedi_toolsCatalog, resolvedId)) {
       return null;
     }
-    return mehedi_toolsCatalog[itemId];
+    return mehedi_toolsCatalog[resolvedId];
   }
 
   // Build search index combining card text + full catalog specifications

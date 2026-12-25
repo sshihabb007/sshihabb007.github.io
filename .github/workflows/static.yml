@@ -1,27 +1,22 @@
-# Simple workflow for deploying static content to GitHub Pages
+# Build, verify, stage, and deploy static content to GitHub Pages (branch: v5)
 name: Deploy static content to Pages
 
 on:
-  # Runs on pushes targeting the default branch
+  # Isolated strictly to `v5` so stray pushes to other branches never overwrite production.
   push:
-    branches: ["v3", "v4", "v5", "v6", "main"]
-
-  # Allows you to run this workflow manually from the Actions tab
+    branches: ["v5"]
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Allow one concurrent deployment
 concurrency:
   group: "pages"
   cancel-in-progress: true
 
 jobs:
-  # Single deploy job since we're just deploying
   deploy:
     environment:
       name: github-pages
@@ -30,13 +25,69 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Bake static components and sync sitemap
+        run: node scripts/build-static.mjs
+
+      - name: Run zero-regression site verification
+        run: node scripts/verify-site.mjs
+
+      - name: Stage clean GitHub Pages artifact
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          rsync -a \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='_site/' \
+            --exclude='node_modules/' \
+            --exclude='docs/' \
+            --exclude='scripts/' \
+            --exclude='components/' \
+            --exclude='.htaccess' \
+            --exclude='compressor/.htaccess' \
+            --exclude='DESIGN.md' \
+            --exclude='*/README.md' \
+            --exclude='README.md' \
+            --exclude='universal-downloader/cloudflare-worker.js' \
+            ./ _site/
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: "_site"
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow (non-blocking)
+        if: success()
+        run: |
+          PAYLOAD=$(node -e '
+            const fs = require("node:fs");
+            const xml = fs.readFileSync("_site/sitemap.xml", "utf8");
+            const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+            const key = process.env.INDEXNOW_KEY;
+            process.stdout.write(JSON.stringify({
+              host: "sshihabb007.github.io",
+              key,
+              keyLocation: `https://sshihabb007.github.io/${key}.txt`,
+              urlList: urls
+            }));
+          ')
+          curl -sS -o /dev/null -w "IndexNow HTTP status: %{http_code}\n" \
+            --max-time 15 \
+            -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "$PAYLOAD" || true
+        env:
+          INDEXNOW_KEY: "7f8223fe306b0585ddde3eed44f431cd"

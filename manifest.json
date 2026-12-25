@@ -7,24 +7,30 @@
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#070B14",
-  "theme_color": "#3B82F6",
-  "description": "Professional portfolio and free web tools by Mehedi Hasan Shihab — QR Generator, Calculator, Currency Converter, and more.",
+  "theme_color": "#070B14",
+  "description": "Full-Stack Software Developer & AI Trainer portfolio and 18 free web tools & open-source apps by Mehedi Hasan Shihab — Online Teleprompter, Tax, Land, QR Generator, Calculator, Currency Converter, and more.",
   "categories": ["utilities", "productivity"],
   "icons": [
     {
-      "src": "asset/fav.png",
+      "src": "asset/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "asset/fav.png",
+      "src": "asset/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "asset/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "asset/fav.png",
+      "src": "asset/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -32,10 +38,16 @@
   ],
   "shortcuts": [
     {
-      "name": "All Tools & Software",
+      "name": "All Tools & Software (18)",
       "short_name": "Tools",
       "url": "./tools/",
-      "description": "Browse all 15 open-source software suites and online web tools"
+      "description": "Browse all 18 open-source software suites and online web tools"
+    },
+    {
+      "name": "Online Teleprompter Pro",
+      "short_name": "Teleprompter",
+      "url": "./teleprompter/",
+      "description": "Floating always-on-top browser teleprompter with auto-saved scripts and local recording"
     },
     {
       "name": "QR Code Generator",
@@ -48,12 +60,6 @@
       "short_name": "Calculator",
       "url": "./advanced-calculator/",
       "description": "Scientific and graphing calculator"
-    },
-    {
-      "name": "Currency Converter",
-      "short_name": "Currency",
-      "url": "./currency-converter/",
-      "description": "Live currency converter"
     }
   ]
 }

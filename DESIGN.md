@@ -1,15 +1,17 @@
-# Project Design System & UI Guidelines
+# Project Design System & UI Guidelines (`RESUME v5`)
 
-This document serves as the single source of truth for the project's UI structure, color combinations, themes, and design patterns. When implementing new features, this document must be strictly followed to ensure visual consistency.
+This document is the single source of truth for the `v5` branch's preserved classic minimalist UI structure, color combinations, custom cursor, AOS scroll animations, and strictly additive content-section stylesheet (`css/content-sections.css`).
+
+> **Non-Negotiable UI Preservation Rule:** `css/style.css`, `js/theme.js`, and `js/shihab-security.js` are locked verbatim to committed `HEAD` (`13964cb`). All new buyer/editorial/tool sections are styled exclusively via additive classes in `css/content-sections.css` that inherit classic `v5` CSS custom properties without overriding `:root`, `body`, `body.light-mode`, `html`, `h1`-`h6`, `.navbar`, `.btn-*`, `.cursor-*`, or any `HEAD` selector.
 
 ## 1. Typography
 - **Primary Font Family**: `'Inter', system-ui, -apple-system, sans-serif`
 - **Font Weights**: `400` (Regular), `500` (Medium), `600` (Semi-bold), `700` (Bold), `800` (Extra-bold)
-- **Line Height**: `1.5` globally, adjusted for specific headings.
+- **Line Height**: `1.5` globally (`1.65`–`1.7` inside additive editorial guides, FAQs, and At-a-Glance cards).
 
-## 2. Color Palette & Themes
+## 2. Color Palette & Themes (`css/style.css` — Preserved Classic `v5`)
 
-The project supports both Dark Mode (default) and Light Mode. These are controlled via CSS variables attached to `:root` and `body.light-mode`.
+Both Dark Mode (default) and Light Mode (`body.light-mode`) are controlled via CSS variables attached to `:root` and `body.light-mode` in `css/style.css` and toggled by `js/theme.js`.
 
 ### Dark Mode (Default)
 - **Background (Main)**: `#070B14` (`--bg-dark`)
@@ -19,7 +21,7 @@ The project supports both Dark Mode (default) and Light Mode. These are controll
 - **Text (Main)**: `#F8FAFC` (`--text-main`)
 - **Text (Muted)**: `#94A3B8` (`--text-muted`)
 
-### Light Mode (`.light-mode`)
+### Light Mode (`body.light-mode`)
 - **Background (Main)**: `#F2EFE9` (`--bg-dark`)
 - **Background (Cards/Sections)**: `#FAF8F2` (`--bg-card`)
 - **Background (Hover State)**: `#E8E4DB` (`--bg-hover`)
@@ -27,76 +29,34 @@ The project supports both Dark Mode (default) and Light Mode. These are controll
 - **Text (Main)**: `#36312B` (`--text-main`)
 - **Text (Muted)**: `#736C61` (`--text-muted`)
 
-### Core Brand Colors
-- **Primary Color**: `#3B82F6` (Blue)
-- **Brand Gradient**: `linear-gradient(135deg, var(--primary-color) 0%, var(--primary-color) 100%)`
-
-### Tag / Badge Colors
-Used for skills, categories, and labels.
-- **Green**: Background `rgba(16, 185, 129, 0.1)`, Text `#10B981`
-- **Orange**: Background `rgba(245, 158, 11, 0.1)`, Text `#F59E0B`
-- **Pink**: Background `rgba(236, 72, 153, 0.1)`, Text `#EC4899`
-- **Blue**: Background `rgba(59, 130, 246, 0.1)`, Text `#3B82F6`
-- **Purple**: Background `rgba(168, 85, 247, 0.1)`, Text `#A855F7`
+### Core Brand & Tag Tokens
+- **Primary Accent**: `#3B82F6` (`--primary-color`), `--cursor-color: #3B82F6`
+- **Brand Gradient**: `linear-gradient(135deg, var(--primary-color) 0%, #8B5CF6 100%)`
+- **Tags**: Green `#10B981`, Orange `#F59E0B`, Pink `#EC4899`, Blue `#3B82F6`, Purple `#A855F7`
+- **Social Buttons**: LinkedIn `#0077b5`, GitHub `#24292e`, Email `#ea4335`, Facebook `#1877f2`
 
 ---
 
-## 3. Global UI Elements & Effects
-
-### Glowing Hero Effect
-- **Glow 1**: Purple-ish (`--hero-glow-1`)
-- **Glow 2**: Blue-ish (`--hero-glow-2`)
-- **Implementation**: Used as a pseudo-element (`::before`) with a `radial-gradient` to create a soft ambient background light at the top of headers/hero sections.
-
-### Buttons (`.btn`)
-- **Base Padding**: `10px 20px`
-- **Border Radius**: `6px`
-- **Font**: `0.9rem`, `600` weight
-- **Primary Button (`.btn-primary`)**: Uses `var(--text-main)` for background and `var(--bg-dark)` for text.
-- **Outline Button (`.btn-outline`)**: Transparent background, `1px solid var(--border-color)`, `var(--text-main)` text. On hover, background changes to `var(--bg-hover)`.
-- **Social Buttons (`.btn-social`)**: Specific brand colors (LinkedIn, GitHub, Email, Facebook) with `8px 16px` padding and `0.8rem` bold uppercase text.
+## 3. Preserved Animations, Custom Cursor & Owner Security Script
+- **AOS (`unpkg.com/aos@2.3.1`):** Preserved verbatim on `index.html`, `front/projects.html`, and `front/contact.html` (`aos.css`, `aos.js`, `AOS.init({ duration: 800, once: true })`, and `data-aos="fade-up" | "fade-right" | "fade-left"`).
+- **Classic Custom Cursor & Hover Scale:** Preserved verbatim in `css/style.css` and `js/theme.js` (`.cursor-dot` + `.cursor-outline` on pointer devices; automatic fallback on `(pointer: coarse)` touchscreens; classic `1.02` hover scale and `slideDown` navbar entrance).
+- **Owner Security Policy (`js/shihab-security.js`):** Kept **enabled** (`ENABLE_SECURITY_PROTECTION = true`) verbatim from `HEAD` and included on all 16 public HTML pages (input/textarea/select remain right-click enabled for copy/paste inside forms).
 
 ---
 
-## 4. Structural Layouts
-
-### Navbar (`.navbar`)
-- **Positioning**: `sticky`, `top: 0`, `z-index: 100`
-- **Layout**: Flexbox with `space-between`.
-- **Components**: `.nav-brand` (left), `.nav-links` (center), `.nav-actions` (right, includes theme toggle).
-- **Responsive**: Stacks or wraps on mobile (`max-width: 768px`).
-
-### Main Content Grid (`.container`) - Portfolio Pages Only
-- **Usage**: Strict usage for main portfolio pages (Home, Projects, Experience). **DO NOT use for utility tools.**
-- **Max Width**: `1200px`, centered.
-- **Layout**: 2-column grid (`2fr 1fr` ratio) on desktop.
-  - `.content-left`: Main lists, projects, experiences.
-  - `.content-right`: Sidebar widgets (skills, academics).
-
-### Utility Tools Layout
-- **Usage**: For all standalone utility tools (e.g., Age Calculator, Tax Calculator, Compressor).
-- **Container Strategy**: Avoid the `.container` class as it forces a `2fr 1fr` split. Instead, use fluid Tailwind containers on the `<main>` tag:
-  `<main class="w-full max-w-7xl mx-auto flex-grow flex flex-col items-center justify-center px-4 py-10">`
-- **Responsive Layouts**: Inside the tool, rely purely on Tailwind's responsive modifiers (`grid-cols-1 lg:grid-cols-3`, `flex-col md:flex-row`) to handle component stacking on mobile and tablet without interference from the global stylesheet.
-
-### Data Rows / Cards (`.data-row`)
-- **Usage**: Project list, experience list.
-- **Styling**: `var(--bg-card)` background, `1px solid var(--border-color)` border, `8px` border-radius.
-- **Hover Effect**: Border color changes to `var(--primary-color)`.
-- **Layout**: Grid layout (e.g., `30px 1fr` for number and content).
-
-### Sidebar Panels (`.sidebar-panel`)
-- **Styling**: Same card base (`--bg-card`, `--border-color`, `8px` radius) but with `16px` padding.
-- **Headers**: Usually an `<h3>` with an icon colored `var(--primary-color)`.
-- **Pill Tags (`.pill`)**: Used for skills. Transparent background, border, `20px` radius. Hover effect changes border to primary color and background to hover state.
+## 4. Additive-Only Stylesheet (`css/content-sections.css`)
+All new commercial, GEO, FAQ, contact form, and tool-guide sections live in `css/content-sections.css?v=1.0` and use ONLY new additive classes (`.shihab_*`, `.hero-pitch`, `.stat-value`):
+- **GEO At-a-Glance Summary:** `.shihab_band`, `.shihab_geo_summary`, `.shihab_geo_summary_head`, `.shihab_freshness`
+- **Services, Comparison Table & Engagement Models:** `.shihab_services_grid`, `.shihab_service_card`, `.shihab_table_wrap`, `.shihab_compare_table`, `.shihab_engagement_strip`, `.shihab_engagement_card`
+- **FAQ Accordion:** `.shihab_faq_list` (`<details>`/`<summary>`)
+- **Contact Shell & Zero-Loss Lead Form:** `.shihab_contact_shell`, `.shihab_contact_card`, `.shihab_contact_avatar`, `.shihab_contact_form`, `.shihab_form_grid`, `.shihab_form_field`, `.shihab_form_status`, `.shihab_form_fallback_actions`, `.shihab_copy_btn`
+- **12-Tool Guides & Tool-to-Hire CTA:** `.shihab_tool_guide`, `.shihab_tool_cta`, `.shihab_project_cta_row`
+- **Static-Baked Chrome & Accessibility Helpers:** `.shihab_skip_link`, `.shihab_site_footer`, `.shihab_theme_btn`, `.shihab_nav_cta`, `.shihab_pwa_banner`, `.shihab_sidebar_title`, `.shihab_project_title`
 
 ---
 
-## 5. Implementation Rules
-1. **Never hardcode hex colors** for layout elements. Always use `var(--bg-dark)`, `var(--bg-card)`, `var(--text-main)`, etc., to ensure Light/Dark mode compatibility.
-2. **Follow existing class conventions**: Use `.data-row`, `.section-head`, `.tag`, and `.btn` utilities rather than creating new custom classes for similar elements.
-3. **Respect spacing**: Maintain consistent padding/margins (`16px`, `20px`, `24px` scales) and `8px` border radii for cards.
-4. **Responsive First**: Always verify that new layouts collapse cleanly on tablets (`992px`), mobile (`768px`), and small screens (`480px`).
-5. **Brand Identifiers in Code**: For all new tools, strictly use `shihab`, `mehedi`, and `sshihabb007` as prefixes for all HTML IDs, CSS classes, JavaScript variables, and functions (e.g., `mehedi_calculate`, `shihab_btn`).
-6. **Developer Attribution**: At the top of every new tool page (typically below the main title), clearly include the developer's name linked back to the site's home directory. Example: `Developed by <a href="../">Mehedi Hasan Shihab</a>`.
-7. **Theme Variable Strictness**: Do not use Tailwind's `dark:` classes (e.g. `dark:text-white`) or hardcoded color utilities (e.g. `text-slate-800`) on structural elements like `<body>` or `<nav>`. Since the project uses a custom JavaScript theme switcher that applies a `.light-mode` class, Tailwind's OS-level dark mode will conflict with it. Always strictly use the defined CSS variables (`var(--text-main)`, `var(--bg-dark)`) to guarantee flawless Bright/Dark mode toggling.
+## 5. Utility Tools & Static Baking Rules
+1. **Static-Baked Components (`scripts/build-static.mjs`):** Wrap header, footer, and contextual Tool-to-Hire CTAs in `@component:*:start/end` markers so zero runtime `/components/*.html` fetches are required.
+2. **Pre-Compiled Tailwind (`css/tools-tailwind.min.css`):** Standalone utility tools use compiled `../css/tools-tailwind.min.css?v=1.0` alongside `../css/style.css?v=3.0` and `../css/content-sections.css?v=1.0` (never runtime `cdn.tailwindcss.com`).
+3. **Preserve `shihab`, `mehedi`, and `sshihabb007` prefixes** for new classes, IDs, and scripts.
+4. **Daily-use offline tools remain intact:** Never delete `compressor/ffmpeg-core.wasm`, `compressor/ffmpeg-*.js`, `compressor/coi-serviceworker.js`, or `audio-to-text/{jfk,test}.wav`.

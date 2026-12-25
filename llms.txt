@@ -1,0 +1,53 @@
+# Mehedi Hasan Shihab (`sshihabb007` / `sshihab007`)
+
+> Mehedi Hasan Shihab (sshihabb007 / sshihab007) — Full-Stack Software Developer & AI Trainer in Dhaka, Bangladesh building web apps, Gemini AI systems & security fixes.
+
+## Services & Hiring
+- **Web Apps & SaaS MVPs:** React, Next.js, Node.js, Express.js, TypeScript, PHP/Laravel, ASP.NET, PostgreSQL (2–6 wks).
+- **Gemini AI & Agents:** Real-time Gemini Live voice apps, Vertex AI scoring, OpenClaw agents, Rasa NLU (1–4 wks).
+- **MV3 Extensions & Desktop:** Rust & C# .NET Windows tools, Chrome/Brave MV3 extensions, local MCP servers, Android APKs (2–4 wks).
+- **WordPress & Plugins:** Custom builds, WooCommerce/gateways, Gmail OAuth2 mail routing (1–3 wks).
+- **Emergency WordPress Malware Recovery (24–48h SLA):** Forensic PHP dropper, rogue admin, backdoor & SEO spam cleanup + hardening.
+- **Enterprise CRM & Technical SEO:** Zoho-class CRM, Oracle PL/SQL, Schema.org `@graph`, CWV & GEO.
+- **Inquiry:** [Contact](https://sshihabb007.github.io/front/contact) | `sshihabb007@gmail.com` (`<24h` reply)
+
+## Key Facts
+- **Roles:** Senior Software Engineer, [BERI](https://www.beri.com.bd/) (Mar 2022–Present); Remote Web Developer, [MAC Technology Australia](https://mactechnology.com.au/) (Nov 2022–Present); ex-Officer IT, i - Global Services (2019–2020); 7+ yrs production software.
+- **Education:** M.Sc. CS (3.77/4.00) & B.Sc. CSE (3.65/4.00), [AIUB](https://www.aiub.edu/).
+- **Stack & Certs:** 46 skills (incl. Rust & Express.js); 5 verified Google/Gemini certs ([Accredible](https://edu.google.accredible.com/profile/mehedihasanshihab922213/wallet)).
+- **Links:** [Home](https://sshihabb007.github.io/) | [GitHub](https://github.com/sshihabb007) | [LinkedIn](https://www.linkedin.com/in/mehedi-hasan-shihab) | [Projects](https://sshihabb007.github.io/front/projects) | [Certs](https://sshihabb007.github.io/#certifications) | [Tools](https://sshihabb007.github.io/tools/)
+
+## Latest Flagship Projects
+- **MHS Download Manager:** Rust `v2.1.0` ([Repo](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER-RUST-)) & C# `v1.2.4` ([Repo](https://github.com/sshihabb007/MHS-DOWNLOAD-MANAGER)) — x64 accelerator, 1–128 sparse segments, 14-browser MV3, lossless muxer, BitTorrent, 15-tool MCP server.
+- **MASTER VPN PRO `v1.4.0`** ([Repo](https://github.com/sshihabb007/MASTER-VPN-PRO)): Windows C#, MV3 & Android APK; 250-ISO catalog, 3D Cyber Shield, SOCKS5/loopback auth relay, kill-switch, SLSA attestations.
+- **MediaMan `v2.4.0`** ([Repo](https://github.com/sshihabb007/MediaMan)): MV3 Image Downloader/Studio (4K, PNG/JPG/WebP, ZIP, CRX3) + HTML5 video/audio speed controller.
+- **Driver+ `v1.0.1`** ([Repo](https://github.com/sshihabb007/DriverPlus)): 432 KB native x64 WHQL driver updater, 14 Game Runtimes & Crash DLL Doctor, HVCI auditor.
+- **REA Enhanced `v7.1.0`** ([Repo](https://github.com/sshihabb007/READ/tree/enhanced007)): `rea-agents v7.1.0` + 69-Plugin Antigravity Pack (289 MCP tools, 231 CLI cmds, 535 skills, 283 subagents, 16 MCP servers).
+- **GamesPark** ([Live](https://sshihabb007.github.io/GamesPark/) | [Repo](https://github.com/sshihabb007/GamesPark)): 30 offline PWA games, mobile landscape (26 games), Circle D-Pad & vibration toggle, standalone Android APKs.
+
+## Client Systems
+- **Live (AU/UK/BD):** [aielts.com.au](https://aielts.com.au/) (Gemini Live + Vertex AI), [silversprig.com.au](https://silversprig.com.au/), [beri.com.bd](https://www.beri.com.bd/), [mactechnology.com.au](https://mactechnology.com.au/), [hypex.co.uk](https://hypex.co.uk/) (+ [axing.uk](https://axing.uk/)), [locusservices.com.au](https://locusservices.com.au/) (forensic recovery + HubSpot), [themisfamilylawyers.com.au](https://themisfamilylawyers.com.au/).
+- **Open-Source Enterprise/AI:** [AgenticAI-OpenClaw](https://github.com/sshihabb007/AgenticAI-OpenClaw), [MHS-CRM](https://github.com/sshihabb007/MHS-CRM), [AI-CHATBOT-PROJECT](https://github.com/sshihabb007/AI-CHATBOT-PROJECT), [Pricevisible](https://github.com/sshihabb007/Pricevisible).
+
+## 12 Free Web Tools
+- [BD Income Tax](https://sshihabb007.github.io/tax-calculator/): NBR AY 2025–26 & 2026–27 slabs, rebate & surcharge.
+- [Land Calculator](https://sshihabb007.github.io/land-calculator/): Shotok, Katha, Bigha, Gunter's Chain & Wiki.
+- [Currency Converter](https://sshihabb007.github.io/currency-converter/): 160+ live currencies + offline fallback.
+- [Scientific Calculator](https://sshihabb007.github.io/advanced-calculator/): 64-digit BigNumber, MathQuill & Nerdamer CAS.
+- [QR Generator Pro](https://sshihabb007.github.io/qr-generator/): 14 types, custom logo & PNG/SVG/PDF/EPS.
+- [ScribeAI Audio-to-Text](https://sshihabb007.github.io/audio-to-text/): Local WebGPU Whisper + BYO-key Gemini/Groq.
+- [Image & Audio Converter](https://sshihabb007.github.io/compressor/): Zero-upload Canvas & FFmpeg.wasm studio.
+- [PC Power Calculator](https://sshihabb007.github.io/power-calculator/): TDP, UPS VA & BD 6-slab tariff.
+- [Age Calculator](https://sshihabb007.github.io/age-calculator/): Exact chronological age & milestones.
+- [BMI Calculator](https://sshihabb007.github.io/bmi-calculator/): Metric/Imperial gauge & WHO/Asian ranges.
+- [Universal Downloader](https://sshihabb007.github.io/universal-downloader/): Ad-free media extractor UI.
+- [Online Teleprompter Pro](https://sshihabb007.github.io/teleprompter/): Always-on-top floating PiP teleprompter, auto-saved scripts, mirror flip & local video recorder.
+
+## Engagement & Timezone Overlap
+- `UTC+6` (Dhaka) with daily overlap for Australia (AEST/ACST), UK/EU (GMT/CET) & US East mornings; `<24h` reply; fixed-scope, retainer, or 24–48h emergency recovery.
+
+## Disambiguation
+- `sshihabb007` and `sshihab007` both refer to **Mehedi Hasan Shihab** (Senior Software Engineer, Dhaka). Unrelated to GitHub `sbshihab24` or gaming channels.
+
+## Optional
+- [Full Dossier](https://sshihabb007.github.io/llms-full.txt) | [Sitemap (16 pages)](https://sshihabb007.github.io/sitemap.xml)
