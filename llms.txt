@@ -46,8 +46,8 @@
 ## Engagement & Timezone Overlap
 - `UTC+6` (Dhaka) with daily overlap for Australia (AEST/ACST), UK/EU (GMT/CET) & US East mornings; `<24h` reply; fixed-scope, retainer, or 24–48h emergency recovery.
 
-## Disambiguation
-- `sshihabb007` and `sshihab007` both refer to **Mehedi Hasan Shihab** (Senior Software Engineer, Dhaka). Unrelated to GitHub `sbshihab24` or gaming channels.
+## Identity
+- `sshihabb007` and `sshihab007` both refer to **Mehedi Hasan Shihab** (Full-Stack Software Developer & AI Trainer, Dhaka).
 
 ## Optional
 - [Full Dossier](https://sshihabb007.github.io/llms-full.txt) | [Sitemap (16 pages)](https://sshihabb007.github.io/sitemap.xml)

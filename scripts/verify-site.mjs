@@ -404,7 +404,7 @@ function verifyRobotsSitemapLlmsIndexNowCiDocs(profile) {
     check(/Driver\+/i.test(text) && /v1\.0\.1/.test(text), `${name} missing Driver+ v1.0.1`);
     check(/READ\/tree\/enhanced007/i.test(text) && /v7\.1\.0/.test(text), `${name} missing REA Enhanced v7.1.0`);
     check(/GamesPark/i.test(text) && /Circle D-Pad/i.test(text), `${name} missing updated GamesPark details`);
-    check(/sbshihab24/i.test(text), `${name} missing sbshihab24 disambiguation`);
+    check(!/sbshihab24|unrelated gaming/i.test(text), `${name} must not mention sbshihab24 or unrelated gaming channels`);
     check(/UTC\+6/i.test(text), `${name} missing UTC+6 timezone overlap`);
 
     if (!profile.isNwan) {

@@ -60,7 +60,7 @@ All `knowsAbout` / `sameAs` Wikidata QIDs are API-verified (eliminating incorrec
 - React `Q19399674` · Next.js `Q56062435` · Node.js `Q756100` · TypeScript `Q978185` · Python `Q28865` · C# `Q2370` · Rust `Q575650` · PostgreSQL `Q192490` · WordPress `Q13166` · Google Gemini `Q123688361` · Computer Security `Q3510521`.
 
 - **`robots.txt`:** Explicit `Allow: /`, `/llms.txt`, `/llms-full.txt` for all 12 Tier 1 & 2 AI crawlers (`GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `PerplexityBot`, `Google-Extended`, `GoogleOther`, `Applebot-Extended`, `Bingbot`, `Amazonbot`, `Meta-ExternalAgent`), `Content-Signal: ai-train=yes, search=yes, ai-retrieval=yes`, `Bytespider` disallowed, and safe post-baking `Disallow: /components/`, `/docs/`, `/scripts/`, `/asset/shihabCV.pdf`.
-- **`llms.txt` & `llms-full.txt`:** Spec-compliant `< 200`-char blockquote, explicit `sshihabb007`/`sshihab007` vs `sbshihab24` & gaming-channel disambiguation, and `v5`-accurate URLs (`/#certifications`, zero dead `/front/certifications` links).
+- **`llms.txt` & `llms-full.txt`:** Spec-compliant `< 200`-char blockquote, explicit `sshihabb007`/`sshihab007` handle alignment, and `v5`-accurate URLs (`/#certifications`, zero dead `/front/certifications` links).
 
 ---
 

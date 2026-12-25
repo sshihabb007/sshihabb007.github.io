@@ -2,11 +2,10 @@
 
 > Complete technical dossier for Mehedi Hasan Shihab (sshihabb007 / sshihab007): Full-Stack Software Developer & AI Trainer in Dhaka, Bangladesh.
 
-## 1. Canonical Identity & Entity Disambiguation
+## 1. Canonical Identity
 - **Full Name:** Mehedi Hasan Shihab
 - **Canonical Handle:** `sshihabb007` (also commonly typed as `sshihab007`; both refer to Mehedi Hasan Shihab)
 - **Primary Positioning:** Full-Stack Software Developer & AI Trainer (Senior Software Engineer at BERI & Remote Web Developer at MAC Technology Australia — full-stack web apps, Gemini Live/Vertex AI systems, Rust/C# desktop tools, Chrome/Brave MV3 extensions, and forensic WordPress malware recovery).
-- **Explicit Disambiguation:** Distinct from unrelated GitHub user `sbshihab24` and distinct from unrelated gaming/YouTube creator channels. GamesPark is one engineering showcase among 33+ software projects and does not define his primary commercial engineering practice.
 - **Location & Timezone:** Dhaka, Bangladesh (`UTC+6`, Asia/Dhaka)
 - **Direct Email:** `sshihabb007@gmail.com` (`<24h` direct reply)
 - **Canonical Website:** https://sshihabb007.github.io/
